@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mundo Novo | Portal V7</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src https://hdsjwbgnlfqgnlidthrc.supabase.co; form-action 'none'; base-uri 'none'">
+<style>body{background:#08090d;color:white;font:1rem system-ui;margin:0}main{max-width:32rem;padding:2rem;margin:5vh auto}h1{color:#d4af37}label,input{display:block}label{margin:1rem 0}input,button{font:inherit;padding:.6rem}button{cursor:pointer}button:hover{background:#d4af37}fieldset{border:0;padding:0}</style>
+<main><h1>Mundo Novo · Homologação V7</h1><p>Acesso de homologação</p>
+<section id="session" hidden><button id="catalog">Abrir catálogo de Refinarias</button> <button id="logout">Sair</button><div id="results"></div></section><p id="status" role="status"></p></main>
+<script>
+const root='https://hdsjwbgnlfqgnlidthrc.supabase.co/functions/v1/';
+const storageKey='mundonovo.v7.homologacao.session';
+const byId=id=>document.getElementById(id);
+const status=byId('status');
+async function call(fn, action, payload={}, token){
+  const headers={'Content-Type':'application/json'};
+  if(token)headers.Authorization='Bearer '+token;
+  return fetch(root+fn,{method:'POST',headers,body:JSON.stringify({action,...payload}),cache:'no-store',redirect:'error',credentials:'omit'});
+}
+function showSession(active){
+  if(!active){location.replace('./index.html');return;}
+  byId('session').hidden=false;
+}
+function forget(token){if(localStorage.getItem(storageKey)===token)localStorage.removeItem(storageKey);}
+byId('catalog').onclick=async()=>{
+  const token=localStorage.getItem(storageKey); if(!token){showSession(false);return;}
+  status.textContent='';byId('results').replaceChildren();
+  try{
+    const response=await call('portal-v7','refinery-catalog',{},token);
+    if(localStorage.getItem(storageKey)!==token)return;
+    if(response.status===401){forget(token);showSession(false);throw Error('Sessão encerrada. Entre novamente.');}
+    if(!response.ok)throw Error('Não foi possível abrir o catálogo.');
+    const data=await response.json();
+    if(localStorage.getItem(storageKey)!==token)return;
+    const summary=document.createElement('p');summary.textContent=data.unitLocations.length+' unidades e '+data.documents.length+' referências de documentos.';
+    const list=document.createElement('ul');for(const doc of data.documents){const item=document.createElement('li');item.textContent=doc.filename;list.append(item);}
+    byId('results').append(summary,list);
+  }catch(error){status.textContent=error.message;}
+};
+byId('logout').onclick=async()=>{
+  const token=localStorage.getItem(storageKey);if(!token){showSession(false);return;}
+  try{const response=await call('portal-v7','logout',{},token);if(!response.ok&&response.status!==401)throw Error();forget(token);showSession(false);status.textContent='Sessão encerrada.';}catch{status.textContent='Não foi possível sair. Tente novamente.';}
+};
+(async()=>{const token=localStorage.getItem(storageKey);if(!token){showSession(false);return;}try{const response=await call('portal-v7','validate',{},token);if(localStorage.getItem(storageKey)!==token)return;if(response.ok)showSession(true);else if(response.status===401){forget(token);showSession(false);}else throw Error();}catch{status.textContent='Não foi possível verificar a sessão. Atualize para tentar novamente.';}})();
+</script></html>

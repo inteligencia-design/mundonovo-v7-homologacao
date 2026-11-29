@@ -1,6 +1,6 @@
 <!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Central de Inteligência | Mundo Novo</title>
 <style>html,body{margin:0;height:100%;background:#080808;color:white;font:16px system-ui}body{display:flex;flex-direction:column}nav{padding:6px 16px;display:flex;gap:18px;align-items:center;justify-content:flex-end}a,button{color:white;background:#191919;border:1px solid #806a32;border-radius:5px;padding:6px 12px;font:inherit;text-decoration:none}iframe{width:100%;flex:1;border:0}#notice{margin:1rem}#notice:empty{display:none}</style>
-<nav hidden><a href="portal-v7.html">Central de Inteligência</a><button id="logout">Sair</button></nav><p id="notice" role="status">Verificando acesso…</p>
+<nav hidden><a href="portal-v7.html">Central de Inteligência</a><button id="logout" hidden>Sair</button></nav><p id="notice" role="status">Verificando acesso…</p>
 <script>
 const endpoint='https://hdsjwbgnlfqgnlidthrc.supabase.co/functions/v1/portal-v7';
 const key='mundonovo.v7.homologacao.session';
@@ -19,6 +19,7 @@ document.querySelector('#logout').onclick=async()=>{try{const r=await api('logou
  if(!q.has('page')&&returning&&returning!=='home'&&all.includes(returning)){location.replace('?page='+returning);return}
  const response=await api('screen');
  if(response.status===401){localStorage.removeItem(key);login();return}
+ document.querySelector('#logout').hidden = screen !== 'home';
  document.querySelector('nav').hidden=false;
  if(response.status===403){notice.textContent='Sua conta não tem acesso a este módulo.';return}
  if(!response.ok)throw Error();

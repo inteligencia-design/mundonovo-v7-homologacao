@@ -1,42 +1,44 @@
-<!doctype html>
-<html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mundo Novo | Portal V7</title>
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src https://hdsjwbgnlfqgnlidthrc.supabase.co; form-action 'none'; base-uri 'none'">
-<style>body{background:#08090d;color:white;font:1rem system-ui;margin:0}main{max-width:32rem;padding:2rem;margin:5vh auto}h1{color:#d4af37}label,input{display:block}label{margin:1rem 0}input,button{font:inherit;padding:.6rem}button{cursor:pointer}button:hover{background:#d4af37}fieldset{border:0;padding:0}</style>
-<main><h1>Mundo Novo · Portal V7</h1><p>Acesso de homologação</p>
-<section id="session" hidden><button id="catalog" hidden>Abrir catálogo de Refinarias</button> <button id="logout">Sair</button><div id="results"></div></section><p id="status" role="status"></p></main>
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Central de Inteligência | Mundo Novo</title>
+<style>html,body{margin:0;height:100%;background:#080808;color:white;font:16px system-ui}body{display:flex;flex-direction:column}nav{padding:6px 16px;display:flex;gap:18px;align-items:center;justify-content:flex-end}a,button{color:white;background:#191919;border:1px solid #806a32;border-radius:5px;padding:6px 12px;font:inherit;text-decoration:none}iframe{width:100%;flex:1;border:0}#notice{margin:1rem}#notice:empty{display:none}</style>
+<nav hidden><a href="portal-v7.html">Central de Inteligência</a><button id="logout">Sair</button></nav><p id="notice" role="status">Verificando acesso…</p>
 <script>
-const root='https://hdsjwbgnlfqgnlidthrc.supabase.co/functions/v1/';
-const storageKey='mundonovo.v7.homologacao.session';
-const byId=id=>document.getElementById(id);
-const status=byId('status');
-async function call(fn, action, payload={}, token){
-  const headers={'Content-Type':'application/json'};
-  if(token)headers.Authorization='Bearer '+token;
-  return fetch(root+fn,{method:'POST',headers,body:JSON.stringify({action,...payload}),cache:'no-store',redirect:'error',credentials:'omit'});
-}
-function showSession(active){
-  if(!active){location.replace('./index.html?next=portal-v7.html');return;}
-  byId('session').hidden=false;
-}
-function forget(token){if(localStorage.getItem(storageKey)===token)localStorage.removeItem(storageKey);}
-byId('catalog').onclick=async()=>{
-  const token=localStorage.getItem(storageKey); if(!token){showSession(false);return;}
-  status.textContent='';byId('results').replaceChildren();
-  try{
-    const response=await call('portal-v7','refinery-catalog',{},token);
-    if(localStorage.getItem(storageKey)!==token)return;
-    if(response.status===401){forget(token);showSession(false);throw Error('Sessão encerrada. Entre novamente.');}
-    if(!response.ok)throw Error('Não foi possível abrir o catálogo.');
-    const data=await response.json();
-    if(localStorage.getItem(storageKey)!==token)return;
-    const summary=document.createElement('p');summary.textContent=data.unitLocations.length+' unidades e '+data.documents.length+' referências de documentos.';
-    const list=document.createElement('ul');for(const doc of data.documents){const item=document.createElement('li');item.textContent=doc.filename;list.append(item);}
-    byId('results').append(summary,list);
-  }catch(error){status.textContent=error.message;}
-};
-byId('logout').onclick=async()=>{
-  const token=localStorage.getItem(storageKey);if(!token){showSession(false);return;}
-  try{const response=await call('portal-v7','logout',{},token);if(!response.ok&&response.status!==401)throw Error();forget(token);showSession(false);status.textContent='Sessão encerrada.';}catch{status.textContent='Não foi possível sair. Tente novamente.';}
-};
-(async()=>{const token=localStorage.getItem(storageKey);if(!token){showSession(false);return;}try{const response=await call('portal-v7','menu',{},token);if(localStorage.getItem(storageKey)!==token)return;if(response.ok){const {modules}=await response.json();if(localStorage.getItem(storageKey)!==token)return;if(!Array.isArray(modules))throw Error();byId('catalog').hidden=!modules.some(module=>module.id==='refineries');showSession(true);}else if(response.status===401){forget(token);showSession(false);}else throw Error();}catch{status.textContent='Não foi possível verificar a sessão. Atualize para tentar novamente.';}})();
+const endpoint='https://hdsjwbgnlfqgnlidthrc.supabase.co/functions/v1/portal-v7';
+const key='mundonovo.v7.homologacao.session';
+const base='https://inteligencia-design.github.io/Mundonovo-global-oils/';
+const paths={'calculadora.html':'calculator','teste-bolsas.html':'stocks','logistica.html':'shipping','refinarias.html':'refineries','contratos.html':'contracts','outros-produtos.html':'products','curva-mensal.html':'curve'};
+const sections=['home','quotes','supply','news','intelligence'];
+const all=[...sections,...Object.values(paths)];
+const q=new URLSearchParams(location.search), screen=q.get('page')||'home';
+const token=localStorage.getItem(key), notice=document.querySelector('#notice');
+function login(){sessionStorage.setItem('mn.v7.return',all.includes(screen)?screen:'home');location.replace('index.html?next=portal-v7.html')}
+async function api(action){return fetch(endpoint,{method:'POST',cache:'no-store',headers:{Authorization:'Bearer '+token,'Content-Type':'application/json'},body:JSON.stringify({action,screen})})}
+document.querySelector('#logout').onclick=async()=>{try{const r=await api('logout');if(!r.ok&&r.status!==401)throw Error();localStorage.removeItem(key);sessionStorage.removeItem('mn.v7.return');location.replace('index.html')}catch{notice.textContent='Não foi possível sair. Tente novamente.'}};
+(async()=>{
+ if(!token){login();return}
+ const returning=sessionStorage.getItem('mn.v7.return');sessionStorage.removeItem('mn.v7.return');
+ if(!q.has('page')&&returning&&returning!=='home'&&all.includes(returning)){location.replace('?page='+returning);return}
+ const response=await api('screen');
+ if(response.status===401){localStorage.removeItem(key);login();return}
+ document.querySelector('nav').hidden=false;
+ if(response.status===403){notice.textContent='Sua conta não tem acesso a este módulo.';return}
+ if(!response.ok)throw Error();
+ let {html}=await response.json();
+ if(screen==='refineries'){
+  const catalog=await api('refinery-catalog');if(!catalog.ok)throw Error();
+  const data=JSON.stringify(await catalog.json()).replace(/</g,'\\u003c');
+  html=html.replace('await import("./assets/js/portal-v7-resource.js")',()=> '({loadRefineryCatalog:async()=>'+ '('+data+')})');
+ }
+ const doc=new DOMParser().parseFromString(html,'text/html');
+ const baseTag=doc.createElement('base');baseTag.href=base;doc.head.prepend(baseTag);
+ const frame=document.createElement('iframe');frame.title='Portal Mundo Novo';
+ const operational=['contracts','curve','calculator'].includes(screen);
+ frame.setAttribute('sandbox','allow-scripts allow-forms allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox'+(operational?' allow-same-origin':''));
+ const bridge=doc.createElement('script');
+ bridge.textContent='const mnPageSearch='+JSON.stringify(location.search)+';document.addEventListener("click",e=>{const a=e.target.closest("a[href]");if(!a)return;const raw=a.getAttribute("href");if(raw.startsWith("#"))return;const u=new URL(raw,document.baseURI);if(!u.href.startsWith('+JSON.stringify(base)+'))return;const file=u.pathname.split("/").pop();const routes='+JSON.stringify(paths)+';const p=routes[file]||((!file||file==="index.html")?(u.searchParams.get("page")||"home"):null);if(p){e.preventDefault();parent.postMessage({mnNavigate:p},'+JSON.stringify(location.origin)+')}},true);';
+ doc.head.insertBefore(bridge,baseTag.nextSibling);
+ doc.querySelectorAll('script:not([src])').forEach(el=>{if(el!==bridge)el.textContent=el.textContent.replace(/\b(?:window\.)?location\.search\b/g,'mnPageSearch')});
+ doc.querySelectorAll('script[src$="tv-auto-update.js"]').forEach(el=>el.remove());
+ window.addEventListener('message',event=>{if(event.source===frame.contentWindow&&all.includes(event.data?.mnNavigate))location.assign('?page='+event.data.mnNavigate)});
+ frame.srcdoc='<!doctype html>'+doc.documentElement.outerHTML;document.body.append(frame);notice.textContent='';
+})().catch(()=>notice.textContent='Não foi possível carregar a página. Atualize para tentar novamente.');
 </script></html>

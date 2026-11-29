@@ -33,7 +33,7 @@ document.querySelector('#logout').onclick=async()=>{try{const r=await api('logou
  const baseTag=doc.createElement('base');baseTag.href=base;doc.head.prepend(baseTag);
  const frame=document.createElement('iframe');frame.title='Portal Mundo Novo';
  const operational=['contracts','curve','calculator'].includes(screen);
- frame.setAttribute('sandbox','allow-scripts allow-forms allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox'+(operational?' allow-same-origin':''));
+ frame.setAttribute('sandbox','allow-scripts allow-forms allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-same-origin');
  const bridge=doc.createElement('script');
  bridge.textContent='const mnPageSearch='+JSON.stringify(location.search)+';document.addEventListener("click",e=>{const a=e.target.closest("a[href]");if(!a)return;const raw=a.getAttribute("href");if(raw.startsWith("#"))return;const u=new URL(raw,document.baseURI);if(!u.href.startsWith('+JSON.stringify(base)+'))return;const file=u.pathname.split("/").pop();const routes='+JSON.stringify(paths)+';const p=routes[file]||((!file||file==="index.html")?(u.searchParams.get("page")||"home"):null);if(p){e.preventDefault();parent.postMessage({mnNavigate:p},'+JSON.stringify(location.origin)+')}},true);';
  doc.head.insertBefore(bridge,baseTag.nextSibling);

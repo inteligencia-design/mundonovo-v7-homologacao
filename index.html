@@ -28,7 +28,7 @@ function stage(mfa){
   byId('mfa').hidden=!mfa; byId('mfa').disabled=!mfa;
   submit.textContent=mfa?'Verificar código':'Continuar';
 }
-function showSession(active){if(active)location.replace('./portal-v7.html');}
+function showSession(active){if(active){const next=new URLSearchParams(location.search).get('next');const allowed=new Set(['portal-v7.html']);location.replace(allowed.has(next)?'./'+next:'./portal-v7.html');}}
 function forget(token){if(localStorage.getItem(storageKey)===token)localStorage.removeItem(storageKey);}
 byId('back').onclick=()=>{if(busy)return;pending=undefined;form.elements.code.value='';stage(false);};
 form.onsubmit=async event=>{

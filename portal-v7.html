@@ -15,7 +15,7 @@ async function call(fn, action, payload={}, token){
   return fetch(root+fn,{method:'POST',headers,body:JSON.stringify({action,...payload}),cache:'no-store',redirect:'error',credentials:'omit'});
 }
 function showSession(active){
-  if(!active){location.replace('./index.html');return;}
+  if(!active){location.replace('./index.html?next=portal-v7.html');return;}
   byId('session').hidden=false;
 }
 function forget(token){if(localStorage.getItem(storageKey)===token)localStorage.removeItem(storageKey);}

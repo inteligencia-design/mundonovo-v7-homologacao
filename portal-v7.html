@@ -44,6 +44,17 @@ document.querySelector('#logout').onclick=async()=>{try{const r=await api('logou
   earthStyle.href=new URL('./assets/css/mn-earth-background.css?v=20261130-2',location.href).href;
   doc.head.append(earthStyle);
  }
+
+ if(screen==='news'){
+  const newsLoader=doc.createElement('script');
+  newsLoader.textContent="async function mnFetchMarketNews(){\n const urls=[\"https://inteligencia-design.github.io/Mundonovo/data/market-news.json\",\"https://raw.githubusercontent.com/inteligencia-design/Mundonovo/main/data/market-news.json\",__FALLBACK__];\n for(let i=0;i<urls.length;i++){\n  try{\n   const response=await fetch(urls[i],{cache:\"no-store\"});\n   if(!response.ok)continue;\n   const data=await response.clone().json();\n   if(!Array.isArray(data.news)||!data.news.length||!Number.isFinite(Date.parse(data.updated_at_utc)))continue;\n   const feed=document.getElementById(\"news-feed\");\n   if(feed){\n    let note=document.getElementById(\"mn-news-source-status\");\n    if(!note){note=document.createElement(\"p\");note.id=\"mn-news-source-status\";note.style.cssText=\"font-size:12px;color:#C5C5C5;margin:10px 0\";feed.before(note);}\n    note.textContent=(i===2?\"Última coleta de segurança: \":\"Última coleta: \")+new Intl.DateTimeFormat(\"pt-BR\",{dateStyle:\"short\",timeStyle:\"short\",timeZone:\"America/Sao_Paulo\"}).format(new Date(data.updated_at_utc))+\" · Brasília\";\n   }\n   return response;\n  }catch(e){}\n }\n throw Error(\"Não foi possível consultar a base de notícias neste momento\");\n}".replace('__FALLBACK__',JSON.stringify(new URL('./data/market-news-fallback.json',location.href).href));
+  doc.head.insertBefore(newsLoader,baseTag.nextSibling);
+  const newsPhotoBase="https://raw.githubusercontent.com/inteligencia-design/Mundonovo/main/data/";
+  doc.querySelectorAll('script:not([src])').forEach(el=>{
+   if(el===newsLoader)return;
+   el.textContent=el.textContent.replaceAll('fetch("data/market-news.json",{cache:"no-store"})','mnFetchMarketNews()').replace('const url=n.image&&n.image.url;','const originalPhoto=n.image&&n.image.url;const url=typeof originalPhoto==="string"&&/^\\.\\/data\\/news-images\\/[a-f0-9]{24}\\.jpg$/.test(originalPhoto)?'+JSON.stringify(newsPhotoBase)+'+originalPhoto.slice(7):originalPhoto;').replace('A primeira coleta ainda não foi publicada','A base de notícias não respondeu nesta consulta');
+  });
+ }
  if(screen==='home'){const style=doc.createElement('style');style.textContent='#mn-logout-footer{display:flex;justify-content:center;padding:8px 12px 10px;margin-top:4px;border-top:1px solid #51452e;transition:border-color .2s,box-shadow .2s}#mn-logout-footer:hover{border-top-color:#d4af37;box-shadow:inset 0 1px 0 #d4af37,0 -3px 14px #d4af3726}#mn-logout{background:#080808;color:#fff;border:1px solid #d4af37;border-radius:5px;padding:6px 18px;font:700 16px system-ui;cursor:pointer}#mn-logout:hover{box-shadow:0 0 10px #d4af3766}';doc.head.append(style);const card11=doc.createElement('a');card11.href=new URL('?page=comex',location.href).href;card11.id='mn-comex-card11';card11.className='portal-card';
  const earthPoster=new URL('./assets/card11-earth.webp',location.href).href;
  const earthVideo=new URL('./mundo-novo-loop-v3.mp4#t=2',location.href).href;

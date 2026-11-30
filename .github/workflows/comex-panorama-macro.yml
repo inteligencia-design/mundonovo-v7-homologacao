@@ -1,0 +1,76 @@
+name: Mundo Comex panorama macro
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/comex-panorama-macro.yml']
+  workflow_dispatch:
+  schedule:
+    - cron: '35 13 * * 1-5'
+permissions:
+  contents: write
+concurrency:
+  group: comex-panorama-homologacao
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v5
+      - name: Coletar comércio exterior brasileiro sem filtro de NCM
+        run: |
+          python3 - <<'PY'
+          import json, datetime, pathlib
+          from urllib.request import Request,urlopen
+          api='https://api-comexstat.mdic.gov.br'
+          def req(path,p=None):
+              r=Request(api+path,data=json.dumps(p).encode() if p else None,headers={'Content-Type':'application/json','Accept':'application/json'})
+              with urlopen(r,timeout=90) as f: d=json.load(f)
+              if d.get('success') is not True: raise ValueError(str(d))
+              return d['data']
+          def shift(m,n):
+              y,k=map(int,m.split('-')); v=y*12+k-1+n
+              return f'{v//12:04d}-{v%12+1:02d}'
+          updated=req('/general/dates/updated')
+          end=f'{int(updated["year"]):04d}-{int(updated["monthNumber"]):02d}'
+          start=shift(end,-23)
+          out=[]; reconciled=[]
+          for flow in ('import','export'):
+              metrics={'metricKG':'kg','metricFOB':'fob'}
+              if flow=='import': metrics.update({'metricCIF':'cif','metricFreight':'freight','metricInsurance':'insurance'})
+              for a in (start,shift(start,12)):
+                  b=shift(a,11)
+                  base={'flow':flow,'monthDetail':True,'period':{'from':a,'to':b},'filters':[],'metrics':list(metrics)}
+                  rows=req('/general?language=pt',dict(base,details=['country']))['list']
+                  totals=req('/general?language=pt',dict(base,details=[]))['list']
+                  def month(r): return f'{int(r["year"]):04d}-{int(r["monthNumber"]):02d}'
+                  def num(v): return int(v) if v is not None and v!='' else None
+                  seen=set()
+                  for r in rows:
+                      m=month(r); c=r.get('country')
+                      if not c or not a<=m<=b or (m,c) in seen: raise ValueError('Granularidade inválida')
+                      seen.add((m,c))
+                      x={'month':m,'flow':flow,'country':c,'product':None,'ncmCode':None,'state':None,'via':None,'urf':None,'dept':None,'cat':None,'seg':None}
+                      for k in ('kg','fob','cif','freight','insurance'): x[k]=None
+                      for k,v in metrics.items(): x[v]=num(r.get(k))
+                      out.append(x)
+                  for i in range(12):
+                      m=shift(a,i); rr=[r for r in rows if month(r)==m]; tt=[r for r in totals if month(r)==m]
+                      if len(tt)!=1 or not rr: raise ValueError('Mês sem total: '+m)
+                      for k in metrics:
+                          vv=[num(r.get(k)) for r in rr]; expected=num(tt[0].get(k))
+                          if expected is None or any(v is None for v in vv) or sum(vv)!=expected: raise ValueError(f'Falha de conciliação {flow} {m} {k}')
+                      reconciled.append({'flow':flow,'month':m,'kg':num(tt[0]['metricKG']),'fob':num(tt[0]['metricFOB'])})
+          obj={'scope':'all-brazil-trade','source':api,'officialUpdated':updated.get('updated'),'firstMonth':start,'latestMonth':end,'rows':out,'reconciled':reconciled}
+          p=pathlib.Path('data/comex-panorama-macro.json');p.parent.mkdir(exist_ok=True);p.write_text(json.dumps(obj,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
+          print(json.dumps({'first':start,'last':end,'rows':len(out),'reconciledMonths':len(reconciled),'latest': [x for x in reconciled if x['month']==end]},ensure_ascii=False))
+          PY
+      - name: Gravar somente a base pública homologada
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/comex-panorama-macro.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Atualiza panorama macro Comex Stat validado'
+          git pull --rebase origin main
+          git push origin HEAD:main

@@ -6,7 +6,7 @@ const endpoint='https://hdsjwbgnlfqgnlidthrc.supabase.co/functions/v1/portal-v7'
 const key='mundonovo.v7.homologacao.session';
 const base='https://inteligencia-design.github.io/Mundonovo-global-oils/';
 const paths={'calculadora.html':'calculator','teste-bolsas.html':'stocks','logistica.html':'shipping','refinarias.html':'refineries','contratos.html':'contracts','outros-produtos.html':'products','curva-mensal.html':'curve'};
-const sections=['home','quotes','supply','news','intelligence'];
+const sections=['home','quotes','supply','news','intelligence','comex'];
 const all=[...sections,...Object.values(paths)];
 const q=new URLSearchParams(location.search), screen=q.get('page')||'home';
 const token=localStorage.getItem(key), notice=document.querySelector('#notice');
@@ -17,6 +17,13 @@ document.querySelector('#logout').onclick=async()=>{try{const r=await api('logou
  if(!token){login();return}
  const returning=sessionStorage.getItem('mn.v7.return');sessionStorage.removeItem('mn.v7.return');
  if(!q.has('page')&&returning&&returning!=='home'&&all.includes(returning)){location.replace('?page='+returning);return}
+ if(screen==='comex'){
+  const validation=await api('validate');
+  if(validation.status===401){if(localStorage.getItem(key)===token)localStorage.removeItem(key);login();return}
+  if(validation.status!==204){notice.textContent='Não foi possível validar a sessão.';return}
+  const frame=document.createElement('iframe');frame.title='Mundo Comex | Card 11';frame.src='./mundo-comex.html';
+  document.body.append(frame);notice.textContent='';return;
+ }
  const response=await api('screen');
  if(response.status===401){localStorage.removeItem(key);login();return}
  document.querySelector('#logout').hidden = screen !== 'home';
@@ -31,58 +38,18 @@ document.querySelector('#logout').onclick=async()=>{try{const r=await api('logou
  }
  const doc=new DOMParser().parseFromString(html,'text/html');
  const baseTag=doc.createElement('base');baseTag.href=base;doc.head.prepend(baseTag);
- if(screen==='home'){const style=doc.createElement('style');style.textContent='#mn-logout-footer{display:flex;justify-content:center;padding:8px 12px 10px;margin-top:4px;border-top:1px solid #51452e;transition:border-color .2s,box-shadow .2s}#mn-logout-footer:hover{border-top-color:#d4af37;box-shadow:inset 0 1px 0 #d4af37,0 -3px 14px #d4af3726}#mn-logout{background:#080808;color:#fff;border:1px solid #d4af37;border-radius:5px;padding:6px 18px;font:700 16px system-ui;cursor:pointer}#mn-logout:hover{box-shadow:0 0 10px #d4af3766}';doc.head.append(style);const footer=doc.createElement('footer');footer.id='mn-logout-footer';const button=doc.createElement('button');button.type='button';button.id='mn-logout';button.textContent='Sair';footer.append(button);doc.body.append(footer);}
+ if(screen==='home'){const style=doc.createElement('style');style.textContent='#mn-logout-footer{display:flex;justify-content:center;padding:8px 12px 10px;margin-top:4px;border-top:1px solid #51452e;transition:border-color .2s,box-shadow .2s}#mn-logout-footer:hover{border-top-color:#d4af37;box-shadow:inset 0 1px 0 #d4af37,0 -3px 14px #d4af3726}#mn-logout{background:#080808;color:#fff;border:1px solid #d4af37;border-radius:5px;padding:6px 18px;font:700 16px system-ui;cursor:pointer}#mn-logout:hover{box-shadow:0 0 10px #d4af3766}';doc.head.append(style);const card11=doc.createElement('a');card11.href=new URL('?page=comex',location.href).href;card11.id='mn-comex-card11';
+ card11.style.cssText='display:block;margin:10px auto;padding:20px;max-width:calc(100% - 24px);box-sizing:border-box;background:#080808;color:#fff;border:1px solid #D4AF37;border-radius:10px;text-decoration:none;font:700 18px system-ui;transition:box-shadow .25s';
+ const title11=doc.createElement('div');title11.textContent='11 | MUNDO COMEX';
+ const sub11=doc.createElement('div');sub11.textContent='Inteligência Global de Comércio Exterior e Commodities';sub11.style.cssText='font-size:12px;color:#95A2AA;margin-top:6px';card11.append(title11,sub11);
+ const cs=doc.createElement('style');cs.textContent='#mn-comex-card11:hover{box-shadow:inset 0 0 22px #D4AF3766}';doc.head.append(cs);
+ doc.body.append(card11);
+ const footer=doc.createElement('footer');footer.id='mn-logout-footer';const button=doc.createElement('button');button.type='button';button.id='mn-logout';button.textContent='Sair';footer.append(button);doc.body.append(footer);}
  const frame=document.createElement('iframe');frame.title='Portal Mundo Novo';
  const operational=['contracts','curve','calculator'].includes(screen);
  frame.setAttribute('sandbox','allow-scripts allow-forms allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-same-origin');
  const bridge=doc.createElement('script');
- bridge.textContent=(screen==='home'?'document.addEventListener(\"click\",e=>{if(e.target.closest(\"#mn-logout\"))parent.postMessage({mnLogout:true},'+JSON.stringify(location.origin)+')},true);':'')+'const mnPageSearch='+JSON.stringify(location.search)+';document.addEventListener("click",e=>{const a=e.target.closest("a[href]");if(!a)return;const raw=a.getAttribute("href");if(raw.startsWith("#"))return;const u=new URL(raw,document.baseURI);if(!u.href.startsWith('+JSON.stringify(base)+'))return;const file=u.pathname.split("/").pop();const routes='+JSON.stringify(paths)+';const p=routes[file]||((!file||file==="index.html")?(u.searchParams.get("page")||"home"):null);if(p){e.preventDefault();parent.postMessage({mnNavigate:p},'+JSON.stringify(location.origin)+')}},true);';
- doc.head.insertBefore(bridge,baseTag.nextSibling);
- doc.querySelectorAll('script:not([src])').forEach(el=>{if(el!==bridge)el.textContent=el.textContent.replace(/\b(?:window\.)?location\.search\b/g,'mnPageSearch')});
- doc.querySelectorAll('script[src$="tv-auto-update.js"]').forEach(el=>el.remove());
- window.addEventListener('message',async event=>{if(event.source!==frame.contentWindow)return;if(event.data?.mnLogout===true){try{const result=await api('logout');if(!result.ok&&result.status!==401)throw Error();localStorage.removeItem(key);sessionStorage.removeItem('mn.v7.return');location.replace('index.html')}catch{notice.textContent='Não foi possível sair. Tente novamente.'}return}if(all.includes(event.data?.mnNavigate))location.assign('?page='+event.data.mnNavigate)});
- frame.srcdoc='<!doctype html>'+doc.documentElement.outerHTML;document.body.append(frame);notice.textContent='';
-})().catch(()=>notice.textContent='Não foi possível carregar a página. Atualize para tentar novamente.');
-</script></html>
-<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Central de Inteligência | Mundo Novo</title>
-<style>html,body{margin:0;height:100%;background:#080808;color:white;font:16px system-ui}body{display:flex;flex-direction:column}nav{display:none!important;padding:6px 16px;display:flex;gap:18px;align-items:center;justify-content:flex-end}a,button{color:white;background:#191919;border:1px solid #806a32;border-radius:5px;padding:6px 12px;font:inherit;text-decoration:none}iframe{width:100%;flex:1;border:0}#notice{margin:1rem}#notice:empty{display:none}</style>
-<nav hidden><a href="portal-v7.html">Central de Inteligência</a><button id="logout" hidden>Sair</button></nav><p id="notice" role="status">Verificando acesso…</p>
-<script>
-const endpoint='https://hdsjwbgnlfqgnlidthrc.supabase.co/functions/v1/portal-v7';
-const key='mundonovo.v7.homologacao.session';
-const base='https://inteligencia-design.github.io/Mundonovo-global-oils/';
-const paths={'calculadora.html':'calculator','teste-bolsas.html':'stocks','logistica.html':'shipping','refinarias.html':'refineries','contratos.html':'contracts','outros-produtos.html':'products','curva-mensal.html':'curve'};
-const sections=['home','quotes','supply','news','intelligence'];
-const all=[...sections,...Object.values(paths)];
-const q=new URLSearchParams(location.search), screen=q.get('page')||'home';
-const token=localStorage.getItem(key), notice=document.querySelector('#notice');
-function login(){sessionStorage.setItem('mn.v7.return',all.includes(screen)?screen:'home');location.replace('index.html?next=portal-v7.html')}
-async function api(action){return fetch(endpoint,{method:'POST',cache:'no-store',headers:{Authorization:'Bearer '+token,'Content-Type':'application/json'},body:JSON.stringify({action,screen})})}
-document.querySelector('#logout').onclick=async()=>{try{const r=await api('logout');if(!r.ok&&r.status!==401)throw Error();localStorage.removeItem(key);sessionStorage.removeItem('mn.v7.return');location.replace('index.html')}catch{notice.textContent='Não foi possível sair. Tente novamente.'}};
-(async()=>{
- if(!token){login();return}
- const returning=sessionStorage.getItem('mn.v7.return');sessionStorage.removeItem('mn.v7.return');
- if(!q.has('page')&&returning&&returning!=='home'&&all.includes(returning)){location.replace('?page='+returning);return}
- const response=await api('screen');
- if(response.status===401){localStorage.removeItem(key);login();return}
- document.querySelector('#logout').hidden = screen !== 'home';
- document.querySelector('nav').hidden=false;
- if(response.status===403){notice.textContent='Sua conta não tem acesso a este módulo.';return}
- if(!response.ok)throw Error();
- let {html}=await response.json();
- if(screen==='refineries'){
-  const catalog=await api('refinery-catalog');if(!catalog.ok)throw Error();
-  const data=JSON.stringify(await catalog.json()).replace(/</g,'\\u003c');
-  html=html.replace('await import("./assets/js/portal-v7-resource.js")',()=> '({loadRefineryCatalog:async()=>'+ '('+data+')})');
- }
- const doc=new DOMParser().parseFromString(html,'text/html');
- const baseTag=doc.createElement('base');baseTag.href=base;doc.head.prepend(baseTag);
- if(screen==='home'){const footer=doc.createElement('footer');footer.style.cssText='display:flex;justify-content:center;padding:20px 12px 28px;margin-top:24px;border-top:1px solid #51452e';const button=doc.createElement('button');button.type='button';button.id='mn-logout';button.textContent='Sair';button.style.cssText='background:#191919;color:#fff;border:1px solid #806a32;border-radius:5px;padding:8px 16px;font:inherit;cursor:pointer';footer.append(button);doc.body.append(footer);}
- const frame=document.createElement('iframe');frame.title='Portal Mundo Novo';
- const operational=['contracts','curve','calculator'].includes(screen);
- frame.setAttribute('sandbox','allow-scripts allow-forms allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-same-origin');
- const bridge=doc.createElement('script');
- bridge.textContent=(screen==='home'?'document.addEventListener(\"click\",e=>{if(e.target.closest(\"#mn-logout\"))parent.postMessage({mnLogout:true},'+JSON.stringify(location.origin)+')},true);':'')+'const mnPageSearch='+JSON.stringify(location.search)+';document.addEventListener("click",e=>{const a=e.target.closest("a[href]");if(!a)return;const raw=a.getAttribute("href");if(raw.startsWith("#"))return;const u=new URL(raw,document.baseURI);if(!u.href.startsWith('+JSON.stringify(base)+'))return;const file=u.pathname.split("/").pop();const routes='+JSON.stringify(paths)+';const p=routes[file]||((!file||file==="index.html")?(u.searchParams.get("page")||"home"):null);if(p){e.preventDefault();parent.postMessage({mnNavigate:p},'+JSON.stringify(location.origin)+')}},true);';
+ bridge.textContent=(screen==='home'?'document.addEventListener(\"click\",e=>{if(e.target.closest(\"#mn-logout\"))parent.postMessage({mnLogout:true},'+JSON.stringify(location.origin)+')},true);':'')+'const mnPageSearch='+JSON.stringify(location.search)+';document.addEventListener("click",e=>{const a=e.target.closest("a[href]");if(!a)return;if(a.id==="mn-comex-card11"){e.preventDefault();parent.postMessage({mnNavigate:"comex"},new URL(document.baseURI).origin);return;}const raw=a.getAttribute("href");if(raw.startsWith("#"))return;const u=new URL(raw,document.baseURI);if(!u.href.startsWith('+JSON.stringify(base)+'))return;const file=u.pathname.split("/").pop();const routes='+JSON.stringify(paths)+';const p=routes[file]||((!file||file==="index.html")?(u.searchParams.get("page")||"home"):null);if(p){e.preventDefault();parent.postMessage({mnNavigate:p},'+JSON.stringify(location.origin)+')}},true);';
  doc.head.insertBefore(bridge,baseTag.nextSibling);
  doc.querySelectorAll('script:not([src])').forEach(el=>{if(el!==bridge)el.textContent=el.textContent.replace(/\b(?:window\.)?location\.search\b/g,'mnPageSearch')});
  doc.querySelectorAll('script[src$="tv-auto-update.js"]').forEach(el=>el.remove());

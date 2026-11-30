@@ -43,6 +43,7 @@ jobs:
                   base={'flow':flow,'monthDetail':True,'period':{'from':a,'to':b},'filters':[],'metrics':list(metrics)}
                   rows=req('/general?language=pt',dict(base,details=['country']))['list']
                   totals=req('/general?language=pt',dict(base,details=[]))['list']
+                  print('DEBUG',flow,a,b,'country rows',len(rows),'first country',rows[:1],'totals',totals[:3],flush=True)
                   def month(r): return f'{int(r["year"]):04d}-{int(r["monthNumber"]):02d}'
                   def num(v): return int(v) if v is not None and v!='' else None
                   seen=set()
@@ -56,7 +57,10 @@ jobs:
                       out.append(x)
                   for i in range(12):
                       m=shift(a,i); rr=[r for r in rows if month(r)==m]; tt=[r for r in totals if month(r)==m]
-                      if len(tt)!=1 or not rr: raise ValueError('Mês sem total: '+m)
+                      if len(tt)!=1 or not rr:
+                          one=dict(base,period={'from':m,'to':m},monthDetail=False,details=[])
+                          tt=req('/general?language=pt',one)['list']
+                          if len(tt)!=1 or not rr: raise ValueError('Mês sem total: '+m+' '+str(tt[:2]))
                       for k in metrics:
                           vv=[num(r.get(k)) for r in rr]; expected=num(tt[0].get(k))
                           if expected is None or any(v is None for v in vv) or sum(vv)!=expected: raise ValueError(f'Falha de conciliação {flow} {m} {k}')

@@ -34,37 +34,35 @@ jobs:
           updated=req('/general/dates/updated')
           end=f'{int(updated["year"]):04d}-{int(updated["monthNumber"]):02d}'
           start=shift(end,-23)
-          out=[]; reconciled=[]
-          for flow in ('import','export'):
+          from concurrent.futures import ThreadPoolExecutor
+          def collect(job):
+              flow,m=job
               metrics={'metricKG':'kg','metricFOB':'fob'}
               if flow=='import': metrics.update({'metricCIF':'cif','metricFreight':'freight','metricInsurance':'insurance'})
-              for a in (start,shift(start,12)):
-                  b=shift(a,11)
-                  base={'flow':flow,'monthDetail':True,'period':{'from':a,'to':b},'filters':[],'metrics':list(metrics)}
-                  rows=req('/general?language=pt',dict(base,details=['country']))['list']
-                  totals=req('/general?language=pt',dict(base,details=[]))['list']
-                  print('DEBUG',flow,a,b,'country rows',len(rows),'first country',rows[:1],'totals',totals[:3],flush=True)
-                  def month(r): return f'{int(r["year"]):04d}-{int(r["monthNumber"]):02d}'
-                  def num(v): return int(v) if v is not None and v!='' else None
-                  seen=set()
-                  for r in rows:
-                      m=month(r); c=r.get('country')
-                      if not c or not a<=m<=b or (m,c) in seen: raise ValueError('Granularidade inválida')
-                      seen.add((m,c))
-                      x={'month':m,'flow':flow,'country':c,'product':None,'ncmCode':None,'state':None,'via':None,'urf':None,'dept':None,'cat':None,'seg':None}
-                      for k in ('kg','fob','cif','freight','insurance'): x[k]=None
-                      for k,v in metrics.items(): x[v]=num(r.get(k))
-                      out.append(x)
-                  for i in range(12):
-                      m=shift(a,i); rr=[r for r in rows if month(r)==m]; tt=[r for r in totals if month(r)==m]
-                      if len(tt)!=1 or not rr:
-                          one=dict(base,period={'from':m,'to':m},monthDetail=False,details=[])
-                          tt=req('/general?language=pt',one)['list']
-                          if len(tt)!=1 or not rr: raise ValueError('Mês sem total: '+m+' '+str(tt[:2]))
-                      for k in metrics:
-                          vv=[num(r.get(k)) for r in rr]; expected=num(tt[0].get(k))
-                          if expected is None or any(v is None for v in vv) or sum(vv)!=expected: raise ValueError(f'Falha de conciliação {flow} {m} {k}')
-                      reconciled.append({'flow':flow,'month':m,'kg':num(tt[0]['metricKG']),'fob':num(tt[0]['metricFOB'])})
+              base={'flow':flow,'monthDetail':False,'period':{'from':m,'to':m},'filters':[],'metrics':list(metrics)}
+              rows=req('/general?language=pt',dict(base,details=['country']))['list']
+              totals=req('/general?language=pt',dict(base,details=[]))['list']
+              if len(totals)!=1 or not rows: raise ValueError(f'Mês sem detalhe ou total: {flow} {m}, linhas={len(rows)}, totais={len(totals)}')
+              def num(v): return int(v) if v is not None and v!='' else None
+              seen=set(); result=[]
+              for r in rows:
+                  c=r.get('country')
+                  if not c or c in seen: raise ValueError('Granularidade inválida: '+str(c))
+                  seen.add(c)
+                  x={'month':m,'flow':flow,'country':c,'product':None,'ncmCode':None,'state':None,'via':None,'urf':None,'dept':None,'cat':None,'seg':None}
+                  for k in ('kg','fob','cif','freight','insurance'): x[k]=None
+                  for k,v in metrics.items(): x[v]=num(r.get(k))
+                  result.append(x)
+              for k in metrics:
+                  vv=[num(r.get(k)) for r in rows]; expected=num(totals[0].get(k))
+                  if expected is None or any(v is None for v in vv) or sum(vv)!=expected: raise ValueError(f'Falha de conciliação {flow} {m} {k}: {sum(v for v in vv if v is not None)} vs {expected}')
+              return result,{'flow':flow,'month':m,'kg':num(totals[0]['metricKG']),'fob':num(totals[0]['metricFOB'])}
+          out=[]; reconciled=[]
+          jobs=[(flow,shift(start,i)) for flow in ('import','export') for i in range(24)]
+          with ThreadPoolExecutor(max_workers=4) as pool:
+              for rows,total in pool.map(collect,jobs):
+                  out.extend(rows);reconciled.append(total)
+                  print('OK',total['flow'],total['month'],len(rows),flush=True)
           obj={'scope':'all-brazil-trade','source':api,'officialUpdated':updated.get('updated'),'firstMonth':start,'latestMonth':end,'rows':out,'reconciled':reconciled}
           p=pathlib.Path('data/comex-panorama-macro.json');p.parent.mkdir(exist_ok=True);p.write_text(json.dumps(obj,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
           print(json.dumps({'first':start,'last':end,'rows':len(out),'reconciledMonths':len(reconciled),'latest': [x for x in reconciled if x['month']==end]},ensure_ascii=False))

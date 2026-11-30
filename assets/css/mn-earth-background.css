@@ -16,3 +16,18 @@
 @media screen and (max-width: 700px) {
   html.mn-earth-page { background-position: 58% center !important; }
 }
+
+/* Card 01: the legacy full-width section has an opaque background.
+   Reveal the shared Earth behind the section and in the grid gutters.
+   Individual quotation/chart cards retain their own dark backgrounds. */
+@media screen {
+  html.mn-earth-page body[data-portal-page="quotes"] #executive-section-1,
+  html.mn-earth-page body[data-portal-page="quotes"] #verified-market-charts {
+    background: transparent !important;
+  }
+  html.mn-earth-page body[data-portal-page="quotes"] #executive-section-1 > .exec18-hero {
+    background-image: linear-gradient(90deg, rgba(8,8,8,.85), rgba(8,8,8,.65) 48%, rgba(8,8,8,.35)), url("../card11-earth.webp") !important;
+    background-size: cover !important;
+    background-position: center 52% !important;
+  }
+}

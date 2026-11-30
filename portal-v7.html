@@ -21,7 +21,7 @@ document.querySelector('#logout').onclick=async()=>{try{const r=await api('logou
   const validation=await api('validate');
   if(validation.status===401){if(localStorage.getItem(key)===token)localStorage.removeItem(key);login();return}
   if(validation.status!==204){notice.textContent='Não foi possível validar a sessão.';return}
-  const frame=document.createElement('iframe');frame.title='Mundo Comex | Card 11';frame.src='./mundo-comex.html?v=radar-20261130-3';
+  const frame=document.createElement('iframe');frame.title='Mundo Comex | Card 11';frame.src='./mundo-comex.html?v=macro-20261130-4';
   document.body.append(frame);notice.textContent='';return;
  }
  const response=await api('screen');

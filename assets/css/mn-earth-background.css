@@ -1,0 +1,18 @@
+/* Mundo Novo Trade — identidade visual das páginas internas.
+   Apenas fundo da página; não modifica painéis, gráficos, formulários ou impressão. */
+@media screen {
+  html.mn-earth-page {
+    background-color: #080808 !important;
+    background-image: linear-gradient(rgba(8,8,8,.65),rgba(8,8,8,.65)), url("../card11-earth.webp") !important;
+    background-repeat: no-repeat !important;
+    background-position: center center !important;
+    background-size: cover !important;
+    background-attachment: fixed !important;
+  }
+  html.mn-earth-page > body {
+    background: transparent !important;
+  }
+}
+@media screen and (max-width: 700px) {
+  html.mn-earth-page { background-position: 58% center !important; }
+}

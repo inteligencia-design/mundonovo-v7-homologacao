@@ -38,6 +38,12 @@ document.querySelector('#logout').onclick=async()=>{try{const r=await api('logou
  }
  const doc=new DOMParser().parseFromString(html,'text/html');
  const baseTag=doc.createElement('base');baseTag.href=base;doc.head.prepend(baseTag);
+ if(screen!=='home'){
+  doc.documentElement.classList.add('mn-earth-page');
+  const earthStyle=doc.createElement('link');earthStyle.rel='stylesheet';
+  earthStyle.href=new URL('./assets/css/mn-earth-background.css?v=20261130-1',location.href).href;
+  doc.head.append(earthStyle);
+ }
  if(screen==='home'){const style=doc.createElement('style');style.textContent='#mn-logout-footer{display:flex;justify-content:center;padding:8px 12px 10px;margin-top:4px;border-top:1px solid #51452e;transition:border-color .2s,box-shadow .2s}#mn-logout-footer:hover{border-top-color:#d4af37;box-shadow:inset 0 1px 0 #d4af37,0 -3px 14px #d4af3726}#mn-logout{background:#080808;color:#fff;border:1px solid #d4af37;border-radius:5px;padding:6px 18px;font:700 16px system-ui;cursor:pointer}#mn-logout:hover{box-shadow:0 0 10px #d4af3766}';doc.head.append(style);const card11=doc.createElement('a');card11.href=new URL('?page=comex',location.href).href;card11.id='mn-comex-card11';card11.className='portal-card';
  const earthPoster=new URL('./assets/card11-earth.webp',location.href).href;
  const earthVideo=new URL('./mundo-novo-loop-v3.mp4#t=2',location.href).href;

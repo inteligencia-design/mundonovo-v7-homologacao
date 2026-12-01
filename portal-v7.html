@@ -79,38 +79,34 @@ document.querySelector('#logout').onclick=async()=>{try{const r=await api('logou
    el.textContent=el.textContent.replaceAll('fetch("data/market-news.json",{cache:"no-store"})','mnFetchMarketNews()').replace('const url=n.image&&n.image.url;','const originalPhoto=n.image&&n.image.url;const url=typeof originalPhoto==="string"&&/^\\.\\/data\\/news-images\\/[a-f0-9]{24}\\.jpg$/.test(originalPhoto)?'+JSON.stringify(newsPhotoBase)+'+originalPhoto.slice(7):originalPhoto;').replace('A primeira coleta ainda não foi publicada','A base de notícias não respondeu nesta consulta');
   });
  }
- if(screen==='home'){const style=doc.createElement('style');style.textContent='#mn-logout-footer{display:flex;justify-content:center;padding:8px 12px 10px;margin-top:4px;border-top:1px solid #51452e;transition:border-color .2s,box-shadow .2s}#mn-logout-footer:hover{border-top-color:#d4af37;box-shadow:inset 0 1px 0 #d4af37,0 -3px 14px #d4af3726}#mn-logout{background:#080808;color:#fff;border:1px solid #d4af37;border-radius:5px;padding:6px 18px;font:700 16px system-ui;cursor:pointer}#mn-logout:hover{box-shadow:0 0 10px #d4af3766}';doc.head.append(style);const card11=doc.createElement('a');card11.href=new URL('?page=comex',location.href).href;card11.id='mn-comex-card11';card11.className='portal-card';
+ if(screen==='home'){const style=doc.createElement('style');style.textContent='#mn-logout-footer{display:flex;justify-content:center;padding:8px 12px 10px;margin-top:4px;border-top:1px solid #51452e;transition:border-color .2s,box-shadow .2s}#mn-logout-footer:hover{border-top-color:#d4af37;box-shadow:inset 0 1px 0 #d4af37,0 -3px 14px #d4af3726}#mn-logout{background:#080808;color:#fff;border:1px solid #d4af37;border-radius:5px;padding:6px 18px;font:700 16px system-ui;cursor:pointer}#mn-logout:hover{box-shadow:0 0 10px #d4af3766}';doc.head.append(style);const cardGrid=doc.querySelector('.portal-card-grid');
+ const credits=cardGrid?.querySelector('.liquid-image-credits');
+ const preceding=cardGrid?.querySelector('a.portal-card[href="outros-produtos.html"]');
  const earthPoster=new URL('./assets/card11-earth.webp',location.href).href;
- const earthVideo=new URL('./mundo-novo-loop-v3.mp4#t=2',location.href).href;
- const bg=doc.createElement('video');bg.className='mn-comex-earth-fallback';bg.setAttribute('muted','');bg.setAttribute('playsinline','');bg.setAttribute('preload','metadata');bg.setAttribute('aria-hidden','true');bg.setAttribute('tabindex','-1');bg.setAttribute('poster',earthPoster);bg.src=earthVideo;card11.append(bg);
- const title11=doc.createElement('span');title11.className='portal-card-title';title11.textContent='11 | MUNDO COMEX';
- const sub11=doc.createElement('span');sub11.className='portal-card-description';sub11.textContent='Inteligência Global de Comércio Exterior e Commodities';
- const action11=doc.createElement('span');action11.className='portal-card-action';action11.textContent='ACESSAR MUNDO COMEX →';card11.append(title11,sub11,action11);
- const cs=doc.createElement('style');cs.id='mn-comex-approved-banner';cs.textContent='body[data-portal-page="home"] .portal-card#mn-comex-card11{grid-column:1/-1;position:relative;isolation:isolate;overflow:hidden;justify-content:center;box-sizing:border-box;padding-left:5%!important;padding-right:5%!important;gap:8px!important;background:#080808!important;border:1px solid #806a32!important;transition:border-color .25s ease,box-shadow .25s ease!important}body[data-portal-page="home"] #mn-comex-card11::before{display:none!important}body[data-portal-page="home"] #mn-comex-card11::after{inset:0!important;background-image:linear-gradient(90deg,#080808 0%,rgba(8,8,8,.95) 24%,rgba(8,8,8,.72) 49%,rgba(8,8,8,.22) 75%,rgba(8,8,8,.12) 100%),url("'+earthPoster+'")!important;background-size:100% 100%,cover!important;background-position:center,center 52%!important;z-index:-1!important;transform:none!important;pointer-events:none}#mn-comex-card11 .mn-comex-earth-fallback{position:absolute;inset:0 0 0 26%;width:74%;height:100%;object-fit:cover;object-position:center;z-index:-2;pointer-events:none}body[data-portal-page="home"] #mn-comex-card11 .portal-card-title{position:relative;z-index:1;max-width:none;font-size:clamp(19px,2.15vw,32px)!important;font-weight:800;color:#D4AF37!important;letter-spacing:.015em!important;text-shadow:0 2px 10px #000}body[data-portal-page="home"] #mn-comex-card11 .portal-card-description{position:relative;z-index:1;max-width:85%;color:#C7CDD0!important;font-weight:650;text-shadow:0 2px 10px #000}body[data-portal-page="home"] #mn-comex-card11 .portal-card-action{position:relative;z-index:1;margin-top:6px!important}body[data-portal-page="home"] #mn-comex-card11:hover,body[data-portal-page="home"] #mn-comex-card11:focus-visible{border-color:#D4AF37!important;box-shadow:inset 0 0 25px rgba(212,175,55,.45),0 0 22px rgba(212,175,55,.45)!important;transform:none!important}body[data-portal-page="home"] #mn-comex-card11:focus-visible{outline:2px solid #D4AF37;outline-offset:2px}@media(max-width:700px){body[data-portal-page="home"] #mn-comex-card11{padding-left:6%!important;padding-right:6%!important}body[data-portal-page="home"] #mn-comex-card11 .portal-card-description{max-width:95%}body[data-portal-page="home"] #mn-comex-card11::after{background-position:center,65% center!important}}@media(prefers-reduced-motion:reduce){body[data-portal-page="home"] #mn-comex-card11{transition:none!important}}';doc.head.append(cs);
- const cardGrid=doc.querySelector('.portal-card-grid');const credits=cardGrid?.querySelector('.liquid-image-credits');const preceding=cardGrid?.querySelector('a.portal-card[href="outros-produtos.html"]');if(credits&&credits.parentElement===cardGrid)cardGrid.insertBefore(card11,credits);else if(preceding&&preceding.parentElement===cardGrid)preceding.after(card11);else if(cardGrid)cardGrid.append(card11);else doc.body.append(card11);
- const card12=card11.cloneNode(true);
- card12.id='mn-portfolio-card12';
- card12.href=new URL('?page=portfolio',location.href).href;
- card12.querySelector('.portal-card-title').textContent='12 | INTELIGÊNCIA DE PORTFÓLIO';
- card12.querySelector('.portal-card-description').textContent='Inteligência Comercial e Expansão de Portfólio';
- card12.querySelector('.portal-card-action').textContent='ACESSAR INTELIGÊNCIA DE PORTFÓLIO →';
  const portfolioPoster='https://cdn.pixabay.com/photo/2018/07/14/11/33/earth-3537401_1280.jpg';
- const portfolioVideo=card12.querySelector('.mn-comex-earth-fallback');
- if(portfolioVideo)portfolioVideo.setAttribute('poster',portfolioPoster);
- const pair=doc.createElement('div');
- pair.id='mn-comex-portfolio-pair';
- card11.replaceWith(pair);pair.append(card11,card12);
- const pairCSS=doc.createElement('style');
- pairCSS.id='mn-comex-portfolio-shared-style';
- pairCSS.textContent=cs.textContent.replaceAll('mn-comex-card11','mn-portfolio-card12').replaceAll(earthPoster,portfolioPoster)
- +'#mn-comex-portfolio-pair{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:1fr;align-items:stretch;gap:12px;width:100%;min-width:0;max-width:100%;box-sizing:border-box}'
- +'body[data-portal-page="home"] #mn-comex-portfolio-pair>.portal-card{grid-column:auto!important;min-width:0!important;max-width:100%!important;width:100%!important;height:100%!important;min-height:245px!important;box-sizing:border-box!important}'
- +'body[data-portal-page="home"] #mn-comex-portfolio-pair>.portal-card :is(.portal-card-title,.portal-card-description,.portal-card-action){white-space:normal!important;overflow-wrap:anywhere;min-width:0;max-width:100%;box-sizing:border-box}'
- +'@media(max-width:700px){#mn-comex-portfolio-pair{grid-template-columns:minmax(0,1fr)}}';
- doc.head.append(pairCSS);
+ function buildIntelligenceCard(id,page,num,title,description,action,icon){
+  const card=doc.createElement('a');card.id=id;card.className='portal-card';card.href=new URL('?page='+page,location.href).href;
+  const iconWrap=doc.createElement('span');iconWrap.className='portal-card-icon';iconWrap.innerHTML=icon;
+  card.append(iconWrap);
+  for(const [cls,txt] of [['portal-card-num',num],['portal-card-title',title],['portal-card-description',description],['portal-card-action',action]]){
+   const node=doc.createElement('span');node.className=cls;node.textContent=txt;card.append(node);
+  }
+  return card;
+ }
+ const card11=buildIntelligenceCard('mn-comex-card11','comex','11 / COMÉRCIO EXTERIOR','MUNDO COMEX','Inteligência Global de Comércio Exterior e Commodities','ACESSAR MUNDO COMEX →','<svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="35"/><path d="M15 50H85M50 15V85M22 32H78M22 68H78M50 15C26 34 26 66 50 85M50 15C74 34 74 66 50 85"/></svg>');
+ const card12=buildIntelligenceCard('mn-portfolio-card12','portfolio','12 / EXPANSÃO COMERCIAL','INTELIGÊNCIA DE PORTFÓLIO','Inteligência Comercial e Expansão de Portfólio','ACESSAR INTELIGÊNCIA DE PORTFÓLIO →','<svg viewBox="0 0 100 100" aria-hidden="true"><rect x="36" y="12" width="28" height="20" rx="2"/><path d="M50 32V47M20 47H80M20 47V64M50 47V64M80 47V64"/><rect x="7" y="64" width="26" height="22" rx="2"/><rect x="37" y="64" width="26" height="22" rx="2"/><rect x="67" y="64" width="26" height="22" rx="2"/></svg>');
+ card11.style.setProperty('--banner','url("'+earthPoster+'")');
+ card12.style.setProperty('--banner','url("'+portfolioPoster+'")');
+ const cs=doc.createElement('style');cs.id='mn-comex-portfolio-banners';
+ cs.textContent='body[data-portal-page="home"] :is(#mn-comex-card11,#mn-portfolio-card12)::after{background-image:linear-gradient(90deg,rgba(0,0,0,.93) 0%,rgba(0,0,0,.80) 38%,rgba(0,0,0,.42) 72%,rgba(0,0,0,.24) 100%),var(--banner);background-size:cover;background-position:center 54%}body[data-portal-page="home"] :is(#mn-comex-card11,#mn-portfolio-card12){min-width:0;box-sizing:border-box}body[data-portal-page="home"] :is(#mn-comex-card11,#mn-portfolio-card12) :is(.portal-card-num,.portal-card-title,.portal-card-description,.portal-card-action){white-space:normal;overflow-wrap:anywhere;min-width:0}';
+ doc.head.append(cs);
+ if(credits&&credits.parentElement===cardGrid){cardGrid.insertBefore(card11,credits);cardGrid.insertBefore(card12,credits)}
+ else if(preceding&&preceding.parentElement===cardGrid){preceding.after(card11,card12)}
+ else if(cardGrid){cardGrid.append(card11,card12)}
+ else{doc.body.append(card11,card12)}
  const portfolioCredits=credits||doc.querySelector('.liquid-image-credits');
  const creditTarget=portfolioCredits||doc.createElement('div');
- if(!portfolioCredits){creditTarget.className='liquid-image-credits';creditTarget.style.cssText='grid-column:1/-1;text-align:center;font-size:12px;color:#95A2AA;overflow-wrap:anywhere';pair.after(creditTarget)}
+ if(!portfolioCredits){creditTarget.className='liquid-image-credits';creditTarget.style.cssText='grid-column:1/-1;text-align:center;font-size:12px;color:#95A2AA;overflow-wrap:anywhere';card12.after(creditTarget)}
  if(!creditTarget.querySelector('[data-mn-portfolio-credit]')){
   const credit=doc.createElement('span');credit.setAttribute('data-mn-portfolio-credit','');credit.append(doc.createTextNode(' · Portfólio: '));
   const creditLink=doc.createElement('a');creditLink.href='https://pixabay.com/illustrations/earth-network-blockchain-globe-3537401/';creditLink.target='_blank';creditLink.rel='noopener noreferrer';creditLink.textContent='geralt / Pixabay';

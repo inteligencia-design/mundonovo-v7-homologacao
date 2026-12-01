@@ -127,6 +127,18 @@ document.querySelector('#logout').onclick=async()=>{try{const r=await api('logou
   document.addEventListener('fullscreenchange',syncFull);document.addEventListener('webkitfullscreenchange',syncFull);
   frame.addEventListener('load',function(){try{const d=frame.contentDocument;const buttons=d.querySelectorAll('button');for(let i=0;i<buttons.length;i++){const b=buttons[i];if(b.textContent.trim().toUpperCase()==='ATIVAR MODO TV'){b.textContent='ATIVAR TELA CHEIA';b.addEventListener('click',function(){if(!active)switchFull();});break;}}}catch(e){}});
   controls.append(full,audio);
+  const videoMode=document.createElement('button');videoMode.type='button';videoMode.textContent='Vídeo + áudio (canto direito)';videoMode.hidden=true;
+  const audioMode=document.createElement('button');audioMode.type='button';audioMode.textContent='Somente áudio';audioMode.hidden=true;
+  const audioInfo=document.createElement('span');audioInfo.hidden=true;audioInfo.style.cssText='font-size:13px;color:#d4af37';audioInfo.textContent='Áudio exclusivo indisponível: aguardando fonte oficial de áudio da CNN Money. O YouTube exige player visível.';
+  const oldToggle=toggle.onclick;
+  toggle.onclick=function(){oldToggle();const open=toggle.getAttribute('aria-expanded')==='true';videoMode.hidden=audioMode.hidden=!open;audioInfo.hidden=true;};
+  const oldPlay=play.onclick;
+  function dockVideo(){player.style.cssText='position:fixed;right:12px;bottom:58px;width:360px;height:203px;min-width:200px;min-height:200px;border:1px solid #806a32;z-index:10000;background:#111;max-width:90vw';}
+  play.onclick=function(){dockVideo();oldPlay();};
+  videoMode.onclick=function(){audioInfo.hidden=true;dockVideo();if(player.hidden||!player.getAttribute('src'))oldPlay();};
+  audioMode.onclick=function(){audioInfo.hidden=false;status.textContent='Modo somente áudio depende de uma transmissão oficial independente.';};
+  controls.insertBefore(videoMode,play);controls.insertBefore(audioMode,play);controls.insertBefore(audioInfo,status);
+
 
  }
 

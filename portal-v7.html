@@ -75,5 +75,21 @@ document.querySelector('#logout').onclick=async()=>{try{const r=await api('logou
  doc.querySelectorAll('script[src$="tv-auto-update.js"]').forEach(el=>el.remove());
  window.addEventListener('message',async event=>{if(event.source!==frame.contentWindow)return;if(event.data?.mnLogout===true){try{const result=await api('logout');if(!result.ok&&result.status!==401)throw Error();localStorage.removeItem(key);sessionStorage.removeItem('mn.v7.return');location.replace('index.html')}catch{notice.textContent='Não foi possível sair. Tente novamente.'}return}if(all.includes(event.data?.mnNavigate))location.assign('?page='+event.data.mnNavigate)});
  frame.srcdoc='<!doctype html>'+doc.documentElement.outerHTML;document.body.append(frame);notice.textContent='';
+ if(screen==='stocks'){
+  const controls=document.createElement('section');
+  controls.setAttribute('aria-label','Modo TV CNN Money');
+  controls.style.cssText='display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:8px;background:#111;border-top:1px solid #806a32';
+  const toggle=document.createElement('button');toggle.type='button';toggle.textContent='CNN Money | abrir player';toggle.setAttribute('aria-expanded','false');
+  const status=document.createElement('span');status.setAttribute('role','status');status.style.cssText='font-size:13px;color:#ddd';
+  const official=document.createElement('a');official.href='https://www.cnnbrasil.com.br/ao-vivo/cnn-money/';official.target='_blank';official.rel='noopener noreferrer';official.textContent='Transmissão oficial';
+  const player=document.createElement('iframe');player.title='CNN Money — player YouTube';player.hidden=true;player.style.cssText='flex:none;width:300px;height:180px;border:0;max-width:100%';player.setAttribute('sandbox','allow-scripts allow-same-origin allow-presentation');player.setAttribute('allow','autoplay; encrypted-media; fullscreen');player.referrerPolicy='strict-origin-when-cross-origin';
+  const field=document.createElement('input');field.type='text';field.placeholder='ID do vídeo ao vivo';field.setAttribute('aria-label','ID do vídeo ao vivo do canal oficial CNN Money');field.maxLength=11;field.value='ul-j8axlRMM';field.style.cssText='width:180px;padding:8px';field.hidden=true;
+  const link=document.createElement('a');link.href='https://www.youtube.com/live/ul-j8axlRMM';link.target='_blank';link.rel='noopener noreferrer';link.textContent='Transmissão configurada no YouTube';link.hidden=true;
+  const play=document.createElement('button');play.type='button';play.textContent='Reproduzir CNN Money';play.hidden=true;
+  toggle.onclick=function(){const open=toggle.getAttribute('aria-expanded')==='true';toggle.setAttribute('aria-expanded',String(!open));toggle.textContent=open?'CNN Money | abrir player':'CNN Money | fechar player';field.hidden=link.hidden=play.hidden=open;if(open){player.hidden=true;player.removeAttribute('src');status.textContent='';}else{status.textContent='Transmissão configurada. Selecione Reproduzir CNN Money. Se a live tiver terminado, consulte o canal oficial.';}};
+  play.onclick=function(){const id=field.value.trim();if(!/^[A-Za-z0-9_-]{11}$/.test(id)){status.textContent='Informe o ID de 11 caracteres da live oficial.';return;}player.src='https://www.youtube.com/embed/'+id+'?autoplay=1&playsinline=1';player.hidden=false;status.textContent='Use os controles do player para iniciar o som. Se a incorporação for bloqueada, abra a transmissão oficial.';};
+  controls.append(toggle,official,link,field,play,status,player);document.body.append(controls);
+ }
+
 })().catch(()=>notice.textContent='Não foi possível carregar a página. Atualize para tentar novamente.');
 </script></html>

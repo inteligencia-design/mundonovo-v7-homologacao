@@ -42,18 +42,92 @@ body{background:#101211;color:#F4F4F4}
 @media(max-width:1080px){.palm-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:500px){.palm-grid{grid-template-columns:minmax(0,1fr);gap:12px}.palm-card{min-height:240px}}
 @media(prefers-reduced-motion:reduce){.palm-card,.palm-card img{transition:none!important}}
+</style><style id="exec-premium-css">
+:root{--gold:#C7AB50;--gray:#A4AAA5}
+#comexPortalContent main{max-width:1800px;padding:12px clamp(10px,2vw,28px)}
+#palmCards,#searchPanel,#macroOverview,#countryExplorer,#finalOverview{margin:10px 0!important}
+#palmCards{background:rgba(27,32,29,.96)}
+.palm-grid{gap:clamp(9px,1vw,16px)}
+#searchPanel{background:rgba(27,32,29,.97)!important;border-color:#3D453D!important}
+#searchPanel .macro-basic{display:grid;grid-template-columns:minmax(155px,1fr) minmax(165px,1fr) minmax(185px,1.2fr) minmax(145px,.85fr) minmax(160px,1fr);gap:9px;align-items:end}
+#searchPanel .macro-basic>label{min-width:0}
+#searchPanel .macro-basic>label:not([hidden]){display:grid}
+#searchPanel .macro-basic>button{height:40px;min-width:0}
+#searchPanel .macro-basic #execOthers{color:#C7AB50;border-color:#665a38}
+#searchPanel .macro-basic #query{color:#fff;background:#513042;border:1px solid #C7AB50}
+#searchPanel .exec-filter-help{display:block;font-size:10px;opacity:.84;margin:5px 0}
+#execStatus{color:#BFFF00;background:#182116;border-left:3px solid #BFFF00;padding:7px 10px;border-radius:4px;font-size:12px;margin:9px 0 3px}
+#execStatus.error{color:#ff9b9b;border-color:#ff6a6a;background:#2a1717}
+#searchAdvanced{margin-top:10px}
+#searchAdvanced>.exec-compare-option{margin:12px 0;max-width:260px}
+#searchPanel #chosen:empty{display:none}
+.exec-step{display:block;color:#C7AB50;font-size:10px;font-weight:750;letter-spacing:.16em;margin-bottom:5px}
+.exec-block-heading{display:flex;gap:16px;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;margin-bottom:12px}
+.exec-block-heading h2{color:#F4F4F4;font-size:clamp(16px,1.45vw,22px);letter-spacing:.01em;text-transform:none;margin:0 0 4px}
+.exec-block-heading p{color:#A4AAA5;font-size:12px;line-height:1.5;margin:0}
+.exec-block-heading label{min-width:175px;max-width:270px}
+.exec-overview,.exec-explorer{border-color:#39453B!important}
+.exec-metric-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.exec-metric{padding:14px;background:#141b17;border:1px solid #3b443b;border-radius:9px;min-width:0}
+.exec-metric small{display:block;color:#A4AAA5;letter-spacing:.025em}
+.exec-metric strong{display:block;color:#C7AB50;font-size:clamp(19px,2vw,30px);font-weight:750;margin:8px 0 5px;line-height:1.15;overflow-wrap:anywhere}
+.exec-metric .exec-metric-unit{font-size:11px;color:#A4AAA5}
+.exec-metric .exec-metric-compare{font-size:11px;color:#D9C88D;margin-top:6px;min-height:1.25em}
+.exec-metric[data-flow=import]{border-top:2px solid #8A2858}
+.exec-metric[data-flow=export]{border-top:2px solid #C7AB50}
+.exec-more-metrics{margin-top:12px}
+.exec-more-metrics>summary{color:#C7AB50;cursor:pointer;font-size:12px;padding:7px}
+#countryExplorer{padding:12px!important;background:transparent!important;border:none!important}
+#countryExplorer .exec-block{margin:0 0 12px;padding:clamp(12px,1.5vw,20px);background:rgba(27,32,29,.97);border:1px solid #39453B;border-radius:12px;min-width:0}
+#radarMap{background:#091117;border-radius:8px;overflow:hidden;min-height:200px}
+#radarMap svg{width:100%;height:auto;display:block}
+#radarMapNote{display:block;margin:7px 0 0;line-height:1.5}
+#radarPie{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+#radarPie>.panel{min-width:0;box-shadow:none!important}
+#radarPie .radar-pie{display:grid;grid-template-columns:minmax(110px,.9fr) minmax(130px,1.5fr);gap:8px;align-items:center}
+#radarPie .radar-donut{max-width:230px;margin:auto}
+#radarPie .radar-legend{min-width:0;max-height:240px;overflow:auto}
+.exec-radar-controls{margin:2px 0 12px}
+#macroMonthly{width:100%;overflow-x:auto}
+#macroMonthly svg{width:100%;max-height:380px;min-width:450px}
+.exec-rank-table{overflow:auto;max-height:560px;border:1px solid #394039;border-radius:8px}
+.exec-rank-table table{min-width:720px}
+.exec-rank-table th{position:sticky;top:0;z-index:2;background:#252923;color:#C7AB50}
+#execDetailBlock #radarFlags{margin-bottom:8px}
+#execDetailBlock #radarCards:empty:before{content:"Selecione até dois países no mapa, nos gráficos ou na lista.";color:#A4AAA5;font-size:12px}
+#finalOverview h2{font-size:clamp(17px,1.5vw,22px);letter-spacing:.01em;text-transform:none;color:#F4F4F4}
+#macroConclusion{font-size:13px;line-height:1.75}
+#palmSelection{font-weight:700}
+@media(min-width:1600px){#palmCards .palm-grid{gap:16px}#countryExplorer .exec-block{padding:20px}}
+@media(max-width:1100px){#searchPanel .macro-basic{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:900px){.exec-metric-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#radarPie{grid-template-columns:1fr}}
+@media(max-width:700px){#comexPortalContent main{padding:10px}#searchPanel .macro-basic{grid-template-columns:repeat(2,minmax(0,1fr))}#radarPie .radar-pie{grid-template-columns:minmax(120px,1fr) minmax(130px,1.2fr)}}
+@media(max-width:500px){#searchPanel .macro-basic,.exec-metric-grid{grid-template-columns:1fr}#radarPie .radar-pie{grid-template-columns:1fr}#radarPie .radar-legend{max-height:180px}}
+@media(prefers-reduced-motion:reduce){.exec-block,.exec-metric{transition:none}}
 </style><main><section class="panel" id="palmCards" aria-labelledby="palmTitle"><h2 id="palmTitle">Palm Oil Intelligence</h2><p class="palm-eyebrow">Global Market &amp; Commercial Intelligence</p><div class="palm-grid"><button type="button" class="palm-card" data-palm="RBDPOIL" data-ncm="15119000" aria-pressed="false" aria-label="Analisar mercado de Óleo de Palma, NCM 15119000"><span class="palm-photo"><img src="./assets/mundo-comex/products/rbdpoil.webp" alt="Representação editorial gerada com IA de Óleo de Palma" loading="eager" decoding="async" width="640" height="360"></span><strong>RBDPOIL</strong><span class="palm-name">Óleo de Palma</span><span class="palm-ncm">NCM 15119000</span><span class="palm-action">ANALISAR MERCADO →</span></button><button type="button" class="palm-card" data-palm="RBDPS" data-ncm="15119000" aria-pressed="false" aria-label="Analisar mercado de Esterina de Palma, NCM 15119000"><span class="palm-photo"><img src="./assets/mundo-comex/products/rbdps.webp" alt="Representação editorial gerada com IA de Esterina de Palma" loading="lazy" decoding="async" width="640" height="360"></span><strong>RBDPS</strong><span class="palm-name">Esterina de Palma</span><span class="palm-ncm">NCM 15119000</span><span class="palm-action">ANALISAR MERCADO →</span></button><button type="button" class="palm-card" data-palm="RBDOKI" data-ncm="15132919" aria-pressed="false" aria-label="Analisar mercado de Palmiste, NCM 15132919"><span class="palm-photo"><img src="./assets/mundo-comex/products/rbdoki.webp" alt="Representação editorial gerada com IA de Palmiste" loading="lazy" decoding="async" width="640" height="360"></span><strong>RBDOKI</strong><span class="palm-name">Palmiste</span><span class="palm-ncm">NCM 15132919</span><span class="palm-action">ANALISAR MERCADO →</span></button><button type="button" class="palm-card" data-palm="RBDPKS" data-ncm="15132919" aria-pressed="false" aria-label="Analisar mercado de Esterina de Palmiste, NCM 15132919"><span class="palm-photo"><img src="./assets/mundo-comex/products/rbdpks.webp" alt="Representação editorial gerada com IA de esterina de palmiste em cerâmica branca" loading="lazy" decoding="async" width="640" height="360"></span><strong>RBDPKS</strong><span class="palm-name">Esterina de Palmiste</span><span class="palm-ncm">NCM 15132919</span><span class="palm-action">ANALISAR MERCADO →</span></button></div><div class="tools"><button type="button" id="palmAll">Visão consolidada · complexo de palma</button><span id="palmSelection" aria-live="polite">2 NCMs distintos</span></div><small class="palm-note">Os produtos com o mesmo NCM compartilham os dados oficiais do Comex Stat. O consolidado considera apenas os NCMs 15119000 e 15132919, sem duplicação. Imagens editoriais geradas com IA para representar os produtos. <a href="./assets/mundo-comex/products/credits.json">Origem e créditos das imagens</a>.</small><details id="palmOthers"><summary>Outros Produtos · pesquisar e salvar filtros</summary><div id="palmOtherControls"></div><p class="palm-save-help">Pesquise por nome ou NCM. Para guardar sua consulta, abra “Pesquisa avançada” e use “Salvar consulta”. Os filtros são salvos neste navegador.</p></details></section><section class="panel" id="searchPanel" aria-label="Seleção do mercado">
 <div class="bi-product"><label>Produto monitorado<select id="biProduct"><option value="monitored">Todos os produtos monitorados</option><option value="national">Todo o comércio exterior brasileiro</option></select></label>
 <label>Pesquisar produto ou NCM<input id="nsearch" placeholder="Metanol, óleo de palma ou 29051100" autocomplete="off" aria-controls="suggestions"></label></div>
 <div id="suggestions" class="suggestions"></div><div id="chosen" class="tools" aria-live="polite"></div>
-<div class="searchgrid macro-basic"><label>Operação<select id="flow"><option value="import">Importação</option><option value="export">Exportação</option><option value="both" selected>Importação e exportação</option></select></label><label>Período<select id="period"><option value="12">Últimos 12 meses</option><option value="1">Último mês publicado</option><option value="3">Últimos 3 meses</option><option value="6">Últimos 6 meses</option><option value="24">Últimos 24 meses</option><option value="36">Últimos 36 meses</option><option value="60">Últimos 60 meses</option><option value="ytd">Ano atual até publicação</option><option value="previous">Ano anterior</option><option value="custom">Personalizado</option><option value="all">Desde 1997 (consulta extensa)</option></select></label><label class="customDates" hidden>Início<input id="from" type="month" min="1997-01"></label><label class="customDates" hidden>Fim<input id="to" type="month"></label><label>Comparar FOB com<select id="biCompare"><option value="prior">Período anterior</option><option value="annual">Mesmo período do ano anterior</option></select></label><button class="primary" id="query">Consultar mercado</button></div>
-<details id="searchAdvanced"><summary>Pesquisa avançada (opcional)</summary><details><summary>Hierarquia de produtos — departamento, categoria, segmento e NCM</summary><div class="searchgrid"><label>Departamento<select id="dept" multiple size="3"></select></label><label>Categoria<select id="cat" multiple size="3"></select></label><label>Segmento<select id="seg" multiple size="3"></select></label><label>Produto / NCM<select id="prod" multiple size="3"></select></label></div>
+<div class="searchgrid macro-basic"><label>Operação<select id="flow"><option value="import">Importação</option><option value="export">Exportação</option><option value="both" selected>Importação e exportação</option></select></label><label>Período<select id="period"><option value="12">Últimos 12 meses</option><option value="1">Último mês publicado</option><option value="3">Últimos 3 meses</option><option value="6">Últimos 6 meses</option><option value="24">Últimos 24 meses</option><option value="36">Últimos 36 meses</option><option value="60">Últimos 60 meses</option><option value="ytd">Ano atual até publicação</option><option value="previous">Ano anterior</option><option value="custom">Personalizado</option><option value="all">Desde 1997 (consulta extensa)</option></select></label><label class="customDates" hidden>Início<input id="from" type="month" min="1997-01"></label><label class="customDates" hidden>Fim<input id="to" type="month"></label><label class="exec-geo">País parceiro<input id="execLocation" type="search" autocomplete="off" placeholder="Todos os países" aria-describedby="execLocationHelp"></label><button type="button" id="execOthers">Outros produtos</button><button class="primary" id="query">Consultar mercado</button></div><small id="execLocationHelp" class="exec-filter-help">Localização: país parceiro. Para UF, via e unidade aduaneira, use a pesquisa avançada.</small><div id="execStatus" role="status" aria-live="polite">Preparando visão consolidada dos dois NCMs...</div>
+<details id="searchAdvanced"><summary>Pesquisa avançada (opcional)</summary><div class="exec-compare-option"><label>Comparar FOB com<select id="biCompare"><option value="prior">Período anterior</option><option value="annual">Mesmo período do ano anterior</option></select></label></div><details><summary>Hierarquia de produtos — departamento, categoria, segmento e NCM</summary><div class="searchgrid"><label>Departamento<select id="dept" multiple size="3"></select></label><label>Categoria<select id="cat" multiple size="3"></select></label><label>Segmento<select id="seg" multiple size="3"></select></label><label>Produto / NCM<select id="prod" multiple size="3"></select></label></div>
 </details><details><summary>Agrupamento e métricas da análise</summary><div class="searchgrid"><label>Agrupar por<select id="group"><option value="country">País parceiro</option><option value="dept">Departamento</option><option value="cat">Categoria</option><option value="seg">Segmento</option><option value="product">Produto / NCM</option><option value="ncmCode">NCM</option><option value="sh4">Posição SH4</option><option value="state">UF</option><option value="via">Transporte</option><option value="urf">Unidade aduaneira</option><option value="month">Mês</option><option value="year">Ano</option><option value="quarter">Trimestre</option></select></label><label>Agrupamento secundário<select id="group2"><option value="">Nenhum</option><option value="country">País</option><option value="product">Produto</option><option value="ncmCode">NCM</option><option value="month">Mês</option><option value="year">Ano</option><option value="state">UF</option><option value="via">Transporte</option></select></label><label>Métrica da análise<select id="mainMetric"><option value="kg">Volume (t)</option><option value="fob">FOB (US$)</option><option value="price">FOB (US$/t)</option><option value="cif">CIF (US$)</option><option value="cifUnit">CIF (US$/t)</option><option value="freight">Frete (US$)</option><option value="insurance">Seguro (US$)</option></select></label><label>Ordenação dos rankings<select id="metric"><option value="kg">Volume (t)</option><option value="fob">FOB (US$)</option><option value="price">FOB (US$/t)</option></select></label></div>
 </details><details><summary>Filtros avançados e comparações</summary><div class="searchgrid"><label>País parceiro (nomes exatos, separados por ;)<input id="geoCountry" placeholder="Indonésia; Malásia"></label><label>UF do produto<input id="geoState" placeholder="Paraná; São Paulo"></label><label>Via de transporte<input id="geoVia" placeholder="Marítima"></label><label>Unidade aduaneira<input id="geoUrf" placeholder="Nome oficial"></label><label>Top resultados<select id="topN"><option>10</option><option selected>20</option><option>5</option><option>50</option><option value="all">Todos</option></select></label><label>Ordenar<select id="order"><option value="desc">Maior para menor</option><option value="asc">Menor para maior</option></select></label></div><small>Filtros geográficos aplicados aos nomes retornados pelo MDIC. Para o histórico agregado, UF, via e URF exigem consulta detalhada.</small></details>
 <div class="tools"><button id="resetSearch">Limpar filtros</button><button id="clear">Limpar seleção dos gráficos</button><button id="undo">Desfazer</button><button id="redo">Refazer</button><button id="saveMarket">Salvar consulta</button><select id="savedMarkets" aria-label="Carteira de mercados"><option value="">Carteira de mercados</option></select><button id="pinA">Fixar consulta A</button><button id="clearA">Remover A</button><button id="csv">Exportar CSV</button></div></details><div id="draftSummary" class="muted"></div><div id="status" role="status" aria-live="polite"></div><small id="selection"></small><div><small id="nstate"></small> <small>· <a href="https://comexstat.mdic.gov.br/" style="color:var(--gold)">Comex Stat / MDIC</a></small></div></section>
-<section class="panel" id="macroOverview" style="margin:10px 0"><h2>Panorama do comércio exterior</h2><div id="macroTitle" class="muted" aria-live="polite">Carregando panorama oficial...</div><div id="macroKpis" class="grid"></div></section><section class="panel" id="countryExplorer" style="margin:10px 0"><h2>Mapa de parceiros comerciais</h2><label class="bi-map-control">Métrica do mapa<select id="biMapMetric">
-<option value="fob">Valor FOB (US$)</option><option value="kg">Volume (t)</option><option value="price">FOB ponderado (US$/kg)</option><option value="share">Participação no valor FOB (%)</option><option value="change">Variação no valor FOB (%)</option>
-</select></label><div id="radarMap"></div><small id="radarMapNote"></small><h2 style="font-size:clamp(18px,2vw,24px)">Participação por país</h2><p class="muted">Selecione até dois países no mapa, na rosca ou na lista. Abra os níveis de detalhe e baixe o relatório do recorte escolhido.</p><div class="tools"><label>Operação no radar<select id="radarFlow"><option value="import">Importação brasileira</option><option value="export">Exportação brasileira</option><option value="both">Importação × exportação</option></select></label><label>Participação por<select id="radarMetric"><option value="kg">Volume (t)</option><option value="fob">Valor FOB (US$)</option></select></label><label>Adicionar país<select id="radarCountry"><option value="">Selecione um país</option></select></label><button id="radarReset">Limpar países</button><button id="radarDetail">Buscar detalhamento MDIC</button></div><div id="radarMessage" class="muted" role="status"></div><div id="radarPie" class="radar-grid"></div><section class="panel" style="margin:12px 0"><h2>Evolução mensal · US$ FOB</h2><div id="macroMonthly"></div></section><h2 style="margin-top:18px">Ranking de parceiros</h2><div id="biRanking"></div><h2 style="margin-top:18px">Detalhamento por país</h2><small>Selecione até dois países para abrir os dados por parceiro e comparar os resultados.</small><div id="radarFlags" class="tools"></div><div id="radarCards" class="radar-grid"></div><div id="radarComparison"></div></section><details class="panel" id="biNcm"><summary>Detalhamento por NCM</summary>
+<section class="panel exec-overview" id="macroOverview"><div class="exec-block-heading"><div><span class="exec-step">03 / INDICADORES</span><h2>Visão executiva dos indicadores</h2><p id="macroTitle" class="muted" aria-live="polite">Carregando panorama oficial...</p></div></div><div id="execMetrics" class="exec-metric-grid" aria-live="polite"><small>Aguardando consulta aos dados oficiais.</small></div><details class="exec-more-metrics"><summary>Indicadores adicionais de mercado, paridade e concentração</summary><div id="macroKpis" class="grid"></div></details></section><section class="panel exec-explorer" id="countryExplorer" aria-label="Inteligência geográfica e evolução do comércio exterior">
+<section class="exec-block" id="execMapBlock">
+<div class="exec-block-heading"><div><span class="exec-step">04 / GEOGRAFIA</span><h2>Mapa de parceiros comerciais</h2><p>Principais origens e destinos brasileiros no período e nos produtos selecionados.</p></div><label class="bi-map-control">Métrica do mapa<select id="biMapMetric"><option value="fob">Valor FOB (US$)</option><option value="kg">Volume (t)</option><option value="price">FOB ponderado (US$/kg)</option><option value="share">Participação no valor FOB (%)</option><option value="change">Variação no valor FOB (%)</option></select></label></div>
+<div id="radarMap"></div><small id="radarMapNote"></small></section>
+<section class="exec-block" id="execShareBlock">
+<div class="exec-block-heading"><div><span class="exec-step">05 / PARTICIPAÇÃO</span><h2>Participação por país</h2><p>Importações e exportações brasileiras, comparadas no mesmo recorte.</p></div></div>
+<div class="tools exec-radar-controls"><label>Operação no radar<select id="radarFlow"><option value="import">Importação brasileira</option><option value="export">Exportação brasileira</option><option value="both">Importação × exportação</option></select></label><label>Participação por<select id="radarMetric"><option value="kg">Volume (t)</option><option value="fob">Valor FOB (US$)</option></select></label><label>Adicionar país<select id="radarCountry"><option value="">Selecione um país</option></select></label><button id="radarReset">Limpar países</button><button id="radarDetail">Buscar detalhamento MDIC</button></div>
+<div id="radarMessage" class="muted" role="status"></div><div id="radarPie" class="radar-grid"></div></section>
+<section class="exec-block" id="execTrendBlock">
+<div class="exec-block-heading"><div><span class="exec-step">06 / EVOLUÇÃO</span><h2>Evolução mensal</h2><p>Série comparativa de importação e exportação, sem preencher meses sem dados.</p></div><label>Métrica<select id="execTrendMetric"><option value="fob">Valor FOB (US$)</option><option value="kg">Volume (t)</option><option value="price">Preço FOB (US$/kg)</option></select></label></div><div id="macroMonthly"></div></section>
+<section class="exec-block" id="execRankingBlock">
+<div class="exec-block-heading"><div><span class="exec-step">07 / FORNECEDORES</span><h2>Ranking de parceiros comerciais</h2><p>Comparação por país, operação, volume, preço e participação no FOB.</p></div></div><div id="biRanking" class="exec-rank-table"></div></section>
+<section class="exec-block" id="execDetailBlock">
+<div class="exec-block-heading"><div><span class="exec-step">08 / ANÁLISE POR PAÍS</span><h2>Detalhamento por país</h2><p>Selecione até dois países no mapa, nos gráficos ou na lista para comparar os dados disponíveis.</p></div></div><div id="radarFlags" class="tools"></div><div id="radarCards" class="radar-grid"></div><div id="radarComparison"></div></section>
+</section><details class="panel" id="biNcm"><summary>Detalhamento por NCM</summary>
 <div class="tools"><label>Buscar NCM ou descrição<input id="biNcmSearch" type="search"></label>
 <label>Ordenar por<select id="biNcmSort"><option value="fob">Maior FOB</option><option value="kg">Maior volume</option><option value="code">Código NCM</option></select></label></div><div id="biNcmTable"></div></details><details class="panel" id="deepAnalysis" style="margin:12px 0"><summary style="font-weight:700;color:var(--gold);cursor:pointer">Análises complementares e base detalhada</summary><div id="kpis" class="grid"></div><section class="panel" style="margin:10px 0"><h2>Estrutura e concentração do mercado</h2><div id="matrix"></div></section><section class="panel" style="margin:10px 0"><h2>Comparativo A/B</h2><div id="compareAB">Fixe uma consulta A e execute uma nova consulta B.</div></section><div class="charts"><section class="panel wide"><h2>Inteligência executiva · último mês do recorte</h2><small>Comex Stat / MDIC · M/M = mês anterior · A/A = mesmo mês do ano anterior</small><div id="ak" class="grid"></div></section>
 <section class="panel wide"><h2>Calendário inteligente de mercado</h2><label>Indicador<select id="am"><option value="tons">Volume (t)</option><option value="fob">FOB (US$)</option><option value="fobUnit">FOB (US$/t)</option><option value="cifUnit">CIF (US$/t)</option><option value="freightUnit">Frete (US$/t)</option><option value="pressure">Frete / CIF (%)</option></select></label><div id="ah"></div></section>
@@ -66,7 +140,7 @@ body{background:#101211;color:#F4F4F4}
 <section class="panel"><h2>Países parceiros</h2><div id="country"></div></section><section class="panel"><h2>Participação por produto / NCM</h2><div id="product"></div></section>
 <section class="panel"><h2>UF do produto</h2><div id="state"></div></section><section class="panel"><h2>Via de transporte</h2><div id="via"></div></section>
 <section class="panel"><h2>Unidade aduaneira (URF)</h2><div id="urf"></div></section><section class="panel"><h2>Inteligência de mercado</h2><div id="insight"></div></section>
-<section class="panel wide"><h2>Base analítica filtrada</h2><small id="count"></small><div class="scroll"><table><thead><tr id="head"></tr></thead><tbody id="body"></tbody></table></div></section></div></details><section class="panel" id="finalOverview" style="margin:12px 0"><h2>Mundo Comex — Inteligência executiva</h2><div id="macroConclusion" aria-live="polite"></div>
+<section class="panel wide"><h2>Base analítica filtrada</h2><small id="count"></small><div class="scroll"><table><thead><tr id="head"></tr></thead><tbody id="body"></tbody></table></div></section></div></details><section class="panel" id="finalOverview" style="margin:12px 0"><span class="exec-step">09 / CONCLUSÃO</span><h2>Resumo executivo · inteligência comercial</h2><div id="macroConclusion" aria-live="polite"></div>
 <details id="palmBrief"><summary>Relatório diário · mercado mundial da palma</summary>
 <p id="palmBriefDate"></p><div id="palmBalance"></div><div id="palmFutures"></div><div id="palmNews"></div>
 <button type="button" id="palmDownload">Baixar relatório do dia</button></details><div class="tools"><button id="radarReport" class="primary">Baixar relatório consolidado</button><button id="radarCsv">Baixar base filtrada (CSV)</button><button id="biPrint">Imprimir / salvar em PDF</button></div><small>Relatório HTML inclui parâmetros, indicadores, comparativos, séries mensais e todos os registros do recorte. Pode ser impresso ou salvo em PDF pelo navegador.</small></section></main></div>
@@ -82,7 +156,7 @@ let biGroups=[], biHistory=null, scanHistory=[], biPublished=null;
 let raw=[],active={},busy=false,controller=null,source='',memo=new Map();
 const nf=(x,d=0)=>x==null||!Number.isFinite(x)?'—':x.toLocaleString('pt-BR',{minimumFractionDigits:d,maximumFractionDigits:d});
 const escape=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-function status(s,error=false){$('status').textContent=s;$('status').className=error?'error':''}
+function status(s,error=false){$('status').textContent=s;$('status').className=error?'error':'';const executive=$('execStatus');if(executive){executive.textContent=s;executive.classList.toggle('error',!!error)}}
 function num(x){if(x===null||x===undefined||x==='')return null;const n=Number(x);return Number.isFinite(n)?n:null}
 function sum(rows){let t={};for(let k of ['kg','fob','freight','insurance','cif'])t[k]=rows.length&&rows.every(r=>r[k]!=null)?rows.reduce((a,r)=>a+r[k],0):null;t.price=t.kg>0&&t.fob!=null?t.fob/t.kg*1000:null;return t}
 function grouped(rows,k){const m=new Map;for(const r of rows){const key=r[k]||'Não disponível';if(!m.has(key))m.set(key,[]);m.get(key).push(r)}return [...m].map(([name,rs])=>({name,...sum(rs)}))}
@@ -343,7 +417,9 @@ function renderMacroOverview(rows,flow,countries){
  let card=(l,v,sub)=>'<div class="panel kpi"><small>'+escape(l)+'</small><strong>'+escape(v)+'</strong><small>'+escape(sub)+'</small></div>';
  const flows=flow==='both'?['import','export']:[flow];
  const months=unique(rows.map(r=>r.month)).sort();
- const points=months.map(m=>flows.map(f=>sum(rows.filter(r=>r.month===m&&r.flow===f)).fob));
+ const trendMode=$('execTrendMetric').value;
+ const trendValue=rs=>{const t=sum(rs);return trendMode==='kg'?(t.kg==null?null:t.kg/1000):trendMode==='price'?(t.kg>0&&t.fob!=null?t.fob/t.kg:null):t.fob};
+ const points=months.map(m=>flows.map(f=>trendValue(rows.filter(r=>r.month===m&&r.flow===f))));
  const max=Math.max(1,...points.flat().filter(x=>x!=null));
  const cards=[];
  for(const f of flows){
@@ -371,9 +447,20 @@ function renderMacroOverview(rows,flow,countries){
  if(both)cards.push(card('Saldo comercial',amountShort(i.fob!=null&&e.fob!=null?e.fob-i.fob:null),'Exportações menos importações'));
  cards.push(card('Países parceiros',String(new Set(rows.map(r=>r.country).filter(Boolean)).size),'No recorte exibido'));
  $('macroKpis').innerHTML=cards.join('');
- let svg='<svg viewBox="0 0 800 248" role="img" aria-label="Evolução mensal das importações e exportações em dólares FOB">';
+ const exMetric=(label,value,unit,flow,comparison)=>'<article class="exec-metric" data-flow="'+flow+'"><small>'+escape(label)+'</small><strong>'+escape(value)+'</strong><span class="exec-metric-unit">'+escape(unit)+'</span><div class="exec-metric-compare">'+escape(comparison||'Fonte: Comex Stat / MDIC')+'</div></article>';
+ const execCards=[];
+ for(const f of ['import','export']){
+  const data=f==='import'?i:e;
+  const name=f==='import'?'Importações':'Exportações';
+  const delta=biComparison(f,countries);
+  execCards.push(exMetric(name+' · volume',data.kg==null?'—':nf(data.kg/1000,0),'Toneladas · '+applied.from+' a '+applied.to,f,'Comex Stat / MDIC'));
+  execCards.push(exMetric(name+' · FOB',amountShort(data.fob),'Dólares americanos · '+applied.from+' a '+applied.to,f,delta));
+  execCards.push(exMetric(name+' · preço médio',data.kg>0&&data.fob!=null?nf(data.fob/data.kg,3):'—','US$/kg · FOB ponderado',f,'Comex Stat / MDIC'));
+ }
+ $('execMetrics').innerHTML=execCards.join('');
+ let svg='<svg viewBox="0 0 800 248" role="img" aria-label="Evolução mensal de importações e exportações; '+(trendMode==='kg'?'toneladas':trendMode==='price'?'US$/kg':'US$ FOB')+'">';
  for(let y of [0,1,2,3,4]){let yy=204-y*43;svg+='<line x1="52" x2="790" y1="'+yy+'" y2="'+yy+'" stroke="#ffffff20"/><text x="48" y="'+(yy+3)+'" fill="#aaa" text-anchor="end" font-size="10">'+escape(new Intl.NumberFormat('pt-BR',{notation:'compact',maximumFractionDigits:1}).format(max*y/4))+'</text>'}
- let step=738/Math.max(1,months.length),width=Math.min(24,step/(flows.length+1));for(let n=0;n<months.length;n++){let x=52+n*step+step/2;for(let z=0;z<flows.length;z++){let v=points[n][z];if(v==null)continue;let h=v/max*172;svg+='<rect x="'+(x+(z-(flows.length-1)/2)*width-width/2)+'" y="'+(204-h)+'" width="'+Math.max(1,width-1)+'" height="'+h+'" fill="'+(flows[z]==='import'?'#6B033B':'#D4AF37')+'"><title>'+months[n]+' · '+(flows[z]==='import'?'Importação':'Exportação')+' · '+nf(v,0)+' US$</title></rect>'}if(n%Math.ceil(months.length/12)===0)svg+='<text x="'+x+'" y="222" fill="#bbb" font-size="9" text-anchor="middle">'+months[n].slice(5)+'/'+months[n].slice(2,4)+'</text>'}svg+='</svg><small>■ <span style="color:#C07A9C">Importação</span> · <span style="color:#D4AF37">■ Exportação</span> · valores em US$ FOB; períodos sem dados não são zeros.</small>';$('macroMonthly').innerHTML=months.length?svg:'Sem registros mensais.';
+ let step=738/Math.max(1,months.length),width=Math.min(24,step/(flows.length+1));for(let n=0;n<months.length;n++){let x=52+n*step+step/2;for(let z=0;z<flows.length;z++){let v=points[n][z];if(v==null)continue;let h=v/max*172;svg+='<rect x="'+(x+(z-(flows.length-1)/2)*width-width/2)+'" y="'+(204-h)+'" width="'+Math.max(1,width-1)+'" height="'+h+'" fill="'+(flows[z]==='import'?'#6B033B':'#D4AF37')+'"><title>'+months[n]+' · '+(flows[z]==='import'?'Importação':'Exportação')+' · '+nf(v,trendMode==='price'?3:0)+' '+(trendMode==='kg'?'t':trendMode==='price'?'US$/kg':'US$ FOB')+'</title></rect>'}if(n%Math.ceil(months.length/12)===0)svg+='<text x="'+x+'" y="222" fill="#bbb" font-size="9" text-anchor="middle">'+months[n].slice(5)+'/'+months[n].slice(2,4)+'</text>'}svg+='</svg><small>■ <span style="color:#C07A9C">Importação</span> · <span style="color:#D4AF37">■ Exportação</span> · '+(trendMode==='kg'?'valores em toneladas':trendMode==='price'?'preço FOB ponderado em US$/kg':'valores em US$ FOB')+'; períodos sem dados não são zeros.</small>';$('macroMonthly').innerHTML=months.length?svg:'Sem registros mensais.';
  let statements=[];for(let f of flows){let rr=rows.filter(r=>r.flow===f),t=sum(rr),top=grouped(rr,'country').filter(x=>x.fob!=null&&x.name!=='Não disponível').sort((a,b)=>b.fob-a.fob)[0];if(t.fob!=null)statements.push((f==='import'?'Importações':'Exportações')+': '+amountShort(t.fob)+' FOB.'+(top&&t.fob>0?' Principal parceiro em valor: '+top.name+' ('+nf(100*top.fob/t.fob,1)+'%).':'')+' '+biComparison(f,countries)+'.')}
  for(const f of flows){
   const group=rows.filter(row=>row.flow===f), total=sum(group);
@@ -478,6 +565,7 @@ function palmSelect(card) {
   hierarchy();
   showChoices();
   summaryDraft();
+  status('Atualizando o recorte: '+(card?card.dataset.palm:'visão consolidada')+'...');
   consultSelected();
 }
 
@@ -486,6 +574,11 @@ for (const card of palmCards) {
 }
 $('palmAll').onclick = () => palmSelect(null);
 $('palmOtherControls').append(document.querySelector('.bi-product'), $('suggestions'));
+$('execOthers').addEventListener('click',()=>{const others=$('palmOthers');others.open=!others.open;if(others.open){others.scrollIntoView({block:'start',behavior:'smooth'});$('nsearch').focus({preventScroll:true})}});
+$('execLocation').addEventListener('change',()=>{$('geoCountry').value=$('execLocation').value.trim();summaryDraft();consultSelected()});
+$('geoCountry').addEventListener('change',()=>{$('execLocation').value=$('geoCountry').value.trim()});
+for(const id of ['flow','period'])$(id).addEventListener('change',()=>{if(id==='period')periodRange($('period').value,latest);summaryDraft();if(initialized)consultSelected()});
+$('execTrendMetric').addEventListener('change',()=>{if(applied)Radar.render()});
 
 let validatedToken=null, initialized=false, checking=false;
 const sessionKey='mundonovo.v7.homologacao.session';
@@ -507,7 +600,7 @@ async function validatePortal(){
     await loadBiData();
     if(biHistory)latest=biHistory.latestMonth;
     loadNcm();
-    $('flow').value='both';$('period').value='12';periodRange('12',latest);palmSelect(null);
+    $('flow').value='both';$('radarFlow').value='both';Radar.state.flow='both';$('period').value='12';periodRange('12',latest);palmSelect(null);
     checkRelease();
   }
  }catch(e){content.hidden=true;gate.hidden=false;gate.textContent='Não foi possível validar o acesso. Atualize ou volte ao portal.'}

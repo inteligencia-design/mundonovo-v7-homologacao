@@ -1,6 +1,7 @@
 """Collect public MDIC rows by month, partner and NCM for the monitored universe."""
 from concurrent.futures import ThreadPoolExecutor
 import json
+from itertools import groupby
 from pathlib import Path
 from urllib.request import Request, urlopen
 
@@ -56,15 +57,18 @@ def main():
     output = ROOT / "data/comex-bi-history.json"
     if output.exists():
         previous = json.loads(output.read_text())
-        if previous["officialUpdated"] == release["updated"] and previous["codes"] == codes:
+        if previous["officialUpdated"] == release["updated"] and previous["codes"] == codes and previous.get("schemaVersion") == 2:
             return
-    jobs = [(flow, months[i], months[i+5], codes[j:j+20]) for flow in ("import", "export")
-            for i in range(0, 24, 6) for j in range(0, len(codes), 20)]
+    windows = [list(group) for _, group in groupby(months, lambda month: month[:4])]
+    jobs = [(flow, window[0], window[-1], codes[j:j+20]) for flow in ("import", "export")
+            for window in windows for j in range(0, len(codes), 20)]
     with ThreadPoolExecutor(max_workers=4) as pool:
         rows = [row for batch in pool.map(collect, jobs) for row in batch]
-    if not rows:
-        raise ValueError("O MDIC retornou uma base vazia")
-    result = {"source": "Comex Stat / MDIC", "officialUpdated": release["updated"],
+    published = {(row["flow"], row["month"]) for row in rows}
+    missing = {(flow, month) for flow in ("import", "export") for month in months} - published
+    if missing:
+        raise ValueError(f"O MDIC não retornou o universo completo: {sorted(missing)}")
+    result = {"schemaVersion": 2, "source": "Comex Stat / MDIC", "officialUpdated": release["updated"],
               "firstMonth": months[0], "latestMonth": months[-1], "codes": codes, "rows": rows}
     tmp = output.with_suffix(".tmp")
     tmp.write_text(json.dumps(result, ensure_ascii=False, separators=(",", ":")) + "\n")

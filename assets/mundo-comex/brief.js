@@ -48,7 +48,7 @@ function initPalmBrief() {
     if (!Number.isFinite(price)) throw Error('Cotação indisponível');
     add(section, 'p', 'FCPO · ' + number.format(price) + ' MYR/t · ajuste de ' + latest.date +
       ' · vencimento ' + latest.selected.contract_month + ' · contrato de maior volume.');
-    add(section, 'p', 'O futuro de óleo de palma bruto é uma referência de mercado. O FOB brasileiro e sua conversão cambial aparecem nos indicadores do recorte. Uma paridade entregue exige frete, seguro, tributos e base comercial compatíveis.');
+    add(section, 'p', 'O futuro de óleo de palma bruto é uma referência de mercado. Os indicadores do recorte brasileiro mostram o FOB e a paridade CIF observada na importação. O cálculo em reais requer PTAX para todos os meses do recorte. Tributos, armazenagem e transporte interno dependem da operação.');
     link(section, 'Bursa Malaysia Derivatives · boletim de ajuste', latest.source_url);
   }
   function news(section, data) {

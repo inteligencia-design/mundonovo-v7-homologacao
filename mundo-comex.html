@@ -358,6 +358,13 @@ function renderMacroOverview(rows,flow,countries){
    cards.push(card(direction+' · FOB',amountShort(total.fob),delta));
    cards.push(card(direction+' · volume',nf(total.kg==null?null:total.kg/1000,0)+' t',
      total.kg>0&&total.fob!=null?'FOB ponderado · '+nf(total.fob/total.kg,3)+' US$/kg'+(brl==null?'':' · ≈ '+nf(brl,3)+' R$/kg pela PTAX mensal'):'Preço ponderado indisponível'));
+   if(f==='import' && total.kg>0 && total.cif!=null){
+     const covered=group.every(row=>rates.has(row.month));
+     const local=covered?group.reduce((value,row)=>value+row.cif*rates.get(row.month),0)/total.kg:null;
+     cards.push(card('Paridade de importação · CIF observado',nf(total.cif/total.kg,3)+' US$/kg',
+       (local==null?'Sem cobertura cambial completa': '≈ '+nf(local,3)+' R$/kg pela PTAX média mensal')+
+       ' · inclui frete e seguro internacionais. Tributos e despesas locais excluídos.'));
+   }
    if(lead&&total.fob>0)cards.push(card(f==='import'?'Principal origem':'Principal destino',lead.name,
      nf(100*lead.fob/total.fob,1)+'% do valor FOB'));
  }

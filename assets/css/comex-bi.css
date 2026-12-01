@@ -1,0 +1,87 @@
+/* Layout executivo do Card 11. Direção visual baseada em Unslop, de Damir Sokolovsky (CC BY 4.0). */
+:root {
+  --surface: #111416;
+  --edge: #ffffff1a;
+  --muted: #adb6bd;
+  --gold: #d4af37;
+  --ink: #f1f1ee;
+}
+html.mn-earth-page {
+  background-image: linear-gradient(#080808db, #080808ea), url("../card11-earth.webp") !important;
+}
+body { color: var(--ink); font: 14px/1.5 "Instrument Sans", system-ui, sans-serif; }
+main, header { width: min(100%, 1580px); padding-inline: clamp(14px, 3vw, 38px); }
+main { padding-top: 22px; }
+.bi-header {
+  position: relative;
+  flex-wrap: wrap;
+  min-height: 98px;
+  padding-block: 16px;
+  border: 0;
+  background: #0b0d0ff0;
+}
+.bi-header::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 -2px;
+  height: 9px;
+  border-bottom: 1px solid #d4af3780;
+  border-radius: 0 0 55% 30%;
+  pointer-events: none;
+}
+.bi-header img { width: 104px; border-radius: 3px; }
+.bi-title { min-width: 0; flex: 1 1 210px; }
+.bi-title p { margin: 1px 0 3px; }
+.bi-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.bi-actions a { color: var(--ink); padding: 8px 4px; text-underline-offset: 4px; }
+.bi-actions a:hover { color: var(--gold); }
+h1 { color: var(--ink); font-size: clamp(25px, 3vw, 36px); font-weight: 600; line-height: 1.04; }
+h2 { color: var(--ink); text-transform: none; letter-spacing: 0; font-size: 17px; font-weight: 600; }
+small, .muted, label { color: var(--muted); }
+.panel, .radar-on { box-shadow: none !important; }
+.panel { background: var(--surface); border: 1px solid var(--edge); padding: clamp(12px, 2vw, 20px); border-radius: 6px; }
+.panel .panel { background: #0e1113; }
+button, select, input { background: #1b1e21; border-color: #ffffff35; min-height: 37px; }
+button.primary { background: #e9e5d8; color: #121212; border-color: transparent; font-weight: 600; }
+button:hover, button:focus-visible, select:focus-visible, input:focus-visible { border-color: var(--gold); outline: 1px solid var(--gold); outline-offset: 2px; }
+.bi-product, .macro-basic { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; align-items: end; }
+.macro-basic { grid-template-columns: repeat(4,minmax(0,1fr)); }
+#searchPanel #nsearch { font-size: 14px; margin: 0; padding: 8px; }
+#chosen:empty, #suggestions:empty, #draftSummary:empty, #selection:empty { display: none; }
+#status { padding: 4px 0; }
+#status:not(.error), #draftSummary, #nstate { font-size: 12px; }
+#macroOverview { margin-block: 18px !important; border-top: 2px solid #d4af3770; }
+#macroKpis { gap: 0; grid-template-columns: repeat(4,minmax(0,1fr)); margin-bottom: 0; }
+#macroKpis .kpi { border-width: 1px 0 0; border-radius: 0; background: transparent; padding: 14px 10px; }
+.kpi strong, td, #macroMonthly { font-variant-numeric: tabular-nums; }
+.kpi strong { font-size: clamp(18px, 2vw, 27px); font-weight: 600; line-height: 1.16; overflow-wrap: anywhere; }
+#macroKpis .kpi:nth-child(n+2) strong { color: var(--ink); }
+#countryExplorer > p { margin: 0 0 10px; }
+#radarMessage { margin-block: 8px; }
+#radarPie { gap: 14px; }
+.radar-pie { grid-template-columns: minmax(105px,180px) minmax(0,1fr); }
+.radar-legend button { padding-inline: 6px; }
+#macroMonthly svg { max-height: 330px; }
+#finalOverview { border-top: 2px solid #d4af3770; }
+#macroConclusion { max-width: 90ch; font-size: 15px; }
+[hidden] { display: none !important; }
+@media (max-width: 760px) {
+  #macroKpis, .macro-basic { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .bi-header { gap: 12px; }
+}
+@media (max-width: 465px) {
+  .bi-product { grid-template-columns: minmax(0,1fr); }
+  .bi-title { flex-basis: 165px; }
+  .bi-header img { width: 72px; }
+}
+@media print {
+  :root { color-scheme: light; }
+  html.mn-earth-page, body, .panel, .panel .panel { background: white !important; color: black; }
+  h1, h2, th, small, .muted, .kpi strong, #macroKpis .kpi:nth-child(n+2) strong { color: black; }
+  .bi-actions, #searchPanel, .tools, #deepAnalysis { display: none; }
+  .panel { break-inside: avoid-page; }
+}
+.bi-map-control { max-width: 260px; }
+#biNcm { margin-block: 14px; }
+#biNcm summary { cursor: pointer; font-weight: 600; }
+#biNcmTable { margin-top: 12px; }

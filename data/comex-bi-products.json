@@ -1,0 +1,75 @@
+[
+  {
+    "label": "Óleo de palma e frações",
+    "codes": [
+      "15111000",
+      "15119000"
+    ]
+  },
+  {
+    "label": "Palma processada e frações (NCM 15119000)",
+    "codes": [
+      "15119000"
+    ]
+  },
+  {
+    "label": "Óleo de palmiste (recorte histórico)",
+    "codes": [
+      "15132110",
+      "15132119",
+      "15132910",
+      "15132919"
+    ]
+  },
+  {
+    "label": "Óleo de soja",
+    "codes": [
+      "15071000",
+      "15079011",
+      "15079019",
+      "15079090"
+    ]
+  },
+  {
+    "label": "Óleo de coco",
+    "codes": [
+      "15131100",
+      "15131900"
+    ]
+  },
+  {
+    "label": "Óleo de girassol",
+    "codes": [
+      "15121110",
+      "15121911",
+      "15121919"
+    ]
+  },
+  {
+    "label": "Óleo de canola (baixo teor de ácido erúcico)",
+    "codes": [
+      "15141100",
+      "15141910",
+      "15141990"
+    ]
+  },
+  {
+    "label": "Óleo de amendoim",
+    "codes": [
+      "15081000",
+      "15089000"
+    ]
+  },
+  {
+    "label": "Gorduras e óleos vegetais modificados (NCM 15162000)",
+    "codes": [
+      "15162000"
+    ]
+  },
+  {
+    "label": "Metanol",
+    "codes": [
+      "29051100"
+    ]
+  }
+]

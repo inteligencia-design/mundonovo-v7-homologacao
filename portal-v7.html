@@ -46,6 +46,14 @@ document.querySelector('#logout').onclick=async()=>{try{const r=await api('logou
  }
 
  if(screen==='stocks'){
+ const heroStyle=doc.createElement('style');
+ heroStyle.textContent='.mn-transparent-stocks-hero{background:transparent!important}.mn-transparent-stocks-hero::before,.mn-transparent-stocks-hero::after{background:transparent!important;background-image:none!important}';
+ doc.head.append(heroStyle);
+ const heroScript=doc.createElement('script');
+ heroScript.textContent="(function(){\nfunction clearHero(){\n var nodes=document.querySelectorAll('h1,h2,h3,[role=\"heading\"]');\n var heading=null;\n for(var i=0;i<nodes.length;i++){if(nodes[i].textContent.trim().toUpperCase()==='BOLSAS DE VALORES'){heading=nodes[i];break;}}\n if(!heading)return;\n var node=heading;\n while(node&&node!==document.body&&node!==document.documentElement){\n var style=getComputedStyle(node);\n var before=getComputedStyle(node,'::before'),after=getComputedStyle(node,'::after');\n if(style.backgroundImage!=='none'||before.backgroundImage!=='none'||after.backgroundImage!=='none'){\n node.classList.add('mn-transparent-stocks-hero');return;\n }\n node=node.parentElement;\n }\n}\ndocument.addEventListener('DOMContentLoaded',clearHero);\nwindow.addEventListener('load',clearHero);\n})();";
+ doc.head.append(heroScript);
+ }
+ if(screen==='stocks'){
  const dataLoader=doc.createElement('script');
  dataLoader.textContent="(function(){\nvar originalFetch=window.fetch.bind(window);\nvar names=['world-inflation.json','global-economic-indicators.json','market-news.json'];\nwindow.fetch=async function(input,options){\nvar address=typeof input==='string'?input:(input&&input.url)||String(input);\nvar parsed;try{parsed=new URL(address,document.baseURI);}catch(e){return originalFetch(input,options);}\nvar name=parsed.pathname.split('/').pop();\nif(names.indexOf(name)===-1||parsed.pathname.indexOf('/data/')===-1||(options&&options.method&&options.method.toUpperCase()!=='GET'))return originalFetch(input,options);\nvar roots=['https://inteligencia-design.github.io/Mundonovo/data/','https://raw.githubusercontent.com/inteligencia-design/Mundonovo/main/data/'];\nfor(var i=0;i<roots.length;i++){try{\nvar response=await originalFetch(roots[i]+name,{cache:'no-cache',credentials:'omit'});\nif(!response.ok)continue;\nvar data=await response.clone().json();\nif(!data||typeof data!=='object'||!Object.keys(data).length)continue;\nif(name==='market-news.json'&&(!Array.isArray(data.news)||!data.news.length))continue;\nif(name==='global-economic-indicators.json'&&(!data.series||!Object.keys(data.series).length))continue;\nreturn response;\n}catch(e){}}\nreturn originalFetch(input,options);\n};\n})();";
  doc.head.insertBefore(dataLoader,baseTag.nextSibling);

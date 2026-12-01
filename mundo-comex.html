@@ -37,6 +37,7 @@ body{background:#101211;color:#F4F4F4}
 #palmOthers .palm-save-help{font-size:11px;color:#A4AAA5;margin:8px 0}
 #palmCards .palm-note{display:block;color:#A4AAA5;line-height:1.6;margin-top:10px}
 #palmCards .palm-note a{color:#C7AB50}
+#palmBrief{margin:1rem 0;padding:1rem;border:1px solid #434b3c;border-radius:10px;background:#101211;color:#F4F4F4}#palmBrief summary{cursor:pointer;color:#C7AB50;font-weight:bold}#palmBrief a{color:#C7AB50}#palmBrief li{margin:.4em 0}#palmBrief h3{margin:1em 0 .4em}
 #palmSelection{font-size:12px;color:#BFFF00}
 @media(max-width:1080px){.palm-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:500px){.palm-grid{grid-template-columns:minmax(0,1fr);gap:12px}.palm-card{min-height:240px}}
@@ -65,8 +66,11 @@ body{background:#101211;color:#F4F4F4}
 <section class="panel"><h2>Países parceiros</h2><div id="country"></div></section><section class="panel"><h2>Participação por produto / NCM</h2><div id="product"></div></section>
 <section class="panel"><h2>UF do produto</h2><div id="state"></div></section><section class="panel"><h2>Via de transporte</h2><div id="via"></div></section>
 <section class="panel"><h2>Unidade aduaneira (URF)</h2><div id="urf"></div></section><section class="panel"><h2>Inteligência de mercado</h2><div id="insight"></div></section>
-<section class="panel wide"><h2>Base analítica filtrada</h2><small id="count"></small><div class="scroll"><table><thead><tr id="head"></tr></thead><tbody id="body"></tbody></table></div></section></div></details><section class="panel" id="finalOverview" style="margin:12px 0"><h2>Mundo Comex — Inteligência executiva</h2><div id="macroConclusion" aria-live="polite"></div><div class="tools"><button id="radarReport" class="primary">Baixar relatório consolidado</button><button id="radarCsv">Baixar base filtrada (CSV)</button><button id="biPrint">Imprimir / salvar em PDF</button></div><small>Relatório HTML inclui parâmetros, indicadores, comparativos, séries mensais e todos os registros do recorte. Pode ser impresso ou salvo em PDF pelo navegador.</small></section></main></div>
-<script>
+<section class="panel wide"><h2>Base analítica filtrada</h2><small id="count"></small><div class="scroll"><table><thead><tr id="head"></tr></thead><tbody id="body"></tbody></table></div></section></div></details><section class="panel" id="finalOverview" style="margin:12px 0"><h2>Mundo Comex — Inteligência executiva</h2><div id="macroConclusion" aria-live="polite"></div>
+<details id="palmBrief"><summary>Relatório diário · mercado mundial da palma</summary>
+<p id="palmBriefDate"></p><div id="palmBalance"></div><div id="palmFutures"></div><div id="palmNews"></div>
+<button type="button" id="palmDownload">Baixar relatório do dia</button></details><div class="tools"><button id="radarReport" class="primary">Baixar relatório consolidado</button><button id="radarCsv">Baixar base filtrada (CSV)</button><button id="biPrint">Imprimir / salvar em PDF</button></div><small>Relatório HTML inclui parâmetros, indicadores, comparativos, séries mensais e todos os registros do recorte. Pode ser impresso ou salvo em PDF pelo navegador.</small></section></main></div>
+<script src="./assets/mundo-comex/brief.js"></script><script>
 'use strict';
 const $=id=>document.getElementById(id),api=location.hostname==='127.0.0.1'&&location.port==='8765'?'/comex-api':'https://api-comexstat.mdic.gov.br';
 const catalog=[
@@ -164,7 +168,7 @@ const extSources=[
 let marketSeries=[],catalogRows=[];
 async function jsonFile(url,options){const r=await fetch(url,options);if(!r.ok)throw Error('HTTP '+r.status);return r.json()}
 function monthlyExternal(records,dateKey,valKey){let a=new Map;for(const row of records){let d=row[dateKey],v=row[valKey]??row.selected?.[valKey];if(typeof d!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(d)||!MC.ok(v)||v<=0)continue;let m=d.slice(0,7);if(!a.has(m))a.set(m,new Map);a.get(m).set(d,v)}let keys=[...a.keys()].sort();return keys.slice(1,-1).filter(m=>a.get(m).size>=3).map(m=>{let values=[...a.get(m).values()];return {month:m,value:values.reduce((a,b)=>a+b,0)/values.length,n:values.length}})}
-async function loadMarkets(){let results=await Promise.allSettled(extSources.map(async ([name,file,list,dateKey,valKey,unit])=>{let d=await jsonFile('https://raw.githubusercontent.com/inteligencia-design/Mundonovo/469944d8d0c730424c1c5ff98479ed08531ae193/data/'+file);let raw=d[list];if(!Array.isArray(raw))throw Error('Estrutura incompatível');return {name,unit,source:d.source||d.market||'Fonte registrada no arquivo',data:monthlyExternal(raw,dateKey,valKey)}}));marketSeries=results.map((r,i)=>r.status==='fulfilled'?r.value:{name:extSources[i][0],error:'Não disponível'});marketPanel();if(applied)Radar.render()}
+async function loadMarkets(){let results=await Promise.allSettled(extSources.map(async ([name,file,list,dateKey,valKey,unit])=>{let d=await jsonFile('https://raw.githubusercontent.com/inteligencia-design/Mundonovo/main/data/'+file);let raw=d[list];if(!Array.isArray(raw))throw Error('Estrutura incompatível');return {name,unit,source:d.source||d.market||'Fonte registrada no arquivo',data:monthlyExternal(raw,dateKey,valKey)}}));marketSeries=results.map((r,i)=>r.status==='fulfilled'?r.value:{name:extSources[i][0],error:'Não disponível'});marketPanel();if(applied)Radar.render()}
 function corr(a,b){if(a.length!==b.length||a.length<12)return null;let ax=a.reduce((s,v)=>s+v,0)/a.length,bx=b.reduce((s,v)=>s+v,0)/b.length;let x=a.map(v=>v-ax),y=b.map(v=>v-bx),den=Math.sqrt(x.reduce((s,v)=>s+v*v,0)*y.reduce((s,v)=>s+v*v,0));return den?x.reduce((s,v,i)=>s+v*y[i],0)/den:null}
 function marketPanel(){if(applied?.flow==='both'){put('market','Selecione apenas uma operação para comparar referências.');return}const rs=raw.filter(r=>Object.entries(active).every(([k,v])=>k==='month'||r[k]===v));if(new Set(rs.map(r=>r.flow)).size>1){put('market','Selecione uma operação para comparar referências.');return}let series=MC.series(rs),end=active.month||series.at(-1)?.name;series=series.filter(x=>x.name<=end);let rows=marketSeries.map(s=>{if(s.error)return [s.name,'—','—','—','Indisponível'];let m=new Map(s.data.map(x=>[x.month,x.value])),prev=new Map(series.map(x=>[x.name,x.fobUnit])),a=[],b=[];for(let x of series){let p=MC.shift(x.name,-1),c=MC.pct(x.fobUnit,prev.get(p)),z=MC.pct(m.get(x.name),m.get(p));if(MC.ok(c)&&MC.ok(z)){a.push(c);b.push(z)}}let last=s.data.filter(x=>x.month<=end).at(-1);return [s.name,last?.month||'—',last?fm(last.value,2)+' '+s.unit:'—',fm(corr(a,b),2)+' (n='+a.length+')',s.source]});put('market',rows.length?tbl(['Referência','Mês','Média','Correlação FOB','Fonte'],rows)+'<small>Correlação de variações mensais consecutivas; mínimo 12 pares. Exclui primeiro e último mês de cada histórico externo para reduzir períodos incompletos. Não implica causalidade. Média simples das observações disponíveis, não preço de importação.</small>':'Carregando referências externas…')}
 function commercialNcm(x){let k=x.code,dept='Nomenclatura oficial',cat='Capítulo SH '+k.slice(0,2),seg='Posição SH '+k.slice(0,4)+' · '+k.slice(0,6);
@@ -492,7 +496,7 @@ async function validatePortal(){
   validatedToken=token;content.hidden=false;gate.hidden=true;
   if(!initialized){
     initialized=true;
-    render();Radar.loadMap();loadMarkets();
+    render();Radar.loadMap();loadMarkets();initPalmBrief();
     await loadBiData();
     if(biHistory)latest=biHistory.latestMonth;
     loadNcm();

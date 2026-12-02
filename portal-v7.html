@@ -21,7 +21,7 @@ document.querySelector('#logout').onclick=async()=>{try{const r=await api('logou
   const validation=await api('validate');
   if(validation.status===401){if(localStorage.getItem(key)===token)localStorage.removeItem(key);login();return}
   if(validation.status!==204){notice.textContent='Não foi possível validar a sessão.';return}
-  const frame=document.createElement('iframe');frame.title='Inteligência de Portfólio | Card 12';frame.src='./portfolio-intelligence.html?v=20261201-quatro-indicadores';document.body.append(frame);notice.textContent='';return;
+  const frame=document.createElement('iframe');frame.title='Inteligência de Portfólio | Card 12';frame.src='./portfolio-intelligence.html?v=20261201-sem-descricao-acervo';document.body.append(frame);notice.textContent='';return;
  }
  if(screen==='comex'){
   const validation=await api('validate');

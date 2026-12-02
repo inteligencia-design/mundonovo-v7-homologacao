@@ -190,8 +190,13 @@ document.querySelector('#logout').onclick=async()=>{try{const r=await api('logou
   }
   doc.querySelectorAll('body[data-portal-page="home"] .portal-card-num').forEach(node=>node.remove());
   doc.querySelectorAll('.portal-card').forEach(card=>{const title=card.querySelector(':scope > .portal-card-title');const description=card.querySelector(':scope > .portal-card-description');if(!title||!description||card.querySelector(':scope > .mn-home-card-copy'))return;const copy=doc.createElement('span');copy.className='mn-home-card-copy';card.insertBefore(copy,title);copy.append(title,description);});
-  const historicalLabel=[...doc.querySelectorAll('header.quotes-header a,header.quotes-header button,header.quotes-header [role=link],header.quotes-header span,header.quotes-header small')].find(el=>el.children.length===0&&el.textContent.trim().toLowerCase().replace('í','i')==='dados historicos');
-  if(historicalLabel&&!doc.querySelector('#mn-fullscreen-button')){
+  const fullscreenHeader=doc.querySelector('.quotes-header')||doc.querySelector('header')||doc.body;
+  const normalizeHistory=value=>value.trim().toLowerCase().replace('í','i').replace(/\s+/g,' ');
+  const historyText='dados historicos';
+  const historicalLink=[...fullscreenHeader.querySelectorAll('a,button,[role=link]')].find(el=>normalizeHistory(el.textContent).includes(historyText));
+  const historicalText=[...fullscreenHeader.querySelectorAll('*')].filter(el=>normalizeHistory(el.textContent).includes(historyText)).sort((a,b)=>a.textContent.trim().length-b.textContent.trim().length)[0];
+  const historicalTarget=historicalLink||historicalText;
+  if(!doc.querySelector('#mn-fullscreen-button')){
    const fullButton=doc.createElement('button');
    fullButton.id='mn-fullscreen-button';
    fullButton.type='button';
@@ -210,7 +215,11 @@ document.querySelector('#logout').onclick=async()=>{try{const r=await api('logou
    const syncFullscreen=()=>{const active=Boolean(doc.fullscreenElement);fullButton.textContent=active?'Sair da Tela Cheia':'Tela Cheia';fullButton.setAttribute('aria-label',active?'Sair da tela cheia':'Ativar tela cheia');fullButton.setAttribute('aria-pressed',String(active));};
    doc.addEventListener('fullscreenchange',syncFullscreen);
    doc.addEventListener('webkitfullscreenchange',syncFullscreen);
-   historicalLabel.insertAdjacentElement('afterend',fullButton);
+   const dock=doc.createElement('div');
+   dock.className='mn-fullscreen-dock';
+   dock.style.cssText='display:flex;flex-direction:column;align-items:flex-end;width:max-content;max-width:100%;';
+   if(historicalTarget){historicalTarget.parentNode.insertBefore(dock,historicalTarget);dock.append(historicalTarget,fullButton);}
+   else{dock.style.marginLeft='auto';fullscreenHeader.append(dock);dock.append(fullButton);}
   }
   doc.title='Mundo Novo Trade | Mercado Global';
   const home=doc.querySelector('#portal-home');

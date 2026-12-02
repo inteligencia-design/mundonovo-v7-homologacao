@@ -178,7 +178,12 @@ document.querySelector('#logout').onclick=async()=>{try{await logoutAll();locati
    let source=js.textContent;
    const replaceLine=(prefix,replacement)=>{const lines=source.split('\n');const found=lines.findIndex(l=>l.startsWith(prefix));if(found<0)throw Error('Integração incompatível: '+prefix);lines[found]=replacement;source=lines.join('\n');};
    replaceLine('function accept(s)',"function accept(s){if(!s?.access_token)throw Error('Sessão inválida.');session=s}");
-   replaceLine('function workspaceRoute(id)',"function workspaceRoute(id){parent.postMessage({mnWorkspace:id||null},parent.location.origin)}");
+   if(source.split('\n').some(line=>line.startsWith('function workspaceRoute(id)'))){
+    replaceLine('function workspaceRoute(id)',"function workspaceRoute(id){parent.postMessage({mnWorkspace:id||null},parent.location.origin)}");
+   }else{
+    // Os modelos anteriores navegam pelos controles do módulo.
+    source+="\ndocument.addEventListener('click',e=>{const control=e.target.closest('#archive,#dashboard,#parties,#templates,#moduleBack');if(control)parent.postMessage({mnWorkspace:control.id==='moduleBack'?null:control.id},parent.location.origin)});";
+   }
    replaceLine('function remember()', 'function remember(){}');
    replaceLine('function stored()', 'function stored(){return null}');
    replaceLine('async function auth(action,body=',"async function auth(action,body={}){if(!['refresh','logout'].includes(action))throw Error('Acesse pelo portal.');return request('mn-contract-stepup',{action,...body,proof:sessionStorage.getItem('mn.contracts.biometric-proof.v1')||''},localStorage.getItem('mundonovo.v7.homologacao.session'))}");

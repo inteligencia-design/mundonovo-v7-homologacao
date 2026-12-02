@@ -190,6 +190,26 @@ document.querySelector('#logout').onclick=async()=>{try{const r=await api('logou
   }
   doc.querySelectorAll('body[data-portal-page="home"] .portal-card-num').forEach(node=>node.remove());
   doc.querySelectorAll('.portal-card').forEach(card=>{const title=card.querySelector(':scope > .portal-card-title');const description=card.querySelector(':scope > .portal-card-description');if(!title||!description||card.querySelector(':scope > .mn-home-card-copy'))return;const copy=doc.createElement('span');copy.className='mn-home-card-copy';card.insertBefore(copy,title);copy.append(title,description);});
+  const normalizeCardLabel=value=>value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toUpperCase().replace(/\s+/g,' ').trim();
+  const cardTitleChanges=[
+   ['COTACOES INTERNACIONAIS','MERCADO DE COMMODITIES'],
+   ['INTELIGENCIA DE MERCADO','DINÂMICA DE MERCADO'],
+   ['CALCULADORA','COTAÇÕES'],
+   ['BOLSAS DE VALORES','OVERVIEW'],
+   ['BOLSA DE VALORES','OVERVIEW'],
+   ['INTELIGENCIA LOGISTICA','LINE UP'],
+   ['INTELIGENCIA DE REFINARIAS','REFINÁRIAS'],
+   ['INTELIGENCIA DE PORTFOLIO','PORTFÓLIO DOS CLIENTES'],
+   ['INTELIGENCIA DE PORTIFOLIO','PORTFÓLIO DOS CLIENTES']
+  ];
+  doc.querySelectorAll('.portal-card').forEach(card=>{
+   const title=card.querySelector('.portal-card-title');
+   if(!title)return;
+   const label=normalizeCardLabel(title.textContent);
+   if(label.includes('INTELIGENCIA')&&label.includes('PNEUS')){card.remove();return;}
+   const change=cardTitleChanges.find(([from])=>label.startsWith(from));
+   if(change)title.textContent=change[1];
+  });
   const fullscreenHeader=doc.querySelector('.quotes-header')||doc.querySelector('header')||doc.body;
   if(!doc.querySelector('#mn-fullscreen-button')){
    fullscreenHeader.style.setProperty('position','relative','important');

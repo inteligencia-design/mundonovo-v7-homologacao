@@ -116,6 +116,8 @@ document.querySelector('#logout').onclick=async()=>{try{const r=await api('logou
  const frame=document.createElement('iframe');frame.title='Portal Mundo Novo';
  const operational=['contracts','curve','calculator'].includes(screen);
  frame.setAttribute('sandbox','allow-scripts allow-forms allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-same-origin');
+ frame.setAttribute('allow','fullscreen');
+ frame.allowFullscreen=true;
  const bridge=doc.createElement('script');
  bridge.textContent=(screen==='home'?'document.addEventListener(\"click\",e=>{if(e.target.closest(\"#mn-logout\"))parent.postMessage({mnLogout:true},'+JSON.stringify(location.origin)+')},true);':'')+'const mnPageSearch='+JSON.stringify(location.search)+';document.addEventListener("click",e=>{const a=e.target.closest("a[href]");if(!a)return;if(a.id==="mn-comex-card11"||a.id==="mn-portfolio-card12"){e.preventDefault();parent.postMessage({mnNavigate:a.id==="mn-portfolio-card12"?"portfolio":"comex"},new URL(document.baseURI).origin);return;}const raw=a.getAttribute("href");if(raw.startsWith("#"))return;const u=new URL(raw,document.baseURI);if(!u.href.startsWith('+JSON.stringify(base)+'))return;const file=u.pathname.split("/").pop();const routes='+JSON.stringify(paths)+';const p=routes[file]||((!file||file==="index.html")?(u.searchParams.get("page")||"home"):null);if(p){e.preventDefault();parent.postMessage({mnNavigate:p},'+JSON.stringify(location.origin)+')}},true);';
  doc.head.insertBefore(bridge,baseTag.nextSibling);
@@ -188,6 +190,28 @@ document.querySelector('#logout').onclick=async()=>{try{const r=await api('logou
   }
   doc.querySelectorAll('body[data-portal-page="home"] .portal-card-num').forEach(node=>node.remove());
   doc.querySelectorAll('.portal-card').forEach(card=>{const title=card.querySelector(':scope > .portal-card-title');const description=card.querySelector(':scope > .portal-card-description');if(!title||!description||card.querySelector(':scope > .mn-home-card-copy'))return;const copy=doc.createElement('span');copy.className='mn-home-card-copy';card.insertBefore(copy,title);copy.append(title,description);});
+  const historicalLabel=[...doc.querySelectorAll('header.quotes-header a,header.quotes-header button,header.quotes-header [role=link],header.quotes-header span,header.quotes-header small')].find(el=>el.children.length===0&&el.textContent.trim().toLowerCase().replace('í','i')==='dados historicos');
+  if(historicalLabel&&!doc.querySelector('#mn-fullscreen-button')){
+   const fullButton=doc.createElement('button');
+   fullButton.id='mn-fullscreen-button';
+   fullButton.type='button';
+   fullButton.textContent='Tela Cheia';
+   fullButton.setAttribute('aria-label','Ativar tela cheia');
+   fullButton.setAttribute('aria-pressed','false');
+   fullButton.style.cssText='display:block;margin:6px 0 0 auto;padding:6px 12px;background:linear-gradient(135deg,#806A32,#9A7A24);color:#fff;border:1px solid #D4AF37;border-radius:6px;font:700 12px system-ui,sans-serif;letter-spacing:.02em;cursor:pointer;box-shadow:0 2px 8px #0005;transition:box-shadow .2s,background .2s;';
+   fullButton.addEventListener('pointerenter',()=>{fullButton.style.boxShadow='0 0 12px #D4AF3766';});
+   fullButton.addEventListener('pointerleave',()=>{fullButton.style.boxShadow='0 2px 8px #0005';});
+   fullButton.addEventListener('click',async()=>{
+    try{
+     if(doc.fullscreenElement){const exit=doc.exitFullscreen||doc.webkitExitFullscreen;if(exit)await exit.call(doc);}
+     else{const request=doc.documentElement.requestFullscreen||doc.documentElement.webkitRequestFullscreen;if(!request)throw Error('Tela cheia indisponível neste navegador.');await request.call(doc.documentElement);}
+    }catch{fullButton.title='O navegador não permitiu abrir a tela cheia.';}
+   });
+   const syncFullscreen=()=>{const active=Boolean(doc.fullscreenElement);fullButton.textContent=active?'Sair da Tela Cheia':'Tela Cheia';fullButton.setAttribute('aria-label',active?'Sair da tela cheia':'Ativar tela cheia');fullButton.setAttribute('aria-pressed',String(active));};
+   doc.addEventListener('fullscreenchange',syncFullscreen);
+   doc.addEventListener('webkitfullscreenchange',syncFullscreen);
+   historicalLabel.insertAdjacentElement('afterend',fullButton);
+  }
   doc.title='Mundo Novo Trade | Mercado Global';
   const home=doc.querySelector('#portal-home');
   if(home)home.setAttribute('aria-label','Áreas de inteligência do Portal Mundo Novo');

@@ -27,6 +27,7 @@
   function link(label, className) {
     const anchor = document.createElement('a');
     anchor.href = home.href;
+    anchor.target = '_top';
     anchor.className = className;
     anchor.textContent = label;
     return anchor;
@@ -85,6 +86,7 @@
       card.querySelector('.workspace-card-description')?.textContent.trim()
     ]));
     const update = () => { subtitle.textContent = descriptions.get(title.textContent.trim()) || ''; };
+    if (!subtitle) return;
     update();
     new MutationObserver(update).observe(title, {childList: true, characterData: true, subtree: true});
   }

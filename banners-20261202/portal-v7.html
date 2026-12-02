@@ -1,7 +1,7 @@
 <!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Central de Inteligência | Mundo Novo</title>
 <link rel="icon" type="image/png" sizes="64x64" href="https://inteligencia-design.github.io/Mundonovo/assets/mundonovo-favicon.png">
 <style>html,body{margin:0;height:100%;background:#080808;color:white;font:16px system-ui}body{display:flex;flex-direction:column}nav{display:none!important;padding:6px 16px;display:flex;gap:18px;align-items:center;justify-content:flex-end}a,button{color:white;background:#191919;border:1px solid #806a32;border-radius:5px;padding:6px 12px;font:inherit;text-decoration:none}iframe{width:100%;flex:1;border:0}#notice{margin:1rem}#notice:empty{display:none}</style>
-<script src="./assets/js/portal-banner.js?v=20261202-banners-v3"></script>
+<script src="./assets/js/portal-banner.js?v=20261202-banners-v4"></script>
 <nav hidden><a href="portal-v7.html">Central de Inteligência</a><button id="logout" hidden>Sair</button></nav><p id="notice" role="status">Verificando acesso…</p>
 <script>
 const endpoint='https://hdsjwbgnlfqgnlidthrc.supabase.co/functions/v1/portal-v7';
@@ -76,7 +76,7 @@ async function offerContractsLogin(){
    }
  };
 }
-function route(page){if(commercialMode&&page==='contracts')page='commercial';return 'portal-v7.html?v='+(['home','quotes'].includes(page)?'commercial-v1':'20261202-banners-v3')+(page&&page!=='home'?'&page='+encodeURIComponent(page):'')}
+function route(page){if(commercialMode&&page==='contracts')page='commercial';return 'portal-v7.html?v='+'20261202-banners-v4'+(page&&page!=='home'?'&page='+encodeURIComponent(page):'')}
 async function api(action,target=screen){return fetch(endpoint,{method:'POST',cache:'no-store',headers:{Authorization:'Bearer '+token,'Content-Type':'application/json'},body:JSON.stringify({action,screen:target,...(target==='contracts'?{contract_proof:contractProof()}: {})})})}
 async function stepup(action,body={}){
  const r=await fetch(endpoint.replace(/portal-v7$/,'mn-contract-stepup'),{method:'POST',cache:'no-store',headers:{Authorization:'Bearer '+token,'Content-Type':'application/json'},body:JSON.stringify({action,proof:contractProof(),...body})});
@@ -116,7 +116,7 @@ document.querySelector('#logout').onclick=async()=>{try{await logoutAll();locati
   const validation=await api('validate');
   if(validation.status===401){localStorage.removeItem(key);clearLinked();sessionStorage.removeItem(contractProofKey);login();return}
   if(validation.status!==204){notice.textContent='Não foi possível validar a sessão.';return}
-  location.replace(screen==='portfolio'?'portfolio-intelligence.html?v=20261202-banners-v3':'mundo-comex.html?v=20261202-banners-v3');return;
+  location.replace(screen==='portfolio'?'portfolio-intelligence.html?v=20261202-banners-v4':'mundo-comex.html?v=20261202-banners-v4');return;
  }
  let response=await api('screen');
  if(screen==='contracts'&&response.status===401&&token!==mainToken){clearLinked();token=mainToken;response=await api('screen');}
@@ -721,8 +721,8 @@ if(screen==='quotes'){
 }
  const bannerScreen=commercialMode?'commercial':screen;
  if(window.mnPortalBannerCopy[bannerScreen]?.[2]){
-  const stylesheet=new URL('./assets/css/portal-banner.css?v=20261202-banners-v3',base);
-  const source=new URL('./assets/js/portal-banner.js?v=20261202-banners-v3',base);
+  const stylesheet=new URL('./assets/css/portal-banner.css?v=20261202-banners-v4',base);
+  const source=new URL('./assets/js/portal-banner.js?v=20261202-banners-v4',base);
   const bannerScript=doc.createElement('script');
   bannerScript.dataset.mnScreen=bannerScreen;
   if(screen==='contracts'){
@@ -742,6 +742,22 @@ if(screen==='quotes'){
    bannerScript.defer=true;bannerScript.src=source.href;
    doc.head.append(bannerStyles,bannerScript);
   }
+ }
+// Resolve também os links copiados ou abertos em outra aba, fora do clique interceptado.
+ for(const anchor of doc.querySelectorAll('a[href]')){
+  const raw=anchor.getAttribute('href');
+  if(!raw || raw.startsWith('#'))continue;
+  let url;
+  try{url=new URL(raw,baseTag.href)}catch{continue}
+  if(![base,publishedAssets,baseTag.href].some(root=>url.href.startsWith(root)))continue;
+  const file=url.pathname.split('/').pop();
+  const page=paths[file] || (['portal-v7.html','index.html',''].includes(file)?url.searchParams.get('page')||'home':null);
+  if(!all.includes(page))continue;
+  const destination=new URL(route(page),base);
+  for(const [key,value] of url.searchParams)if(key!=='page'&&key!=='v')destination.searchParams.append(key,value);
+  destination.hash=url.hash;
+  anchor.href=destination.href;
+  anchor.target='_top';
  }
 frame.srcdoc='<!doctype html>'+doc.documentElement.outerHTML;document.body.append(frame);notice.textContent='';
  if(screen==='stocks'){

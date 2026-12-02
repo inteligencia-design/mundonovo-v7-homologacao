@@ -8,6 +8,7 @@
   height: auto !important;
   min-height: 0 !important;
   padding: clamp(15px, 1.6vw, 23px) clamp(17px, 2.4vw, 34px) !important;
+  padding-left: 0 !important;
   border: 1px solid #574422 !important;
   border-radius: 16px !important;
   box-shadow: 0 9px 24px #0008, inset 0 1px 0 #d4af3713 !important;
@@ -21,7 +22,8 @@
   align-items: center;
   gap: clamp(12px, 1.4vw, 20px);
   min-width: 0;
-  font-family: Arial, sans-serif;
+  max-width: 100%;
+  font-family: Inter, Arial, sans-serif;
 }
 .mn-portal-banner .mn-portal-logo {
   box-sizing: border-box !important;
@@ -71,13 +73,13 @@
   border: 0 !important;
   background: none !important;
   color: #fff !important;
-  font: 700 clamp(23px, 2.6vw, 36px)/1.12 Arial, sans-serif !important;
+  font: 800 clamp(23px, 2.6vw, 36px)/1.12 Inter, Arial, sans-serif !important;
   letter-spacing: -.02em !important;
 }
 .mn-portal-banner .mn-portal-copy p {
   margin: 0 !important;
   color: #b8b8b8 !important;
-  font: 700 clamp(11px, 1.05vw, 14px)/1.4 Arial, sans-serif !important;
+  font: 700 clamp(11px, 1.05vw, 14px)/1.4 Inter, Arial, sans-serif !important;
 }
 .mn-portal-banner .mn-portal-return {
   display: block !important;
@@ -87,12 +89,14 @@
   padding: 0 !important;
   border: 0 !important;
   background: none !important;
-  color: #d4af37 !important;
-  font: 700 11px/1.35 Arial, sans-serif !important;
+  color: #e8c65a !important;
+  font: 700 11px Inter, Arial, sans-serif !important;
   text-decoration: none;
 }
 .mn-portal-return:is(:hover, :focus-visible) { text-decoration: underline; }
 @media (max-width: 700px) {
+  .mn-portal-brand { gap: 12px; }
+  .mn-portal-divider { height: 42px; }
   .mn-portal-banner .mn-portal-logo { flex-basis: 112px; width: 112px; height: 67px; }
 }
 @media (max-width: 430px) {

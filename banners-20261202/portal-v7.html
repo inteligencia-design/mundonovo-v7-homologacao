@@ -1,7 +1,7 @@
 <!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Central de Inteligência | Mundo Novo</title>
 <link rel="icon" type="image/png" sizes="64x64" href="https://inteligencia-design.github.io/Mundonovo/assets/mundonovo-favicon.png">
 <style>html,body{margin:0;height:100%;background:#080808;color:white;font:16px system-ui}body{display:flex;flex-direction:column}nav{display:none!important;padding:6px 16px;display:flex;gap:18px;align-items:center;justify-content:flex-end}a,button{color:white;background:#191919;border:1px solid #806a32;border-radius:5px;padding:6px 12px;font:inherit;text-decoration:none}iframe{width:100%;flex:1;border:0}#notice{margin:1rem}#notice:empty{display:none}</style>
-<script src="./assets/js/portal-banner.js?v=20261202-banners-v1"></script>
+<script src="./assets/js/portal-banner.js?v=20261202-banners-v2"></script>
 <nav hidden><a href="portal-v7.html">Central de Inteligência</a><button id="logout" hidden>Sair</button></nav><p id="notice" role="status">Verificando acesso…</p>
 <script>
 const endpoint='https://hdsjwbgnlfqgnlidthrc.supabase.co/functions/v1/portal-v7';
@@ -76,7 +76,7 @@ async function offerContractsLogin(){
    }
  };
 }
-function route(page){if(commercialMode&&page==='contracts')page='commercial';return 'portal-v7.html?v='+(['home','quotes'].includes(page)?'commercial-v1':'20261202-banners-v1')+(page&&page!=='home'?'&page='+encodeURIComponent(page):'')}
+function route(page){if(commercialMode&&page==='contracts')page='commercial';return 'portal-v7.html?v='+(['home','quotes'].includes(page)?'commercial-v1':'20261202-banners-v2')+(page&&page!=='home'?'&page='+encodeURIComponent(page):'')}
 async function api(action,target=screen){return fetch(endpoint,{method:'POST',cache:'no-store',headers:{Authorization:'Bearer '+token,'Content-Type':'application/json'},body:JSON.stringify({action,screen:target,...(target==='contracts'?{contract_proof:contractProof()}: {})})})}
 async function stepup(action,body={}){
  const r=await fetch(endpoint.replace(/portal-v7$/,'mn-contract-stepup'),{method:'POST',cache:'no-store',headers:{Authorization:'Bearer '+token,'Content-Type':'application/json'},body:JSON.stringify({action,proof:contractProof(),...body})});
@@ -116,7 +116,7 @@ document.querySelector('#logout').onclick=async()=>{try{await logoutAll();locati
   const validation=await api('validate');
   if(validation.status===401){localStorage.removeItem(key);clearLinked();sessionStorage.removeItem(contractProofKey);login();return}
   if(validation.status!==204){notice.textContent='Não foi possível validar a sessão.';return}
-  location.replace(screen==='portfolio'?'portfolio-intelligence.html?v=20261202-banners-v1':'mundo-comex.html?v=20261202-banners-v1');return;
+  location.replace(screen==='portfolio'?'portfolio-intelligence.html?v=20261202-banners-v2':'mundo-comex.html?v=20261202-banners-v2');return;
  }
  let response=await api('screen');
  if(screen==='contracts'&&response.status===401&&token!==mainToken){clearLinked();token=mainToken;response=await api('screen');}
@@ -701,12 +701,27 @@ if(screen==='quotes'){
 }
  const bannerScreen=commercialMode?'commercial':screen;
  if(window.mnPortalBannerCopy[bannerScreen]?.[2]){
-  const bannerStyles=doc.createElement('link');bannerStyles.rel='stylesheet';
-  bannerStyles.href=new URL('./assets/css/portal-banner.css?v=20261202-banners-v1',base).href;
-  const bannerScript=doc.createElement('script');bannerScript.defer=true;
-  bannerScript.src=new URL('./assets/js/portal-banner.js?v=20261202-banners-v1',base).href;
+  const stylesheet=new URL('./assets/css/portal-banner.css?v=20261202-banners-v2',base);
+  const source=new URL('./assets/js/portal-banner.js?v=20261202-banners-v2',base);
+  const bannerScript=doc.createElement('script');
   bannerScript.dataset.mnScreen=bannerScreen;
-  doc.head.append(bannerStyles,bannerScript);
+  if(screen==='contracts'){
+   // Contratos autoriza somente scripts e estilos inline e imagens data:.
+   // Preserva a política do documento protegido e reutiliza os mesmos recursos.
+   try{
+    const read=async url=>{const response=await fetch(url);if(!response.ok)throw Error('Recurso visual indisponível');return response.text()};
+    const [css,js,logo]=await Promise.all([read(stylesheet),read(source),read(new URL('./assets/mundonovo-trade-logo-oficial.svg',base))]);
+    const style=doc.createElement('style');style.textContent=css;doc.head.append(style);
+    bannerScript.dataset.mnRoot=base;
+    bannerScript.dataset.mnLogo='data:image/svg+xml,'+encodeURIComponent(logo);
+    bannerScript.textContent=js;
+    doc.body.append(bannerScript);
+   }catch{/* O cabeçalho original continua disponível. */}
+  }else{
+   const bannerStyles=doc.createElement('link');bannerStyles.rel='stylesheet';bannerStyles.href=stylesheet.href;
+   bannerScript.defer=true;bannerScript.src=source.href;
+   doc.head.append(bannerStyles,bannerScript);
+  }
  }
 frame.srcdoc='<!doctype html>'+doc.documentElement.outerHTML;document.body.append(frame);notice.textContent='';
  if(screen==='stocks'){

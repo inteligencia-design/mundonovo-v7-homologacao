@@ -1,6 +1,6 @@
 (() => {
   const script = document.currentScript;
-  const root = new URL('../../', script.src);
+  const root = new URL(script.dataset.mnRoot || '../../', script.src || document.baseURI);
   const home = new URL('portal-v7.html', root);
   const manifest = {
     quotes: ['MERCADO DE COMMODITIES', 'Preços e históricos de commodities, câmbio e petróleo.'],
@@ -40,7 +40,7 @@
     const logo = link('', 'mn-portal-logo');
     logo.setAttribute('aria-label', 'Mundo Novo Trade — Central de Inteligência');
     const image = document.createElement('img');
-    image.src = new URL('assets/mundonovo-trade-logo-oficial.svg', root);
+    image.src = script.dataset.mnLogo || new URL('assets/mundonovo-trade-logo-oficial.svg', root).href;
     image.alt = 'Mundo Novo Trade';
     logo.append(image);
     const divider = document.createElement('span');

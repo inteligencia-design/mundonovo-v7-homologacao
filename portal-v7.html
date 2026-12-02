@@ -180,14 +180,14 @@ document.querySelector('#logout').onclick=async()=>{try{const r=await api('logou
    const title=headerBrand.querySelector('h1');
    const subtitle=headerBrand.querySelector('.muted');
    headerBrand.querySelector('.brand')?.remove();
-   if(title)copy.append(title);
+   if(title){title.textContent='Mercado Global';copy.append(title);}
    if(subtitle)copy.append(subtitle);
    headerBrand.replaceChildren(logoLink,divider,copy);
    if(title){title.addEventListener('pointerenter',()=>logoLink.classList.add('mn-title-hover'));title.addEventListener('pointerleave',()=>logoLink.classList.remove('mn-title-hover'));}
   }
   doc.querySelectorAll('body[data-portal-page="home"] .portal-card-num').forEach(node=>node.remove());
   doc.querySelectorAll('.portal-card').forEach(card=>{const title=card.querySelector(':scope > .portal-card-title');const description=card.querySelector(':scope > .portal-card-description');if(!title||!description||card.querySelector(':scope > .mn-home-card-copy'))return;const copy=doc.createElement('span');copy.className='mn-home-card-copy';card.insertBefore(copy,title);copy.append(title,description);});
-  doc.title='Mundo Novo Trade | Mercado Global de Inteligência';
+  doc.title='Mundo Novo Trade | Mercado Global';
   const home=doc.querySelector('#portal-home');
   if(home)home.setAttribute('aria-label','Áreas de inteligência do Portal Mundo Novo');
  }

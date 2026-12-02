@@ -81,6 +81,13 @@
     const title = header?.querySelector('#moduleTitle');
     if (!title) return;
     const subtitle = mount(header, null, '');
+    const moduleBack = header.querySelector('#moduleBack');
+    if (moduleBack) {
+      header.after(moduleBack);
+      const syncBack = () => { moduleBack.hidden = header.hidden; };
+      syncBack();
+      new MutationObserver(syncBack).observe(header, {attributes: true, attributeFilter: ['hidden']});
+    }
     const descriptions = new Map([...document.querySelectorAll('.workspace-card')].map(card => [
       card.querySelector('.workspace-card-title')?.textContent.trim(),
       card.querySelector('.workspace-card-description')?.textContent.trim()

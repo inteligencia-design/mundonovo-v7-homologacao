@@ -24,7 +24,7 @@
   font-family: Arial, sans-serif;
 }
 .mn-portal-banner .mn-portal-logo {
-  box-sizing: content-box !important;
+  box-sizing: border-box !important;
   display: flex !important;
   flex: 0 0 clamp(110px, 11vw, 160px);
   width: clamp(110px, 11vw, 160px);
@@ -76,7 +76,7 @@
 }
 .mn-portal-banner .mn-portal-copy p {
   margin: 0 !important;
-  color: #d4af37 !important;
+  color: #b8b8b8 !important;
   font: 700 clamp(11px, 1.05vw, 14px)/1.4 Arial, sans-serif !important;
 }
 .mn-portal-banner .mn-portal-return {

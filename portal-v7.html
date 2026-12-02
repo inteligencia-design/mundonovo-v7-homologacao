@@ -137,6 +137,9 @@ document.querySelector('#logout').onclick=async()=>{try{const r=await api('logou
    'body[data-portal-page="home"] .mn-header-copy{display:flex;flex-direction:column;gap:3px;min-width:0;}',
    'body[data-portal-page="home"] .header-brand .brand{display:none!important;}',
    'body[data-portal-page="home"] .header-brand h1{color:#fff!important;text-wrap:balance;}',
+   'body[data-portal-page="home"] .mn-home-card-copy{position:absolute;left:30%;right:12px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:4px;min-width:0;pointer-events:none;z-index:2;}',
+   'body[data-portal-page="home"] .mn-home-card-copy :is(.portal-card-title,.portal-card-description){position:static!important;display:block!important;transform:none!important;margin:0!important;max-width:100%;white-space:normal;}',
+   'body[data-portal-page="home"] .portal-card-action{position:absolute!important;left:30%!important;right:12px!important;bottom:8px!important;margin:0!important;}',
    'body[data-portal-page="home"] .portal-card-num{display:none!important;}',
    '@media(max-width:700px){body[data-portal-page="home"] .mn-header-logo{flex-basis:112px;width:112px;height:67px;}body[data-portal-page="home"] .header-brand{gap:12px!important;}body[data-portal-page="home"]>header.quotes-header{padding:12px!important;}}',
    '@media(max-width:430px){body[data-portal-page="home"] .mn-header-logo{flex-basis:88px;width:88px;height:60px;padding:4px;}body[data-portal-page="home"] .header-brand h1{font-size:19px!important;}body[data-portal-page="home"] .header-brand .muted{font-size:11px!important;}}'
@@ -161,6 +164,7 @@ document.querySelector('#logout').onclick=async()=>{try{const r=await api('logou
    headerBrand.replaceChildren(logo,copy);
   }
   doc.querySelectorAll('body[data-portal-page="home"] .portal-card-num').forEach(node=>node.remove());
+  doc.querySelectorAll('body[data-portal-page="home"] .portal-card').forEach(card=>{const title=card.querySelector(':scope > .portal-card-title');const description=card.querySelector(':scope > .portal-card-description');if(!title||!description||card.querySelector(':scope > .mn-home-card-copy'))return;const copy=doc.createElement('span');copy.className='mn-home-card-copy';card.insertBefore(copy,title);copy.append(title,description);});
   doc.title='Mundo Novo Trade | Mercado Global de Inteligência';
   const home=doc.querySelector('#portal-home');
   if(home)home.setAttribute('aria-label','Áreas de inteligência do Portal Mundo Novo');

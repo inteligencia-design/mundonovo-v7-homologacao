@@ -1,0 +1,401 @@
+<!doctype html><html lang="pt-BR"><head><base href="https://inteligencia-design.github.io/Mundonovo/"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>Curva Mensal | Mundo Novo</title><style>
+*{box-sizing:border-box}body{margin:0;background:#0b0b0b;color:#eee;font:16px system-ui,sans-serif}main{max-width:1100px;margin:auto;padding:32px 18px}a{color:#d4af37}h1,h2{color:#b6ff00}header{border-bottom:1px solid #675426;padding-bottom:20px;margin-bottom:24px}section,article{border:1px solid #675426;border-radius:14px;background:#141414;padding:24px;margin-bottom:16px;transition:box-shadow .2s}section:hover,article:hover{box-shadow:inset 0 0 22px #d4af3740}form{max-width:480px}label{display:block;margin:14px 0 6px}input,button{font:inherit;padding:12px;border-radius:8px;border:1px solid #8c7334}input{width:100%;background:#090909;color:white}button{background:#d4af37;color:#111;font-weight:700;cursor:pointer;margin-top:12px}button:disabled{opacity:.5;cursor:wait}small,p{color:#bbb}#status{min-height:24px;color:#f2d37d;white-space:pre-wrap}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}[hidden]{display:none!important}@media(max-width:650px){.grid{grid-template-columns:1fr}main{padding:20px 12px}}
+main:has(#workspace:not([hidden])){max-width:1600px}.curve-controls{display:flex;flex-wrap:wrap;gap:16px;align-items:center}.curve-controls input[type=checkbox]{width:auto}.curve-controls select{background:#111;color:#eee;border:1px solid #695724;padding:10px;border-radius:8px}.curve-scroll{overflow-x:auto}.curve-table{border-collapse:collapse;width:100%;min-width:1000px;font-size:13px}.curve-table th,.curve-table td{padding:5px;border-bottom:1px solid #333;text-align:right}.curve-table th{color:#d4af37}.curve-table td:first-child{text-align:left}.curve-table input{min-width:85px;padding:7px;font-size:13px}.curve-table input:focus{outline:2px solid #b6ff00}.curve-table input:invalid{border-color:#e55}.curve-product h3{color:#b6ff00}.curve-hero{box-sizing:border-box;width:100%;position:relative;overflow:hidden;margin:0 0 24px;padding:clamp(22px,3vw,36px);border:1px solid #8a7135;border-radius:14px;background:linear-gradient(100deg,#0b0b0b 10%,#0b0b0bf0 48%,#0b0b0b80),url('https://images.pexels.com/photos/33175669/pexels-photo-33175669.jpeg?auto=compress&cs=tinysrgb&w=1920') center 52%/cover;transition:box-shadow .25s,border-color .25s}.curve-hero:hover{border-color:#d4af37;box-shadow:inset 0 0 35px #d4af3773}.curve-kicker{font-size:13px;font-weight:800;letter-spacing:.14em;color:#d4af37}.curve-hero h1{color:#b6ff00;font-size:clamp(25px,3vw,36px);margin:7px 0}.curve-hero p{margin:0;color:#ddd;line-height:1.5}.curve-back{display:inline-block;margin-bottom:18px;font-size:13px;color:#d4af37}main{max-width:1600px} #status:empty{display:none;min-height:0;margin:0;padding:0}.curve-hero{margin-bottom:12px}#workspace{margin-top:0;padding:16px}#workspace>h2:first-child{margin-top:0}main{padding-top:18px}#status:not(:empty){margin:8px 0;min-height:0}#docs li{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:8px 0}.doc-delete{background:transparent;color:#d4af37;border:1px solid #d4af37}#deleteDialog{background:#151515;color:#fff;border:1px solid #d4af37;border-radius:12px;padding:24px;max-width:90vw}#deleteDialog::backdrop{background:#000a}#deleteError{color:#ff9999}#curveImageA4{background:#D4AF37;color:#111;border:1px solid #AA8730}#curveImageA4:hover{box-shadow:0 0 15px #d4af3770}#curvePayment{min-width:190px;max-width:320px}.curve-export-actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center}/* Alinhamento dos controles comerciais */.curve-controls{align-items:flex-end}.curve-controls>label{display:flex;flex-direction:column;align-items:stretch;gap:6px;margin:0;min-width:190px}.curve-controls>label:has(#curveScenario){min-width:225px}.curve-controls>label:has(#curvePayment){min-width:255px}.curve-controls>label>select,.curve-controls>label>input:not([type="checkbox"]){display:block;width:100%;height:46px;margin:0;padding:10px 12px;background:#090909;color:#fff;font:inherit;font-size:14px;border:1px solid #8c7334;border-radius:8px}.curve-controls>label:has(input[type="checkbox"]){flex-direction:row;align-items:center;min-width:0;gap:8px;padding-bottom:12px}.curve-controls>label>input[type="checkbox"]{margin:0}@media(max-width:650px){.curve-controls>label:not(:has(input[type="checkbox"])){flex:1 1 100%;min-width:0}}
+.curve-pricing{margin:16px 0;padding:14px;border:1px solid #8c7334;border-radius:12px;background:#090909;transition:box-shadow .2s}
+.curve-pricing:hover,.curve-pricing button:hover{box-shadow:inset 0 0 18px #d4af3740}
+.curve-pricing h3{margin:0 0 10px;color:#d4af37;font-size:16px}
+.curve-pricing .curve-controls>label{min-width:0}
+.curve-pricing button{margin:0;min-height:46px}
+.curve-table output{font-variant-numeric:tabular-nums}.curve-table td:nth-child(6){min-width:100px}.curve-table input.monthly-margin-input{display:block!important;width:100%;box-sizing:border-box;min-width:85px}.curve-table td:nth-child(6) output{display:block;font-size:11px;margin-top:3px;color:#aaa}.curve-table td:nth-child(6) output[hidden]{display:none!important}
+.curve-table output.negative{color:#ff9999}
+
+/* Compact four-product comparison layout */
+main:has(#workspace:not([hidden])){max-width:1920px;width:100%;box-sizing:border-box}
+#curveTables{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:stretch}
+#curveTables>.curve-product{min-width:0;margin:0;padding:10px;box-sizing:border-box;display:flex;flex-direction:column}
+#curveTables .curve-product h3{font-size:14px;margin:0 0 8px}
+#curveTables .curve-scroll{min-width:0;width:100%;flex:1}
+#curveTables .curve-table{table-layout:fixed;min-width:570px;width:100%;font-size:11px}
+#curveTables .curve-table th,#curveTables .curve-table td{padding:3px 2px;vertical-align:middle;overflow-wrap:anywhere}
+#curveTables .curve-table th{font-size:10px;line-height:1.15;height:32px}
+#curveTables .curve-table th:first-child{width:10%}
+#curveTables .curve-table th:nth-child(2){width:14%}
+#curveTables .curve-table th:nth-child(3){width:13%}
+#curveTables .curve-table th:nth-child(4){width:11%}
+#curveTables .curve-table th:nth-child(5){width:8%}
+#curveTables .curve-table th:nth-child(6){width:11%}
+#curveTables .curve-table th:nth-child(7){width:11%}
+#curveTables .curve-table th:nth-child(8){width:12%}
+#curveTables .curve-table th:nth-child(9){width:10%}
+#curveTables .curve-table td:nth-child(6){min-width:0}
+#curveTables .curve-table input,#curveTables .curve-table input.monthly-margin-input{width:100%;min-width:0;box-sizing:border-box;padding:4px 3px;font-size:11px;height:27px;appearance:textfield}
+#curveTables .curve-table input::-webkit-inner-spin-button,#curveTables .curve-table input::-webkit-outer-spin-button{appearance:none;margin:0}
+#curveTables .curve-table output{font-size:10px}
+#curveTables .curve-product button{align-self:flex-start;font-size:11px;padding:7px 10px}
+@media(max-width:1240px){#curveTables{grid-template-columns:minmax(0,1fr)}}
+#extraMonthPicker{position:relative;border:1px solid #806c39;border-radius:8px;padding:8px 12px;background:#101010;align-self:center}#extraMonthPicker summary{cursor:pointer;color:#d4af37;font-weight:600}#extraMonthList{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:8px}#extraMonthList label{display:flex;align-items:center;gap:5px;font-size:12px;white-space:nowrap}#extraMonthList input{width:auto;margin:0}.extra-month-actions{display:flex;gap:6px;margin-top:8px}.extra-month-actions button{padding:5px 9px;font-size:12px}/* Compact month picker */
+.curve-controls:has(#extraMonthPicker){align-items:center;gap:10px}
+#extraMonthPicker{width:min(100%,510px);box-sizing:border-box;padding:7px 10px;align-self:center;flex:0 1 510px}
+#extraMonthList{grid-template-columns:repeat(6,minmax(0,1fr));gap:5px 8px;margin-top:5px}
+#extraMonthList label{font-size:11px;margin:0;padding:0;min-width:0;line-height:1.3;gap:4px}
+.extra-month-actions{margin-top:5px;gap:5px}.extra-month-actions button{padding:4px 8px;font-size:11px}
+@media(max-width:650px){#extraMonthList{grid-template-columns:repeat(3,minmax(0,1fr))}#extraMonthPicker{flex-basis:100%}}
+/* Month picker: native details with positioned actions and full-width month grid */
+#extraMonthPicker{position:relative;width:min(100%,576px);flex:0 1 576px;box-sizing:border-box;padding:10px 12px;border-radius:9px}
+#extraMonthPicker[open]{display:block}
+#extraMonthPicker[hidden]{display:none!important}
+#extraMonthPicker>summary{display:list-item;box-sizing:border-box;min-height:22px;line-height:22px;padding-right:90px;font-size:12px;white-space:nowrap}
+#extraMonthPicker>.extra-month-actions{position:absolute;right:10px;top:2px;display:flex;gap:5px;margin:0;align-items:center}#extraMonthPicker>.extra-month-actions button{margin:0;padding:4px 8px;line-height:14px;min-height:0}
+#extraMonthPicker:not([open])>.extra-month-actions,#extraMonthPicker:not([open])>#extraMonthList{display:none}
+#extraMonthPicker>#extraMonthList{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px 8px;margin:8px 0 4px;width:100%}
+#extraMonthPicker #extraMonthList label{display:flex;align-items:center;justify-content:flex-start;gap:5px;margin:0;padding:0;line-height:16px;font-size:11px;min-width:0;white-space:nowrap}
+#extraMonthPicker #extraMonthList input{flex:none;width:12px;height:12px;margin:0}
+@media(max-width:650px){#extraMonthPicker{flex-basis:100%}#extraMonthPicker>#extraMonthList{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.curve-controls>.curve-options-box{display:flex;align-items:center;gap:12px;flex-wrap:wrap;border:1px solid #8c7334;border-radius:8px;padding:10px 12px;min-height:46px;box-sizing:border-box;background:#090909;align-self:flex-end;height:46px}.curve-options-box>label{display:flex;align-items:center;gap:6px;margin:0;padding:0;white-space:nowrap}.curve-options-box input[type=checkbox]{width:auto;margin:0}.curve-controls:has(#extraMonthPicker){align-items:flex-end}.curve-controls>#extraMonthPicker{align-self:flex-end}#brokerMonthPicker{position:relative;border:1px solid #806c39;border-radius:8px;padding:8px 12px;background:#101010;align-self:center}
+#brokerMonthPicker summary{cursor:pointer;color:#d4af37;font-weight:600}
+#brokerMonthList{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:8px}
+#brokerMonthList label{display:flex;align-items:center;gap:5px;font-size:12px;white-space:nowrap}
+#brokerMonthList input{width:auto;margin:0}
+#brokerMonthPicker{width:min(100%,510px);box-sizing:border-box;padding:7px 10px;align-self:center;flex:0 1 510px}
+#brokerMonthList{grid-template-columns:repeat(6,minmax(0,1fr));gap:5px 8px;margin-top:5px}
+#brokerMonthList label{font-size:11px;margin:0;padding:0;min-width:0;line-height:1.3;gap:4px}
+#brokerMonthList{grid-template-columns:repeat(3,minmax(0,1fr))}
+#brokerMonthPicker{flex-basis:100%}
+#brokerMonthPicker{position:relative;width:min(100%,576px);flex:0 1 576px;box-sizing:border-box;padding:10px 12px;border-radius:9px}
+#brokerMonthPicker[open]{display:block}
+#brokerMonthPicker[hidden]{display:none!important}
+#brokerMonthPicker>summary{display:list-item;box-sizing:border-box;min-height:22px;line-height:22px;padding-right:90px;font-size:12px;white-space:nowrap}
+#brokerMonthPicker>.extra-month-actions{position:absolute;right:10px;top:2px;display:flex;gap:5px;margin:0;align-items:center}
+#brokerMonthPicker>.extra-month-actions button{margin:0;padding:4px 8px;line-height:14px;min-height:0}
+#brokerMonthPicker:not([open])>.extra-month-actions,#brokerMonthPicker:not([open])>#brokerMonthList{display:none}
+#brokerMonthPicker>#brokerMonthList{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px 8px;margin:8px 0 4px;width:100%}
+#brokerMonthPicker #brokerMonthList label{display:flex;align-items:center;justify-content:flex-start;gap:5px;margin:0;padding:0;line-height:16px;font-size:11px;min-width:0;white-space:nowrap}
+#brokerMonthPicker #brokerMonthList input{flex:none;width:12px;height:12px;margin:0}
+#brokerMonthPicker{flex-basis:100%}
+#brokerMonthPicker>#brokerMonthList{grid-template-columns:repeat(3,minmax(0,1fr))}
+.curve-controls>#brokerMonthPicker{align-self:flex-end}@media(max-width:650px){#brokerMonthPicker{flex-basis:100%}#brokerMonthPicker>#brokerMonthList{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* Brokerage picker compact layout override */
+.curve-controls>#brokerMonthPicker{position:relative;flex:0 1 576px;width:576px;max-width:100%;min-width:0;box-sizing:border-box;align-self:flex-end;padding:10px 12px;border:1px solid #806c39;border-radius:9px;background:#101010}
+#brokerMonthPicker[open]{display:block}#brokerMonthPicker[hidden]{display:none!important}
+#brokerMonthPicker>summary{display:list-item;min-height:22px;line-height:22px;padding-right:90px;font-size:12px;white-space:nowrap}
+#brokerMonthPicker>.extra-month-actions{position:absolute;right:10px;top:2px;display:flex;gap:5px;margin:0}
+#brokerMonthPicker>.extra-month-actions button{margin:0;padding:4px 8px;line-height:14px;min-height:0}
+#brokerMonthPicker[open]>#brokerMonthList{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px 8px;margin:8px 0 4px;width:100%}
+#brokerMonthPicker #brokerMonthList label{display:flex;align-items:center;gap:5px;margin:0;padding:0;line-height:16px;font-size:11px;white-space:nowrap}
+#brokerMonthPicker #brokerMonthList input{flex:none;width:12px;height:12px;margin:0}
+#brokerMonthPicker:not([open])>.extra-month-actions,#brokerMonthPicker:not([open])>#brokerMonthList{display:none}
+@media(max-width:650px){.curve-controls>#brokerMonthPicker{flex-basis:100%;width:100%}#brokerMonthPicker[open]>#brokerMonthList{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style><link rel="stylesheet" href="/mundonovo-v7-homologacao/banners-20261202/assets/css/portal-banner.css?v=20261202-banners-v1"><script defer src="/mundonovo-v7-homologacao/banners-20261202/assets/js/portal-banner.js?v=20261202-banners-v1" data-mn-screen="curve"></script>
+</head><body><main><header class="curve-hero"><a class="curve-back" href="/mundonovo-v7-homologacao/banners-20261202/portal-v7.html?page=calculator">← Cotação Definitiva</a><div class="curve-kicker">MUNDO NOVO · PLANEJAMENTO COMERCIAL</div><h1>CURVA MENSAL</h1><p>Planejamento comercial, projeção de preços e rentabilidade dos óleos vegetais.</p></header><p id="status" role="status" aria-live="polite">Carregando conexão…</p><section id="workspace" hidden><h2>Planejamento comercial</h2><div class="curve-controls"><label>Ano inicial (automático)<input id="curveYear" type="number" min="2020" max="2100" readonly title="Ano atualizado com o mês atual em Brasília"></label><label>Cenário<select id="curveScenario"><option value="IMPORTACAO_PADRAO">Importação padrão</option><option value="SEM_IMPOSTOS">Sem PIS/COFINS</option><option value="PARANA_COMPETITIVO">Paraná competitivo</option><option value="COMPRA_NACIONAL">Compra nacional</option></select></label><label for="curvePayment">Condição de pagamento<input id="curvePayment" type="text" maxlength="80" placeholder="Ex.: 7 dias" autocomplete="off"></label><div class="curve-options-box"><label><input type="checkbox" id="curveBroker"> Corretores</label><label><input type="checkbox" id="curveExtra"> II extra — PO e PS</label></div><details id="brokerMonthPicker" hidden><summary id="brokerMonthSummary">Corretores — selecionar meses</summary><div class="extra-month-actions"><button type="button" id="brokerAll">Todos</button><button type="button" id="brokerNone">Limpar</button></div><div id="brokerMonthList"></div></details><details id="extraMonthPicker" hidden><summary id="extraMonthSummary">Selecionar meses</summary><div class="extra-month-actions"><button type="button" id="extraAll">Todos</button><button type="button" id="extraNone">Limpar</button></div><div id="extraMonthList"></div></details></div><div class="curve-pricing" role="group" aria-labelledby="curvePricingTitle">
+<h3 id="curvePricingTitle">Formação de preço</h3>
+<div class="curve-controls">
+<label>Modo de cálculo<select id="curvePriceMode"><option value="auto">Automático — margem</option><option value="manual">Manual — preço de venda</option></select></label>
+<label id="curveMarginLabel">Margem desejada (%)<input id="curveMargin" type="number" min="0" step="any" inputmode="decimal"></label>
+<button id="curveCalculate" type="button">CALCULAR PREÇOS</button>
+</div>
+</div><div id="curveTables"></div><button id="curveConfig">Atualizar parâmetros financeiros</button> <div class="curve-export-actions"><button id="curveExport">Exportar preços comerciais (CSV)</button><button id="curveImageA4" type="button">EXPORTAR IMAGEM A4 HORIZONTAL</button><a id="curveImageDownload" download hidden>Baixar PNG A4</a></div><p id="curveImageStatus" role="status"></p><p id="configStatus">Carregue os parâmetros privados para habilitar os cálculos.</p><p id="curveSummary"></p><h2>Documentos compartilhados</h2><label>Nome do documento<input id="docName" maxlength="150"></label><button id="docNew">Novo documento</button> <button id="docSave">Salvar documento</button> <button id="docCopy">Salvar como novo</button><p id="docState" role="status"></p><button id="reload">Atualizar documentos</button><ul id="docs"></ul></section><dialog id="deleteDialog"><form id="deleteForm"><h2>Excluir arquivo</h2><p id="deleteName"></p><p>Esta ação é definitiva. Confirme com seu PIN.</p><label for="deletePin">PIN de seis dígitos</label><input id="deletePin" type="password" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" autocomplete="off" required><p id="deleteError" role="alert"></p><button type="button" id="deleteCancel">Cancelar</button> <button id="deleteConfirm">Confirmar exclusão</button></form></dialog></main><script type="module">
+import {exportMonthlyA4,reportProducts} from './assets/js/curva-a4-export.js?v=20261130-download-a4-01';
+
+const portalSessionKey = 'mundonovo.v7.homologacao.session';
+const portalEndpoint = 'https://hdsjwbgnlfqgnlidthrc.supabase.co/functions/v1/portal-v7';
+async function portalRequest(body) {
+  const token = localStorage.getItem(portalSessionKey);
+  const ended = () => {
+    const message = 'Sua sessão expirou. Entre novamente no Portal Mundo Novo.';
+    window.dispatchEvent(new CustomEvent('mn-curve-session-ended', { detail: message }));
+    return new Error(message);
+  };
+  if (!token) throw ended();
+  const response = await fetch(portalEndpoint, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + token },
+    body: JSON.stringify(body),
+    cache: 'no-store',
+  });
+  if (response.status === 401 || localStorage.getItem(portalSessionKey) !== token) throw ended();
+  if (response.status === 400) throw new Error('Confira os dados informados.');
+  if (!response.ok) throw new Error('Serviço da Curva Mensal indisponível. Tente novamente.');
+  return response.status === 204 ? null : (await response.json()).data;
+}
+function curvaPortal(operation, payload = {}) {
+  return portalRequest({ action: 'curve', operation, payload });
+}
+async function acessoLiberado() {
+  await portalRequest({ action: 'validate' });
+  return true;
+}
+
+const el=id=>document.getElementById(id), status=t=>el('status').textContent=t;
+const products=['PO — Óleo de Palma','PS — Estearina de Palma','PKO — Óleo de Palmiste','PKS — Estearina de Palmiste'];
+const months=['Jan','Fev','Mar','Abr','Mai','Jun','Jul','Ago','Set','Out','Nov','Dez'];
+const brMonthClock=new Intl.DateTimeFormat('en-US',{timeZone:'America/Sao_Paulo',year:'numeric',month:'2-digit'});
+function currentMonthKey(){const p=Object.fromEntries(brMonthClock.formatToParts(new Date()).filter(x=>x.type==='year'||x.type==='month').map(x=>[x.type,x.value]));return p.year+'-'+p.month;}
+function shiftMonth(key,offset){const [year,month]=key.split('-').map(Number),d=new Date(Date.UTC(year,month-1+offset,1));return d.getUTCFullYear()+'-'+String(d.getUTCMonth()+1).padStart(2,'0');}
+function monthRange(start){return Array.from({length:12},(_,i)=>shiftMonth(start,i));}
+function monthLabel(key){const [year,month]=key.split('-').map(Number);return months[month-1]+' '+year;}
+function validMonthKey(key){return typeof key==='string'&&key.length===7&&key[4]==='-'&&Number.isInteger(Number(key.slice(0,4)))&&Number(key.slice(5,7))>=1&&Number(key.slice(5,7))<=12;}
+const emptyArchive=()=>products.map(()=>({}));
+const fields=['Quantidade kg','Originação USD/kg','Dólar','Dias','Margem %','Frete R$/kg','Venda R$/kg'];
+let curveStart=currentMonthKey(),monthlyArchive=emptyArchive(),manualSales=emptyArchive();
+let useMonthlyMargins=false;
+let extraMonths=new Set();
+function paintExtraMonths(){const keys=monthRange(curveStart);const picker=el('extraMonthPicker');picker.hidden=!el('curveExtra').checked;el('extraMonthSummary').textContent='Selecionar meses ('+keys.filter(k=>extraMonths.has(k)).length+'/12)';const list=el('extraMonthList');list.replaceChildren();for(const key of keys){const label=document.createElement('label');const input=document.createElement('input');input.type='checkbox';input.checked=extraMonths.has(key);input.onchange=()=>{if(input.checked)extraMonths.add(key);else extraMonths.delete(key);el('extraMonthSummary').textContent='Selecionar meses ('+keys.filter(k=>extraMonths.has(k)).length+'/12)';recalc();markDirty();};label.append(input,document.createTextNode(monthLabel(key)));list.append(label);}}
+el('curveExtra').addEventListener('change',()=>{paintExtraMonths();el('extraMonthPicker').open=el('curveExtra').checked;recalc();markDirty();});
+el('extraAll').onclick=()=>{for(const key of monthRange(curveStart))extraMonths.add(key);paintExtraMonths();recalc();markDirty();};
+el('extraNone').onclick=()=>{for(const key of monthRange(curveStart))extraMonths.delete(key);paintExtraMonths();recalc();markDirty();};
+let brokerMonths=new Set();
+function paintBrokerMonths(){const keys=monthRange(curveStart);const picker=el('brokerMonthPicker');picker.hidden=!el('curveBroker').checked;el('brokerMonthSummary').textContent='Corretores — selecionar meses ('+keys.filter(k=>brokerMonths.has(k)).length+'/12)';const list=el('brokerMonthList');list.replaceChildren();for(const key of keys){const label=document.createElement('label');const input=document.createElement('input');input.type='checkbox';input.checked=brokerMonths.has(key);input.onchange=()=>{if(input.checked)brokerMonths.add(key);else brokerMonths.delete(key);el('brokerMonthSummary').textContent='Corretores — selecionar meses ('+keys.filter(k=>brokerMonths.has(k)).length+'/12)';recalc();markDirty();};label.append(input,document.createTextNode(monthLabel(key)));list.append(label);}}
+el('curveBroker').addEventListener('change',()=>{paintBrokerMonths();el('brokerMonthPicker').open=el('curveBroker').checked;recalc();markDirty();});
+el('brokerAll').onclick=()=>{for(const key of monthRange(curveStart))brokerMonths.add(key);paintBrokerMonths();recalc();markDirty();};
+el('brokerNone').onclick=()=>{for(const key of monthRange(curveStart))brokerMonths.delete(key);paintBrokerMonths();recalc();markDirty();};
+function captureVisible(){
+  const keys=monthRange(curveStart);
+  [...el('curveTables').querySelectorAll('article')].forEach((article,i)=>{
+    [...article.querySelectorAll('tbody tr')].forEach((tr,j)=>{
+      const inputs=[...tr.querySelectorAll('input')];
+      monthlyArchive[i][keys[j]]=inputs.slice(0,6).map((field,k)=>k===4&&field.dataset.effective==='true'?'':field.value);
+      const sale=inputs[6].value;
+      if(sale==='')delete manualSales[i][keys[j]];
+      else manualSales[i][keys[j]]=sale;
+    });
+  });
+}
+function paintPeriod(){
+  paintExtraMonths();paintBrokerMonths();
+  const keys=monthRange(curveStart);
+  el('curveYear').value=Number(curveStart.slice(0,4));
+  [...el('curveTables').querySelectorAll('article')].forEach((article,i)=>{
+    [...article.querySelectorAll('tbody tr')].forEach((tr,j)=>{
+      const key=keys[j],values=monthlyArchive[i][key]||[];
+      tr.cells[0].textContent=monthLabel(key);
+      [...tr.querySelectorAll('input')].forEach((input,k)=>{
+        if(k===4)delete input.dataset.effective;
+        input.value=(k===6?manualSales[i][key]:values[k])??'';
+        input.setAttribute('aria-label',products[i]+' '+monthLabel(key)+' '+fields[k]);
+      });
+    });
+  });
+}
+function ensureCurrentPeriod(){const actual=currentMonthKey();if(actual===curveStart)return;captureVisible();curveStart=actual;paintPeriod();recalc();if(!el('workspace').hidden)markDirty();}
+
+function buildTables(){el('curveYear').value=Number(curveStart.slice(0,4));el('curveTables').replaceChildren();for(const product of products){const a=document.createElement('article');a.className='curve-product';const h=document.createElement('h3');h.textContent=product;a.append(h);const wrap=document.createElement('div');wrap.className='curve-scroll';const table=document.createElement('table');table.className='curve-table';const head=table.createTHead().insertRow();for(const label of ['Mês',...fields,'NET R$/kg']){const th=document.createElement('th');th.textContent=label;head.append(th);}const body=table.createTBody();for(const month of monthRange(curveStart)){const tr=body.insertRow();tr.insertCell().textContent=monthLabel(month);for(const field of fields){const input=document.createElement('input');input.type='number';input.step='any';input.min='0';input.setAttribute('aria-label',product+' '+monthLabel(month)+' '+field);if(field==='Margem %'){input.inputMode='decimal';input.className='monthly-margin-input';input.removeAttribute('min');input.hidden=false;input.disabled=false;input.readOnly=false;}
+if(field==='Venda R$/kg'){input.inputMode='decimal';input.hidden=true;}
+const cell=tr.insertCell();cell.append(input);
+if(field==='Margem %'||field==='Venda R$/kg')cell.append(document.createElement('output'));
+}
+tr.insertCell().textContent='—';}wrap.append(table);const fx=document.createElement('div');fx.style.cssText='display:flex;gap:10px;align-items:end;flex-wrap:wrap;margin-bottom:12px';const fill=document.createElement('button');fill.type='button';fill.textContent='Repetir dólar';fill.onclick=()=>{const rows=[...body.rows];const sources=rows.map((row,index)=>({index,input:row.cells[3].querySelector('input')})).filter(x=>x.input.value!=='');if(!sources.length||sources.some(x=>!validNumber(x.input)||x.input.valueAsNumber<=0)){status('Informe cotações válidas do dólar em '+product+'.');return;}const articles=[...el('curveTables').querySelectorAll('article')];const changes=[];for(const source of sources){for(const article of articles){if(article===a)continue;const target=article.querySelectorAll('tbody tr')[source.index]?.cells[3].querySelector('input');if(target)changes.push({target,value:source.input.value});}}if(changes.some(x=>x.target.value!==''&&x.target.valueAsNumber!==Number(x.value))&&!confirm('Substituir as cotações existentes nos mesmos meses dos outros produtos?'))return;for(const change of changes)change.target.value=change.value;recalc();markDirty();status('Dólar replicado para os mesmos '+sources.length+' mês(es) dos quatro produtos.');};fx.append(fill);a.append(fx,wrap);const clear=document.createElement('button');clear.textContent='Limpar produto';clear.onclick=()=>{if(confirm('Limpar os campos deste produto?')){for(const i of a.querySelectorAll('input'))i.value='';recalc();markDirty();}};a.append(clear);el('curveTables').append(a);}}
+buildTables();
+
+// V27 calculation, with configuration supplied privately by authorized operator.
+const configKeys=['siscomex','afrmmRate','extraQuotaRate','unionFee','pisImportRate','cofinsImportRate','customsAgentFee','icmsSalesRate','anvisaFee','monthlyFinanceRate','pisSalesRate','cofinsSalesRate','brokerRate','netDiscountRate'];
+let config=null;
+function calculate(v,product,c,manual,price,monthKey){
+  const [kilos,origin,fx,days,margin,freight]=v;
+  const scenario=el('curveScenario').value;
+  const national=scenario==='COMPRA_NACIONAL',noPC=scenario==='SEM_IMPOSTOS',parana=scenario==='PARANA_COMPETITIVO';
+  const icms=national?.04:parana?.025:c.icmsSalesRate;
+  const finRate=(parana?.018:c.monthlyFinanceRate)*days/30;
+  const pisS=noPC?0:c.pisSalesRate,cofS=noPC?0:c.cofinsSalesRate;
+  const value=origin*kilos*(national?1:fx);
+  const fixed=national?value-value*.04:value+c.siscomex+value*c.afrmmRate
+    +(el('curveExtra').checked&&extraMonths.has(monthKey)&&/^(PO|PS) —/.test(product)?value*c.extraQuotaRate:0)
+    +c.unionFee+(noPC?0:value*c.pisImportRate)+(noPC?0:value*c.cofinsImportRate)+c.customsAgentFee+c.anvisaFee;
+  const base=fixed/kilos*(1+finRate)+freight;
+  const broker=el('curveBroker').checked&&brokerMonths.has(monthKey)?c.brokerRate:0;
+  const denominator=1-margin/100-icms*(1+finRate)-pisS-cofS-broker;
+  const sale=manual?price:base/denominator;
+  const cost=base+sale*(icms*(1+finRate)+pisS+cofS+broker);
+  const net=sale*(1-c.netDiscountRate);
+  const effectiveMargin=manual?(sale-cost)/sale*100:margin;
+  if((!manual&&denominator<=0)||sale<=0||![sale,cost,net,effectiveMargin,sale*kilos].every(Number.isFinite)){
+    throw Error('Confira os valores e a margem.');
+  }
+  return {sale,net,margin:effectiveMargin};
+}
+const fmt=n=>n.toLocaleString('pt-BR',{minimumFractionDigits:4,maximumFractionDigits:4});
+const marginFmt=n=>n.toLocaleString('pt-BR',{maximumFractionDigits:4});
+const validNumber=input=>input.value!==''&&input.validity.valid&&Number.isFinite(input.valueAsNumber);
+function recalc(){
+  const manual=el('curvePriceMode').value==='manual';
+  const margin=el('curveMargin');
+  margin.disabled=false;
+  el('curveMarginLabel').hidden=false;
+  const national=el('curveScenario').value==='COMPRA_NACIONAL';
+  let volume=0,revenue=0,count=0;
+  for(const article of el('curveTables').querySelectorAll('article')){
+    const product=article.querySelector('h3').textContent;
+    for(const row of article.querySelectorAll('tbody tr')){
+      const inputs=[...row.querySelectorAll('input')];
+      const selectedMargin=inputs[4].value!==''?inputs[4]:margin;
+      inputs[4].placeholder=manual?'Margem alvo':margin.value;
+      const marginDriven=manual&&inputs[4].value!==''&&inputs[4].dataset.effective!=='true';
+      const price=inputs[6];
+      inputs[4].hidden=false;
+      inputs[4].disabled=false;
+      inputs[4].readOnly=false;
+      const marginOutput=row.cells[5].querySelector('output');
+      marginOutput.hidden=true;
+      const saleOutput=row.cells[7].querySelector('output');
+      price.hidden=!manual;
+      price.disabled=!manual;
+      saleOutput.hidden=manual;
+      row.cells[7].removeAttribute('title');
+      const required=[inputs[0],inputs[1],inputs[3],inputs[5],manual&&!marginDriven?price:selectedMargin];
+      if(!national)required.push(inputs[2]);
+      let result=null;
+      let message='—';
+      if(required.every(validNumber)&&inputs[0].valueAsNumber>0&&inputs[1].valueAsNumber>0
+        &&(national||inputs[2].valueAsNumber>0)&&(!manual||marginDriven||price.valueAsNumber>0)){
+        if(!config){
+          message='Sem config.';
+        }else{
+          const values=inputs.slice(0,6).map(input=>input.valueAsNumber);
+          values[4]=manual&&!marginDriven?0:selectedMargin.valueAsNumber;
+          try{
+            result=calculate(values,product,config,manual&&!marginDriven,price.valueAsNumber,monthRange(curveStart)[row.sectionRowIndex]);
+            if(marginDriven)price.value=String(result.sale);
+          }catch(error){
+            message='Inválido';
+            row.cells[7].title=error.message;
+          }
+        }
+      }
+      marginOutput.textContent=result?'Efetiva: '+marginFmt(result.margin)+'%':'';
+      marginOutput.hidden=true;
+      if(manual&&!marginDriven){inputs[4].dataset.effective='true';inputs[4].value=result?String(Number(result.margin.toFixed(4))):'';}
+      marginOutput.classList.toggle('negative',Boolean(result&&result.margin<0));
+      saleOutput.textContent=result?fmt(result.sale):message;
+      row.cells[8].textContent=result?fmt(result.net):'—';
+      if(result){
+        volume+=inputs[0].valueAsNumber;
+        revenue+=inputs[0].valueAsNumber*result.sale;
+        count++;
+      }
+    }
+  }
+  el('curveSummary').textContent='Meses calculados: '+count+' | Volume: '+volume.toLocaleString('pt-BR')+' kg | Receita: '+revenue.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+}
+function displayedPrices(row){
+  return [row.cells[7].querySelector('output').textContent,row.cells[8].textContent];
+}
+el('curveMargin').addEventListener('input',()=>{
+  useMonthlyMargins=false;
+  recalc();
+  markDirty();
+});
+el('curveCalculate').onclick=()=>{
+  ensureCurrentPeriod();
+  recalc();
+  if(el('curvePriceMode').value==='auto'&&!useMonthlyMargins&&!validNumber(el('curveMargin'))){
+    status('Informe uma margem desejada válida para calcular os preços.');
+    el('curveMargin').focus();
+  }else{
+    status(el('curveSummary').textContent);
+  }
+};
+// Enter: avanca verticalmente para o mesmo campo do proximo mes e, apos dezembro, para o proximo produto.
+el('curveTables').addEventListener('keydown',event=>{
+  if(event.key!=='Enter'||event.isComposing||event.ctrlKey||event.altKey||event.metaKey||event.shiftKey)return;
+  const input=event.target;
+  if(!(input instanceof HTMLInputElement)||!input.closest('tbody'))return;
+  const row=input.closest('tr');
+  const body=row?.parentElement;
+  const article=input.closest('article.curve-product');
+  if(!row||!body||!article)return;
+  const column=[...row.querySelectorAll('input')].indexOf(input);
+  const month=[...body.rows].indexOf(row);
+  if(column<0||month<0)return;
+  const articles=[...el('curveTables').querySelectorAll('article.curve-product')];
+  const productIndex=articles.indexOf(article);
+  const nextRow=month+1<body.rows.length?body.rows[month+1]:articles[productIndex+1]?.querySelector('tbody tr');
+  const nextInput=nextRow?.querySelectorAll('input')[column];
+  if(!nextInput)return;
+  event.preventDefault();
+  nextInput.focus();
+  nextInput.select();
+});
+el('curveTables').addEventListener('input',event=>{const row=event.target.closest('tbody tr');if(row&&el('curvePriceMode').value==='manual'){const inputs=[...row.querySelectorAll('input')];if(event.target===inputs[6]){inputs[4].value='';inputs[4].dataset.effective='true';}if(event.target===inputs[4])inputs[4].dataset.effective='false';}recalc();});el('workspace').addEventListener('change',recalc);async function loadConfig(){config=null;el('configStatus').textContent='Carregando parâmetros protegidos…';try{const data=await curvaPortal('config');if(!data||!configKeys.every(k=>typeof data[k]==='number'&&Number.isFinite(data[k])&&data[k]>=0))throw Error('Parâmetros ausentes ou incompletos');if(el('workspace').hidden)return;config=data;el('configStatus').textContent='Parâmetros carregados — cálculos em homologação.';}catch(e){el('configStatus').textContent='Configuração financeira indisponível: '+e.message;}recalc();}
+el('curveConfig').onclick=loadConfig;
+el('curveExport').onclick=async()=>{try{await acessoLiberado();}catch(e){status(e.message);return;}ensureCurrentPeriod();const rows=[['Produto','Mês','Venda R$/kg','NET R$/kg']];for(const a of el('curveTables').querySelectorAll('article'))for(const tr of a.querySelectorAll('tbody tr'))if(/^\d/.test(displayedPrices(tr)[0]))rows.push([a.querySelector('h3').textContent,tr.cells[0].textContent,...displayedPrices(tr)]);if(rows.length===1){status('Nenhum preço calculado para exportar.');return;}const url=URL.createObjectURL(new Blob(['\ufeff'+rows.map(r=>r.join(';')).join('\r\n')],{type:'text/csv;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='Curva_Mensal_Comercial.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);};
+
+
+let imageDownloadUrl;
+function clearImageDownload(){
+  const link=el('curveImageDownload');
+  link.hidden=true;
+  link.removeAttribute('href');
+  if(imageDownloadUrl)URL.revokeObjectURL(imageDownloadUrl);
+  imageDownloadUrl=null;
+  el('curveImageStatus').textContent='';
+}
+el('curveImageA4').onclick=async()=>{ensureCurrentPeriod();const button=el('curveImageA4');if(button.disabled)return;button.disabled=true;clearImageDownload();const feedback=el('curveImageStatus');feedback.textContent='Gerando imagem A4…';try{if(!await acessoLiberado())throw Error('Sua sessão do Portal expirou.');const payment=el('curvePayment').value.trim();if(!payment)throw Error('Preencha a condição de pagamento para exportar.');const year=Number(el('curveYear').value);const articles=[...el('curveTables').querySelectorAll('article.curve-product')];if(articles.length!==4)throw Error('A Curva Mensal não possui os quatro produtos esperados.');const data=articles.map((article,index)=>{const rows=[...article.querySelectorAll('tbody tr')];if(rows.length!==12)throw Error('O produto '+reportProducts[index]+' não possui 12 meses.');return {name:reportProducts[index],sales:rows.map(row=>displayedPrices(row)[0]),net:rows.map(row=>displayedPrices(row)[1])};});const result=await exportMonthlyA4({payment,year,months:monthRange(curveStart),products:data,prepareOnly:true});if(el('workspace').hidden)return;const link=el('curveImageDownload');imageDownloadUrl=URL.createObjectURL(result.blob);link.href=imageDownloadUrl;link.download=result.filename;link.hidden=false;feedback.textContent='Imagem pronta. Se o download não iniciar, clique em Baixar PNG A4.';const host=window.parent.document;const download=()=>{const anchor=host.createElement('a');anchor.href=link.href;anchor.download=link.download;host.body.append(anchor);anchor.click();anchor.remove();};link.onclick=event=>{event.preventDefault();download();};download();}catch(err){feedback.textContent='Não foi possível exportar a imagem: '+(err?.message||String(err));}finally{button.disabled=false;}};
+let canDelete=false;
+function lockWorkspace(){
+  el('workspace').hidden=true;
+  if(el('deleteDialog').open)el('deleteDialog').close();
+  el('deletePin').value='';
+  el('docs').replaceChildren();
+  config=null;
+  resetDoc();
+}
+async function refresh(){
+  try{
+    const permissions=await curvaPortal('permissoes');
+    canDelete=permissions.excluir===true;
+    el('workspace').hidden=false;
+    status('');
+    await Promise.all([loadConfig(),load()]);
+  }catch(e){
+    lockWorkspace();
+    status(e.message);
+  }
+}
+let activeDoc=null,dirty=false,busy=false;
+function snapshot(){captureVisible();return {schema:1,startMonth:curveStart,monthData:monthlyArchive.map(byMonth=>({...byMonth})),paymentTerms:el('curvePayment').value.trim(),broker:el('curveBroker').checked,brokerMonths:[...brokerMonths].sort(),extra:el('curveExtra').checked,extraMonths:[...extraMonths].sort(),priceFormation:{mode:el('curvePriceMode').value,margin:el('curveMargin').value,useMonthlyMargins,manualSales:manualSales.map(byMonth=>({...byMonth}))},products:monthlyArchive.map(byMonth=>monthRange(curveStart).map(key=>byMonth[key]))};}
+function resetDoc(){clearImageDownload();activeDoc=null;dirty=false;curveStart=currentMonthKey();monthlyArchive=emptyArchive();manualSales=emptyArchive();useMonthlyMargins=false;el('curvePriceMode').value='auto';el('curveMargin').value='';paintPeriod();el('curvePayment').value='';el('docName').value='';el('docState').textContent='Novo documento';for(const i of el('curveTables').querySelectorAll('input'))i.value='';el('curveBroker').checked=false;el('curveExtra').checked=false;extraMonths.clear();brokerMonths.clear();paintExtraMonths();paintBrokerMonths();recalc();}
+function markDirty(){dirty=true;el('docState').textContent='Alterações não salvas';}
+el('curveTables').addEventListener('input',markDirty);el('workspace').addEventListener('change',e=>{if(e.target.matches('input,select'))markDirty();});el('docName').addEventListener('input',markDirty);el('curvePayment').addEventListener('input',markDirty);
+window.addEventListener('beforeunload',e=>{if(dirty&&!el('workspace').hidden){e.preventDefault();e.returnValue='';}});
+el('docNew').onclick=()=>{if(!dirty||confirm('Descartar alterações não salvas?'))resetDoc();};
+async function openDoc(id){if(busy||dirty&&!confirm('Descartar alterações não salvas?'))return;try{if(!await acessoLiberado())throw Error('Acesso expirado');const d=await curvaPortal('abrir',{id});if(!d)throw Error('Documento indisponível.');const p=d.dados?.products;if(d.dados?.schema!==1||!Array.isArray(p)||p.length!==4||!p.every(a=>Array.isArray(a)&&a.length===12&&a.every(row=>Array.isArray(row)&&row.length===6&&row.every(v=>typeof v==='string'))))throw Error('Formato de documento incompatível');resetDoc();el('docName').value=d.nome;el('curveScenario').value=d.cenario;el('curvePayment').value=typeof d.dados.paymentTerms==='string'?d.dados.paymentTerms.slice(0,80):'';el('curveBroker').checked=!!d.dados.broker;el('curveExtra').checked=!!d.dados.extra;
+// Mapear documentos antigos (Jan-Dez de d.ano) e documentos móveis pelos meses absolutos.
+const hasArchive=Array.isArray(d.dados.monthData)&&d.dados.monthData.length===4;
+const savedStart=validMonthKey(d.dados.startMonth)?d.dados.startMonth:String(d.ano)+'-01';
+brokerMonths=new Set(Array.isArray(d.dados.brokerMonths)?d.dados.brokerMonths.filter(validMonthKey):d.dados.broker?monthRange(savedStart):[]);
+extraMonths=new Set(Array.isArray(d.dados.extraMonths)?d.dados.extraMonths.filter(validMonthKey):d.dados.extra?monthRange(savedStart):[]);
+monthlyArchive=p.map((rows,i)=>{const archive={};if(hasArchive){for(const [key,values] of Object.entries(d.dados.monthData[i]||{})){if(validMonthKey(key)&&Array.isArray(values)&&values.length===6&&values.every(v=>typeof v==='string'))archive[key]=values.slice();}}const keys=monthRange(savedStart);rows.forEach((values,j)=>{if(!Object.prototype.hasOwnProperty.call(archive,keys[j]))archive[keys[j]]=values.slice();});return archive;});
+const pricing=d.dados.priceFormation;
+el('curvePriceMode').value=pricing?.mode==='manual'?'manual':'auto';
+el('curveMargin').value=typeof pricing?.margin==='string'?pricing.margin:'';
+useMonthlyMargins=!pricing||pricing.useMonthlyMargins===true;
+if(Array.isArray(pricing?.manualSales)){
+  manualSales=products.map((_,i)=>Object.fromEntries(Object.entries(pricing.manualSales[i]||{})
+    .filter(([key,value])=>validMonthKey(key)&&typeof value==='string'&&value!==''&&Number.isFinite(Number(value)))));
+}
+paintPeriod();activeDoc={id:d.id,versao:d.versao};dirty=false;el('docState').textContent='Documento aberto — versão '+d.versao;recalc();}catch(e){status('Não foi possível abrir: '+e.message);}}
+async function saveDoc(copy=false){if(busy)return;ensureCurrentPeriod();const nome=el('docName').value.trim(),ano=Number(el('curveYear').value);if(!nome||!Number.isInteger(ano)||ano<2020||ano>2100){status('Informe nome e ano válidos.');return;}busy=true;el('docSave').disabled=el('docCopy').disabled=true;try{if(!await acessoLiberado())throw Error('Acesso expirado');const payload={nome,ano,cenario:el('curveScenario').value,dados:snapshot()};const fingerprint=JSON.stringify(payload.dados);const data=activeDoc&&!copy
+  ? await curvaPortal('editar',{...payload,id:activeDoc.id,versao:activeDoc.versao})
+  : await curvaPortal('criar',payload);if(!data)throw Error('Documento alterado por outro usuário. Salve como novo ou reabra a versão atual.');activeDoc=data;dirty=JSON.stringify(snapshot())!==fingerprint||el('docName').value.trim()!==nome||Number(el('curveYear').value)!==ano||el('curveScenario').value!==payload.cenario;el('docState').textContent=dirty?'Versão salva; existem alterações posteriores não salvas.':'Salvo na nuvem — versão '+data.versao;await load();}catch(e){status('Não foi possível salvar: '+e.message);}finally{busy=false;el('docSave').disabled=el('docCopy').disabled=false;}}
+el('docSave').onclick=()=>saveDoc();el('docCopy').onclick=()=>saveDoc(true);
+function requestDelete(d){if(busy)return;const dialog=el('deleteDialog');el('deleteName').textContent=d.nome+' — '+d.ano+' · v'+d.versao;el('deletePin').value='';el('deleteError').textContent='';el('deleteForm').onsubmit=async e=>{e.preventDefault();if(busy)return;const p=el('deletePin').value;el('deletePin').value='';if(!/^[0-9]{6}$/.test(p))return;if(activeDoc?.id===d.id&&dirty&&!confirm('Descartar alterações não salvas deste documento?'))return;busy=true;el('deleteConfirm').disabled=true;try{const data=await curvaPortal('excluir',{id:d.id,versao:d.versao,pin:p});if(data!==true)throw Error('Exclusão não autorizada ou serviço de exclusão ainda indisponível.');if(activeDoc?.id===d.id)resetDoc();dialog.close();await load();status('Documento excluído.');}catch(e){el('deleteError').textContent=e.message;}finally{busy=false;el('deleteConfirm').disabled=false;}};dialog.showModal();}el('deleteCancel').onclick=()=>{if(!busy)el('deleteDialog').close()};async function load(){el('docs').replaceChildren();try{const data=await curvaPortal('listar');for(const d of data){const li=document.createElement('li');const b=document.createElement('button');b.textContent='Abrir '+d.nome+' — '+d.ano+' · v'+d.versao;b.onclick=()=>openDoc(d.id);const del=document.createElement('button');del.type='button';del.className='doc-delete';del.textContent='Excluir arquivo';del.onclick=()=>requestDelete(d);li.append(b);if(canDelete)li.append(del);el('docs').append(li);}if(!data.length)status('');}catch(e){status('Não foi possível consultar documentos: '+e.message);}}
+async function checkSession(){
+  if(el('workspace').hidden)return;
+  try{await acessoLiberado();}
+  catch(e){lockWorkspace();status(e.message);}
+}
+document.addEventListener('visibilitychange',()=>{
+  if(document.hidden)return;
+  ensureCurrentPeriod();
+  void checkSession();
+});
+window.addEventListener('storage',e=>{
+  if(e.key==='mundonovo.v7.homologacao.session' || e.key===null)void checkSession();
+});
+window.addEventListener('mn-curve-session-ended',e=>{
+  lockWorkspace();
+  status(e.detail);
+});
+el('reload').onclick=load;
+await refresh();
+setInterval(()=>{ensureCurrentPeriod();void checkSession();},30000);
+</script></body></html>

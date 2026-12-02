@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Central de Inteligência | Mundo Novo Trade</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; media-src 'self'; img-src https://inteligencia-design.github.io data:; connect-src https://hdsjwbgnlfqgnlidthrc.supabase.co https://hkalmvrygmkkxkuiplkz.supabase.co; form-action 'none'; base-uri 'none'">
+<link rel="icon" type="image/png" sizes="64x64" href="https://inteligencia-design.github.io/Mundonovo/assets/mundonovo-favicon.png">
+<style>*{box-sizing:border-box}body{margin:0;background:#020306;color:#fff;font:16px Arial,sans-serif;min-height:100vh;display:grid;place-items:center;overflow-x:hidden}.earth{position:fixed;inset:0;background:#020306 center center/cover no-repeat;animation:drift 36s ease-in-out infinite alternate;z-index:-2}.shade{position:fixed;inset:0;background:linear-gradient(90deg,transparent 10%,#0003 55%,#000a);z-index:-1}main{width:min(360px,88vw);margin:32px 8vw 32px auto;padding:28px;background:none;border-radius:0;text-shadow:0 2px 6px #000,0 0 12px #000}h1{font-size:24px;font-weight:400;letter-spacing:2px;margin:0 0 26px}label{display:block;font-size:13px;margin:16px 0 7px;color:#eee}input{width:100%;border:0;border-bottom:1px solid #ffffff65;background:#05080dcc;padding:13px;color:white;font:inherit;border-radius:5px}button{display:block;width:100%;margin:24px 0 0;padding:14px;border:0;border-bottom:1px solid #ffffff65;border-radius:5px;background:#05080dcc;color:white;font:inherit;font-weight:bold;text-align:center;cursor:pointer;transition:background .25s ease,color .25s ease,box-shadow .25s ease}button:hover,button:focus-visible,button:active{background:#D4AF37;color:#080808;box-shadow:0 0 18px #D4AF3755;outline:none}small{display:block;color:#ddd;font-size:11px;margin-top:14px;text-align:center}@keyframes drift{from{transform:scale(1.02) translateX(0)}to{transform:scale(1.15) translateX(-2%)}}@media(max-width:700px){main{margin:20px auto;background:none}.shade{background:#0002}.earth{background-position:52% center}}@media(prefers-reduced-motion:reduce){.earth{animation:none}}.earth{animation:none}.earth video{position:absolute;width:100%;height:100%;object-fit:cover;inset:0}.earth video[hidden]{display:none}@media(prefers-reduced-motion:reduce){.earth video{display:none}}
+    fieldset{border:0;padding:0;margin:0}a{color:#D4AF37}
+  .brand-logo{display:block;width:160px;height:auto;margin:0 0 14px;filter:drop-shadow(0 2px 8px #000a)}@media(max-width:700px){.brand-logo{width:136px;margin:0 auto 12px}}
+  .brand-mark{display:grid;place-items:center;width:min(250px,100%);min-height:142px;margin:0 auto 24px;padding:10px 18px;border:1px solid #d4af3780;border-radius:14px;background:#fff;box-shadow:0 12px 34px #000b,inset 0 1px 0 #ffffff1c,0 0 22px #d4af371f;backdrop-filter:blur(6px)}.brand-logo{display:block;width:min(176px,76%);max-height:122px;height:auto;object-fit:contain;margin:0;filter:drop-shadow(0 2px 8px #000a)}@media(max-width:700px){.brand-mark{width:min(250px,90%);min-height:136px;margin:0 auto 22px;padding:8px 14px}.brand-logo{width:min(158px,76%);max-height:114px}}
+  .brand-mark{transition:box-shadow .25s ease,border-color .25s ease,transform .25s ease}.brand-mark:hover{border-color:#d4af37;box-shadow:0 0 22px #d4af37a6,0 0 44px #d4af3755,0 12px 30px #0008;transform:translateY(-1px)}
+  #back[hidden]{display:none!important}
+.password-wrap{position:relative}.password-wrap input{padding-right:54px}.password-wrap input::-ms-reveal,.password-wrap input::-ms-clear{display:none}#toggle-password{position:absolute;right:2px;top:50%;transform:translateY(-50%);width:44px;height:44px;margin:0;padding:0;display:grid;place-items:center;background:transparent;border:0;border-radius:5px;color:#ddd;box-shadow:none}#toggle-password:hover,#toggle-password:focus-visible{color:#D4AF37;background:#ffffff0d;outline:1px solid #D4AF37}#password-slash[hidden]{display:none}
+#biometric-login[hidden],#bio-divider[hidden]{display:none!important}</style>
+<div class="earth" aria-hidden="true"><video autoplay muted loop playsinline preload="metadata" src="https://inteligencia-design.github.io/mundonovo-v7-homologacao/mundo-novo-loop-v3.mp4"></video></div><div class="shade" aria-hidden="true"></div><main><div class="brand-mark"><img class="brand-logo" src="./assets/mundonovo-trade-logo-oficial.svg" alt="Mundo Novo Trade"></div>
+<p id="mn-contracts-login-note" hidden style="border:1px solid #D4AF37;background:#080808;color:#fff;padding:12px;border-radius:8px;font-size:13px;line-height:1.4;margin:0 0 16px"><strong style="color:#D4AF37">ACESSO A CONTRATOS</strong><span style="display:block;margin-top:6px">Entre com o usuário e a senha cadastrados no projeto Contratos. A senha do Pricing pode ser diferente.</span></p><form method="post" id="login"><fieldset id="credentials"><label>E-mail ou nome de usuário<input name="identifier" autocomplete="username" required maxlength="254"></label><label for="login-password">Senha</label><div class="password-wrap"><input id="login-password" name="password" type="password" autocomplete="current-password" required maxlength="1024"><button type="button" id="toggle-password" aria-label="Mostrar senha" aria-pressed="false" title="Mostrar senha"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/><path id="password-slash" d="M3 3l18 18" hidden/></svg></button></div></fieldset><fieldset id="mfa" hidden disabled><button type="button" id="biometric-login" hidden style="border:1px solid #D4AF37;color:#D4AF37;margin:0 0 16px;display:flex;justify-content:center;align-items:center;gap:9px"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M3 12a9 9 0 0 1 18 0M6 15v-3a6 6 0 0 1 12 0v4M9 20c1-2 1-5 1-8a2 2 0 0 1 4 0c0 4-.4 7-2 10M17 19l-1 3M3 16l1 3"/></svg>Autenticar com biometria</button><p id="bio-divider" hidden style="font-size:12px;text-align:center;color:#ddd">ou utilize o Google Authenticator</p><label id="factor-label" hidden>Autenticador cadastrado<select name="factor" id="factor" style="width:100%;padding:12px;background:#05080d;color:#fff;border:1px solid #ffffff65;border-radius:5px"></select></label><label>Código do Google Authenticator<input name="code" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6}" maxlength="6" required></label><label style="display:flex;align-items:center;gap:10px"><input name="addDevice" type="checkbox" style="width:auto"> Cadastrar novo dispositivo após confirmar o código</label></fieldset><fieldset id="new-device" hidden disabled><h2 style="font-size:18px;color:#D4AF37">Cadastrar novo dispositivo</h2><p>Abra o Google Authenticator e adicione uma conta por chave de configuração (baseada em tempo). Se estiver em outro aparelho, escaneie o QR Code.</p><img id="device-qr" hidden alt="QR Code do novo autenticador" style="width:min(100%,220px);background:white;padding:8px;margin:auto"><label>Chave de configuração<input id="device-key" readonly autocomplete="off" spellcheck="false"></label><button type="button" id="copy-key" style="margin-top:8px">Copiar chave</button><label>Código do novo autenticador<input name="newCode" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6}" maxlength="6" required></label><label style="display:flex;align-items:flex-start;gap:10px"><input name="sessionNotice" type="checkbox" required style="width:auto;margin-top:2px"> Entendo que as outras sessões podem ser encerradas por segurança. Os autenticadores existentes não serão removidos.</label><button type="button" id="cancel-device">Cancelar e voltar ao login</button></fieldset><fieldset id="first-mfa" hidden disabled><h2 style="font-size:18px;color:#D4AF37">Ativar Google Authenticator</h2><p>Primeiro acesso: adicione uma conta no Google Authenticator usando o QR Code ou a chave abaixo. Esse passo é obrigatório para proteger o acesso.</p><img id="first-qr" hidden alt="QR Code do Google Authenticator" style="width:min(100%,220px);background:#fff;padding:8px;display:block;margin:12px auto"><label>Chave do autenticador<input id="first-key" readonly autocomplete="off" spellcheck="false"></label><button type="button" id="first-copy" style="margin-top:8px">Copiar chave</button><label>Código de 6 dígitos<input name="firstCode" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6}" maxlength="6" required></label><button type="button" id="first-cancel">Cancelar cadastro</button></fieldset><button id="submit" type="submit">Continuar</button><button type="button" id="back" hidden>Voltar</button></form>
+<p id="status" role="status"></p></main>
+<script>
+const root='https://hdsjwbgnlfqgnlidthrc.supabase.co/functions/v1/';
+const pricingRoot='https://hkalmvrygmkkxkuiplkz.supabase.co/functions/v1/';
+const pricingKey="sb_publishable_qCyO92omCB7mhxitv1R0Vg_pQnxZ73d";
+const storageKey='mundonovo.v7.homologacao.session';
+const byId=id=>document.getElementById(id);
+const form=byId('login'), status=byId('status'), submit=byId('submit');
+const forceContracts=new URLSearchParams(location.search).get('issuer')==='contracts';
+byId('mn-contracts-login-note').hidden=!forceContracts;
+const passwordInput=byId('login-password'),passwordToggle=byId('toggle-password');
+function setPasswordVisible(visible){
+  passwordInput.type=visible?'text':'password';
+  const label=visible?'Ocultar senha':'Mostrar senha';
+  passwordToggle.setAttribute('aria-label',label);passwordToggle.setAttribute('aria-pressed',String(visible));passwordToggle.title=label;
+  if(visible)byId('password-slash').removeAttribute('hidden');else byId('password-slash').setAttribute('hidden','');
+}
+passwordToggle.addEventListener('click',()=>setPasswordVisible(passwordInput.type==='password'));
+
+let pending, enrollment, busy=false; const deviceMode=new URLSearchParams(location.search).get("device")==="1"; const biometricMode=new URLSearchParams(location.search).get('biometria')==='1'; const totpMode=new URLSearchParams(location.search).get('totp')==='1';
+async function call(fn, action, payload={}, token){
+  const headers={'Content-Type':'application/json'};
+  if(token)headers.Authorization='Bearer '+token;
+  return fetch(root+fn,{method:'POST',headers,body:JSON.stringify({action,...payload}),cache:'no-store',redirect:'error',credentials:'omit'});
+}
+async function contract(action,payload={},native){
+  const response=await call('contract-auth',action,{...payload,...(native?{refresh_token:native.refresh_token}:{})},native?.access_token);
+  if(!response.ok){const info=await response.json().catch(()=>({}));throw Error(info.error||'O acesso não foi confirmado.');}
+  return response.json();
+}
+async function pricing(action,payload={},native){
+  const headers={'Content-Type':'application/json',apikey:pricingKey};
+  if(native?.access_token)headers.Authorization='Bearer '+native.access_token;
+  const response=await fetch(pricingRoot+'mn-portal-pricing-login',{method:'POST',headers,body:JSON.stringify({action,...payload,...(native?.refresh_token?{refresh_token:native.refresh_token}:{})}),cache:'no-store',credentials:'omit',redirect:'error'});
+  const data=await response.json().catch(()=>({}));
+  if(!response.ok)throw Error(data.error||'Não foi possível autenticar esta conta.');
+  return data;
+}
+let firstEnrollment;
+async function firstAuthenticator(native,issuer){
+  const e=issuer==='pricing'?await pricing('enroll',{},native):await contract('enroll',{},native);
+  const factor_id=e.factor_id||e.id,secret=e.secret||e.totp?.secret,qr_code=e.qr_code||e.totp?.qr_code;
+  if(typeof factor_id!=='string'||typeof secret!=='string'||!secret)throw Error('Não foi possível iniciar o cadastro do autenticador.');
+  firstEnrollment={native,issuer,factor_id};
+  byId('first-key').value=secret;
+  const qr=byId('first-qr');
+  if(typeof qr_code==='string'&&qr_code.startsWith('data:image/')){qr.src=qr_code;qr.hidden=false;}else{qr.removeAttribute('src');qr.hidden=true;}
+  stage(false,false,true);
+  status.textContent='Cadastre o código no Google Authenticator antes de continuar.';
+}
+byId('first-copy').onclick=async()=>{try{await navigator.clipboard.writeText(byId('first-key').value);status.textContent='Chave copiada.';}catch{byId('first-key').select();status.textContent='Selecione e copie a chave.';}};
+byId('first-cancel').onclick=()=>{if(busy)return;firstEnrollment=undefined;byId('first-key').value='';byId('first-qr').hidden=true;form.elements.firstCode.value='';stage(false);status.textContent='Cadastro cancelado. Faça login novamente.';};
+function stage(mfa,add=false,first=false){
+  setPasswordVisible(false);
+  byId('credentials').hidden=mfa||add||first; byId('credentials').disabled=mfa||add||first;
+  byId('mfa').hidden=!mfa||add||first; byId('mfa').disabled=!mfa||add||first;
+  byId('new-device').hidden=!add;byId('new-device').disabled=!add;byId('first-mfa').hidden=!first;byId('first-mfa').disabled=!first;
+  submit.textContent=first?'Ativar autenticador':add?'Confirmar novo dispositivo':mfa?'Verificar código':'Continuar';
+  byId('back').hidden=!mfa||add||first;
+  updateBio();
+}
+function clearDevice(){byId('device-key').value='';byId('device-qr').removeAttribute('src');byId('device-qr').hidden=true;form.elements.newCode.value='';form.elements.sessionNotice.checked=false;}
+function updateBio(){
+  const show=!!pending?.biometric && !deviceMode && !biometricMode && !totpMode && !form.elements.addDevice.checked && !byId('mfa').hidden;
+  byId('biometric-login').hidden=!show;byId('bio-divider').hidden=!show;
+}
+form.elements.addDevice.addEventListener('change',updateBio);
+const bioDec=s=>Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/').padEnd(Math.ceil(s.length/4)*4,'=')),c=>c.charCodeAt(0));
+const bioEnc=b=>btoa(String.fromCharCode(...new Uint8Array(b))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+async function bioCall(action,native,credential){
+  const r=await call('mn-biometric-login',action,{credential,...(action==='verify-prepared'?{refresh_token:native.refresh_token}:{})},native.access_token);
+  if(!r.ok)throw Error(r.status===429?'Limite de tentativas atingido. Aguarde 15 minutos.':'Não foi possível confirmar a biometria. Utilize o Google Authenticator ou tente novamente.');
+  return r.json();
+}
+byId('biometric-login').onclick=async()=>{
+  if(busy||!pending?.biometric||byId('biometric-login').hidden)return;
+  busy=true;submit.disabled=true;byId('biometric-login').disabled=true;status.textContent='Confirme a biometria ou o desbloqueio do aparelho.';
+  try{
+    const native=pending.native;const {options:o}=await bioCall('options',native);o.challenge=bioDec(o.challenge);o.allowCredentials=o.allowCredentials.map(x=>({...x,id:bioDec(x.id)}));
+    const c=await navigator.credentials.get({publicKey:o});if(!c)throw Error('Autenticação cancelada.');
+    const r=c.response,credential={id:c.id,rawId:bioEnc(c.rawId),type:c.type,response:{clientDataJSON:bioEnc(r.clientDataJSON),authenticatorData:bioEnc(r.authenticatorData),signature:bioEnc(r.signature),userHandle:r.userHandle?bioEnc(r.userHandle):null},clientExtensionResults:c.getClientExtensionResults(),authenticatorAttachment:c.authenticatorAttachment||undefined};
+    const result=await bioCall('verify-prepared',native,credential);if(typeof result.token!=='string'||!/^[A-Za-z0-9_-]{43}$/.test(result.token))throw Error('Sessão inválida.');
+    const confirmed=await call('portal-v7','validate',{},result.token);if(!confirmed.ok)throw Error('Sessão biométrica não confirmada.');
+    if(result.prepared!==true)throw Error('Não foi possível preparar a sessão de Contratos.');sessionStorage.removeItem('mn.contracts.biometric-proof.v1');localStorage.setItem(storageKey,result.token);pending=undefined;showSession(true);
+  }catch(e){status.textContent=e.name==='NotAllowedError'?'Biometria cancelada ou indisponível. Você pode usar o Google Authenticator.':e.message;}
+  finally{busy=false;submit.disabled=false;byId('biometric-login').disabled=false;}
+};
+async function prepareContracts(token,native){
+  try{const r=await call('mn-contract-stepup','prepare',{access_token:native.access_token,refresh_token:native.refresh_token},token);return r.ok;}catch{return false;}
+}
+async function finish(native,issuer='contracts'){
+  const response=await call('portal-v7','exchange-mfa',{issuer},native.access_token);
+  if(!response.ok)throw Error('O MFA foi confirmado, mas a sessão do portal não foi emitida.');
+  const {token}=await response.json();
+  if(typeof token!=='string'||!/^[A-Za-z0-9_-]{43}$/.test(token))throw Error('Sessão inválida.');
+  if(issuer==='contracts')await prepareContracts(token,native);sessionStorage.removeItem('mn.contracts.biometric-proof.v1');localStorage.setItem(storageKey,token);showSession(true);
+}
+byId('copy-key').onclick=async()=>{try{await navigator.clipboard.writeText(byId('device-key').value);status.textContent='Chave copiada. Cole somente no Google Authenticator.';}catch{byId('device-key').select();status.textContent='Selecione e copie a chave.';}};
+byId('cancel-device').onclick=()=>{if(busy)return;enrollment=undefined;pending=undefined;clearDevice();stage(false);status.textContent='Cadastro não concluído. Entre novamente para reiniciar.';};
+function showSession(active){if(active){const params=new URLSearchParams(location.search);const next=params.get('next');const allowed=new Set(['portal-v7.html','push-test.html','passkey-pilot.html','biometria.html']);const pages=new Set(['home','quotes','supply','news','intelligence','calculator','stocks','shipping','refineries','contracts','products','curve']);const requested=params.get('page');if(pages.has(requested))sessionStorage.setItem('mn.v7.return',requested);const target=allowed.has(next)?next:'portal-v7.html';location.replace('./'+target+(target==='portal-v7.html'?'?v=contracts-stepup-v4':''));}}
+function forget(token){if(localStorage.getItem(storageKey)===token)localStorage.removeItem(storageKey);}
+byId('back').onclick=()=>{if(busy)return;pending=undefined;form.elements.code.value='';stage(false);};
+form.onsubmit=async event=>{
+  event.preventDefault(); if(busy)return; busy=true; submit.disabled=true; setPasswordVisible(false); status.textContent='';
+  try{
+    if(firstEnrollment){
+      const issuer=firstEnrollment.issuer;
+      const result=issuer==='pricing'?await pricing('verify',{factor_id:firstEnrollment.factor_id,code:form.elements.firstCode.value},firstEnrollment.native):await contract('verify',{factor_id:firstEnrollment.factor_id,code:form.elements.firstCode.value},firstEnrollment.native);
+      if(issuer==='contracts'?!result.session?.access_token:!result.verified)throw Error('Código não confirmado.');
+      firstEnrollment=undefined;byId('first-key').value='';byId('first-qr').hidden=true;stage(false);
+      await finish(result.session,issuer);
+    }else if(enrollment){
+      const result=await contract('verify-device',{code:form.elements.newCode.value,confirm_session_notice:form.elements.sessionNotice.checked},enrollment);
+      if(!result.verified)throw Error('O novo dispositivo não foi confirmado.');
+      enrollment=undefined;clearDevice();stage(false);await finish(result.session);
+    }else if(!pending){
+      const login=form.elements.identifier.value.trim();const password=form.elements.password.value;
+      let native,issuer='contracts';
+      try{({session:native}=await contract('login',{login,password}));}
+      catch(error){
+        if(forceContracts&&error.message==='Credenciais ou código inválidos')throw Error('A senha do cadastro de Contratos não foi aceita. Use a senha cadastrada no Supabase — Contratos, que pode ser diferente da senha do Pricing.');
+        if(forceContracts||!login.includes('@')||error.message!=='Credenciais ou código inválidos')throw error;
+        ({session:native}=await pricing('login',{login,password}));issuer='pricing';
+      }
+      const factors=issuer==='pricing'?await pricing('factors',{},native):await contract('factors',{},native);
+      const available=(factors.totp||[]).filter(item=>item.status==='verified');
+      if(!available.length){
+        await firstAuthenticator(native,issuer);
+        return;
+      }
+      const select=byId('factor');select.replaceChildren();available.forEach((item,i)=>{const option=document.createElement('option');option.value=item.id;option.textContent=item.friendly_name||('Autenticador '+(i+1));select.append(option);});
+      byId('factor-label').hidden=available.length<2;form.elements.addDevice.checked=deviceMode&&issuer==='contracts';form.elements.addDevice.closest('label').hidden=issuer!=='contracts';pending={native,issuer,biometric:false}; stage(true);
+      if(issuer==='contracts'&&!deviceMode&&!biometricMode&&!totpMode&&window.PublicKeyCredential&&navigator.credentials){try{const result=await bioCall('status',native);pending.biometric=result.available===true;updateBio();}catch{}}
+      if(!pending.biometric)form.elements.code.focus();
+    }else{
+      const add=form.elements.addDevice.checked;
+      const issuer=pending.issuer;
+      const {session:verified}=issuer==='pricing'?await pricing('verify',{factor_id:form.elements.factor.value,code:form.elements.code.value},pending.native):await contract('verify',{factor_id:form.elements.factor.value,code:form.elements.code.value},pending.native);
+      pending=undefined;
+      if(add){
+        const result=await contract('enroll-device',{device_name:/iPhone|iPad/.test(navigator.userAgent)?'iPhone ou iPad':/Android/.test(navigator.userAgent)?'Android':'Novo dispositivo'},verified);
+        if(typeof result.secret!=='string'||!result.session)throw Error('Não foi possível iniciar o cadastro.');
+        enrollment=result.session;byId('device-key').value=result.secret;
+        const qr=byId('device-qr');if(typeof result.qr_code==='string'&&result.qr_code.startsWith('data:image/')){qr.src=result.qr_code;qr.hidden=false;}else{qr.hidden=true;}
+        stage(false,true);status.textContent='Configure a nova chave e confirme o código gerado em até 5 minutos.';
+      }else{stage(false);await finish(verified,issuer);}
+    }
+  }catch(error){if(!pending&&!enrollment&&!firstEnrollment)stage(false);status.textContent=error.message;}finally{form.elements.password.value='';form.elements.code.value='';form.elements.newCode.value='';form.elements.firstCode.value='';submit.disabled=false;busy=false;}
+};
+(async()=>{if(forceContracts||deviceMode||biometricMode||totpMode||new URLSearchParams(location.search).get('reconnect')==='1')return;const token=localStorage.getItem(storageKey);if(!token)return;try{const response=await call('portal-v7','validate',{},token);if(localStorage.getItem(storageKey)!==token)return;if(response.ok)showSession(true);else if(response.status===401)forget(token);else throw Error();}catch{status.textContent='Não foi possível verificar a sessão. Atualize para tentar novamente.';}})();
+</script></html>

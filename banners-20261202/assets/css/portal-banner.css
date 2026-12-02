@@ -1,0 +1,113 @@
+.mn-portal-banner.mn-portal-banner {
+  box-sizing: border-box;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  flex-flow: row wrap !important;
+  gap: 10px !important;
+  height: auto !important;
+  min-height: 0 !important;
+  padding: clamp(15px, 1.6vw, 23px) clamp(17px, 2.4vw, 34px) !important;
+  border: 1px solid #574422 !important;
+  border-radius: 16px !important;
+  box-shadow: 0 9px 24px #0008, inset 0 1px 0 #d4af3713 !important;
+  text-align: left !important;
+}
+.mn-portal-banner.mn-portal-banner::before {
+  content: none !important;
+}
+.mn-portal-banner .mn-portal-brand {
+  display: flex;
+  align-items: center;
+  gap: clamp(12px, 1.4vw, 20px);
+  min-width: 0;
+  font-family: Arial, sans-serif;
+}
+.mn-portal-banner .mn-portal-logo {
+  box-sizing: content-box !important;
+  display: flex !important;
+  flex: 0 0 clamp(110px, 11vw, 160px);
+  width: clamp(110px, 11vw, 160px);
+  height: 82px;
+  align-items: center;
+  justify-content: center;
+  margin: 0 !important;
+  padding: 5px !important;
+  border: 1px solid #d8dcda !important;
+  border-radius: 9px;
+  background: #f4f5f2 !important;
+  box-shadow: 0 3px 14px #0005;
+  transition: transform .22s ease, box-shadow .2s, border-color .2s;
+}
+.mn-portal-banner .mn-portal-logo:is(:hover, :focus-visible) {
+  transform: scale(1.05);
+  border-color: #d4af37 !important;
+  box-shadow: 0 0 12px #d4af3780, 0 0 24px #d4af3733;
+  outline: 2px solid #d4af37;
+  outline-offset: 2px;
+}
+.mn-portal-logo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.mn-portal-divider {
+  flex: 0 0 1px;
+  height: clamp(42px, 4vw, 58px);
+  background: #d4af3785;
+}
+.mn-portal-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.mn-portal-banner .mn-portal-copy :is(h1, h2) {
+  margin: 5px 0 7px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: none !important;
+  color: #fff !important;
+  font: 700 clamp(23px, 2.6vw, 36px)/1.12 Arial, sans-serif !important;
+  letter-spacing: -.02em !important;
+}
+.mn-portal-banner .mn-portal-copy p {
+  margin: 0 !important;
+  color: #d4af37 !important;
+  font: 700 clamp(11px, 1.05vw, 14px)/1.4 Arial, sans-serif !important;
+}
+.mn-portal-banner .mn-portal-return {
+  display: block !important;
+  position: static !important;
+  width: auto !important;
+  margin: 3px 0 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: none !important;
+  color: #d4af37 !important;
+  font: 700 11px/1.35 Arial, sans-serif !important;
+  text-decoration: none;
+}
+.mn-portal-return:is(:hover, :focus-visible) { text-decoration: underline; }
+@media (max-width: 700px) {
+  .mn-portal-banner .mn-portal-logo { flex-basis: 112px; width: 112px; height: 67px; }
+}
+@media (max-width: 430px) {
+  .mn-portal-banner .mn-portal-logo { flex-basis: 88px; width: 88px; height: 60px; padding: 4px !important; }
+  .mn-portal-banner .mn-portal-copy :is(h1, h2) { font-size: 19px !important; }
+  .mn-portal-divider { height: 38px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mn-portal-banner .mn-portal-logo { transition: none; }
+}
+@media print {
+  .mn-portal-banner.mn-portal-banner { box-shadow: none !important; }
+  .mn-portal-banner .mn-portal-return { display: none !important; }
+}
+.mn-portal-banner.mn-portal-banner[hidden] { display: none !important; }
+.mn-portal-banner > .market-actions { position: static; transform: none; flex-wrap: wrap; }
+.mn-portal-banner:has(> .market-actions) .mn-portal-brand { flex: 1 1 420px; }
+.mn-portal-banner + .curve-back { display: inline-block; margin-bottom: 12px; }

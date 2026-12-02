@@ -133,7 +133,9 @@ document.querySelector('#logout').onclick=async()=>{try{const r=await api('logou
   homeStyle.textContent=[
    'body[data-portal-page="home"]>header.quotes-header{background:linear-gradient(90deg,rgba(8,8,8,.72) 0%,rgba(8,8,8,.42) 54%,rgba(8,8,8,.30) 100%),url("https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Product_terminal_at_Preemraff_Lysekil_with_tankers.jpg/1280px-Product_terminal_at_Preemraff_Lysekil_with_tankers.jpg") center 62%/cover no-repeat #080808!important;}',
    'body[data-portal-page="home"] .header-brand{display:flex!important;align-items:center!important;gap:clamp(12px,1.4vw,20px)!important;max-width:none!important;min-width:0!important;border-left:5px solid #D4AF37!important;padding-left:clamp(10px,1.3vw,18px)!important;}',
-   'body[data-portal-page="home"] .mn-header-logo{display:block;flex:0 0 clamp(110px,11vw,160px);width:clamp(110px,11vw,160px);height:82px;object-fit:contain;background:#F4F5F2;border:1px solid #D8DCDA;border-radius:9px;padding:5px;box-shadow:0 3px 14px #0005;}',
+   'body[data-portal-page="home"] .mn-header-logo-link{display:flex;flex:0 0 clamp(110px,11vw,160px);width:clamp(110px,11vw,160px);height:82px;align-items:center;justify-content:center;background:#F4F5F2;border:1px solid #D8DCDA;border-radius:9px;padding:5px;box-shadow:0 3px 14px #0005;transition:box-shadow .2s,border-color .2s;}',
+   'body[data-portal-page="home"] .mn-header-logo-link:hover,body[data-portal-page="home"] .mn-header-logo-link:focus-visible{border-color:#D4AF37;box-shadow:0 0 12px #D4AF3780,0 0 24px #D4AF3733;outline:2px solid #D4AF37;outline-offset:2px;}',
+   'body[data-portal-page="home"] .mn-header-logo{display:block;width:100%;height:100%;object-fit:contain;}',
    'body[data-portal-page="home"] .mn-header-copy{display:flex;flex-direction:column;gap:3px;min-width:0;}',
    'body[data-portal-page="home"] .header-brand .brand{display:none!important;}',
    'body[data-portal-page="home"] .header-brand h1{color:#fff!important;text-wrap:balance;}',
@@ -141,8 +143,8 @@ document.querySelector('#logout').onclick=async()=>{try{const r=await api('logou
    'body[data-portal-page="home"] .mn-home-card-copy :is(.portal-card-title,.portal-card-description){position:static!important;display:block!important;transform:none!important;margin:0!important;max-width:100%;white-space:normal;}',
    'body[data-portal-page="home"] .portal-card-action{position:absolute!important;left:30%!important;right:12px!important;bottom:8px!important;margin:0!important;}',
    'body[data-portal-page="home"] .portal-card-num{display:none!important;}',
-   '@media(max-width:700px){body[data-portal-page="home"] .mn-header-logo{flex-basis:112px;width:112px;height:67px;}body[data-portal-page="home"] .header-brand{gap:12px!important;}body[data-portal-page="home"]>header.quotes-header{padding:12px!important;}}',
-   '@media(max-width:430px){body[data-portal-page="home"] .mn-header-logo{flex-basis:88px;width:88px;height:60px;padding:4px;}body[data-portal-page="home"] .header-brand h1{font-size:19px!important;}body[data-portal-page="home"] .header-brand .muted{font-size:11px!important;}}'
+   '@media(max-width:700px){body[data-portal-page="home"] .mn-header-logo-link{flex-basis:112px;width:112px;height:67px;}body[data-portal-page="home"] .header-brand{gap:12px!important;}body[data-portal-page="home"]>header.quotes-header{padding:12px!important;}}',
+   '@media(max-width:430px){body[data-portal-page="home"] .mn-header-logo-link{flex-basis:88px;width:88px;height:60px;padding:4px;}body[data-portal-page="home"] .header-brand h1{font-size:19px!important;}body[data-portal-page="home"] .header-brand .muted{font-size:11px!important;}}'
   ].join('');
   doc.head.append(homeStyle);
   const headerBrand=doc.querySelector('body[data-portal-page="home"]>header.quotes-header .header-brand');
@@ -154,6 +156,11 @@ document.querySelector('#logout').onclick=async()=>{try{const r=await api('logou
    logo.width=160;
    logo.height=82;
    logo.setAttribute('fetchpriority','high');
+   const logoLink=doc.createElement('a');
+   logoLink.className='mn-header-logo-link';
+   logoLink.href='?page=home';
+   logoLink.setAttribute('aria-label','Abrir a página inicial do Portal Mundo Novo');
+   logoLink.append(logo);
    const copy=doc.createElement('div');
    copy.className='mn-header-copy';
    const title=headerBrand.querySelector('h1');
@@ -161,7 +168,7 @@ document.querySelector('#logout').onclick=async()=>{try{const r=await api('logou
    headerBrand.querySelector('.brand')?.remove();
    if(title)copy.append(title);
    if(subtitle)copy.append(subtitle);
-   headerBrand.replaceChildren(logo,copy);
+   headerBrand.replaceChildren(logoLink,copy);
   }
   doc.querySelectorAll('body[data-portal-page="home"] .portal-card-num').forEach(node=>node.remove());
   doc.querySelectorAll('body[data-portal-page="home"] .portal-card').forEach(card=>{const title=card.querySelector(':scope > .portal-card-title');const description=card.querySelector(':scope > .portal-card-description');if(!title||!description||card.querySelector(':scope > .mn-home-card-copy'))return;const copy=doc.createElement('span');copy.className='mn-home-card-copy';card.insertBefore(copy,title);copy.append(title,description);});

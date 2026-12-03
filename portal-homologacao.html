@@ -44,6 +44,9 @@
 <script type="module">
 import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/+esm';
 const url = 'https://egemeguxeotigugdovgo.supabase.co';
+const recoveryParams = new URLSearchParams(location.hash.slice(1));
+const recoveryError = recoveryParams.get('error_code') ??
+  new URLSearchParams(location.search).get('error_code');
 const client = createClient(url, "sb_publishable_2taWbyadMyzv9oNSKs0W4A_WwoQyaWn", {
   auth: { storageKey: 'mn.homologacao.egemeguxeotigugdovgo' },
 });
@@ -182,4 +185,7 @@ client.auth.onAuthStateChange(event => {
   }
 });
 await run(start)();
+if (recoveryError === 'otp_expired' && !$('login').hidden) {
+  notice('Este link de recuperação expirou ou já foi usado. Digite seu e-mail e clique em Recuperar senha para solicitar um novo link.');
+}
 </script></html>

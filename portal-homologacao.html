@@ -3,6 +3,12 @@
 <title>Central de homologação | Mundo Novo Trade</title>
 <style>
 *{box-sizing:border-box}body{margin:0;font:16px system-ui;background:#10100e;color:#f5f1e8}main{max-width:46rem;margin:2rem auto;padding:1rem}form,section{padding:1.25rem;border:1px solid #b99544;border-radius:12px;margin-bottom:1rem;background:#181715}label{display:block;margin:.75rem 0}input,button,a{font:inherit}input,button{padding:.65rem;border-radius:6px;border:1px solid #b99544}input{display:block;margin-top:.25rem;background:#24211b;color:inherit;width:100%}button{background:#e2be60;color:#16120b;cursor:pointer;margin:.3rem .25rem .3rem 0}a{color:#f1d07e}iframe{width:100%;min-height:88vh;border:0}img{width:180px;background:white}#setup{overflow-wrap:anywhere}li{margin:.5rem 0}
+#user-settings{margin-top:2rem;padding-top:1rem;border-top:1px solid #776235}
+#user-settings h2{margin:0 0 .75rem;font-size:1rem;color:#f5f1e8}
+.settings-card{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem 1.25rem;border:1px solid #d4af37;border-radius:12px;background:linear-gradient(135deg,#312716,#181715 75%);color:#f5f1e8;text-decoration:none;transition:border-color .2s,box-shadow .2s}
+.settings-card:hover,.settings-card:focus-visible{border-color:#f1d07e;box-shadow:0 0 18px #d4af3744}
+.settings-card:focus-visible{outline:2px solid #f1d07e;outline-offset:3px}
+.settings-card span{color:#f1d07e;font-weight:700}
 </style>
 <main>
   <h1>Central de homologação</h1>
@@ -28,6 +34,12 @@
   </form>
   <button type="button" id="logout" hidden>Sair</button>
   <section id="central" hidden><h2>Módulos</h2><ul id="modules"></ul></section>
+  <footer id="user-settings" hidden>
+    <h2>Configuração de Usuários</h2>
+    <a class="settings-card" href="?page=user-admin">
+      <strong>Gestão de Usuários</strong><span aria-hidden="true">Acessar →</span>
+    </a>
+  </footer>
 </main>
 <script type="module">
 import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/+esm';
@@ -65,7 +77,7 @@ async function start() {
   $('login').hidden = !!session || recovery;
   $('logout').hidden = !session;
   $('reset').hidden = !recovery;
-  $('mfa').hidden = $('central').hidden = true;
+  $('mfa').hidden = $('central').hidden = $('user-settings').hidden = true;
   document.querySelector('iframe')?.remove();
   if (recovery || !session) return;
   const assurance = await client.auth.mfa.getAuthenticatorAssuranceLevel();
@@ -105,7 +117,7 @@ async function start() {
     notice('Acesso autorizado. O conteúdo deste módulo ainda não foi migrado para homologação.');
   }
   const entries = access.modules.map(id => [id, id]);
-  if (access.admin) entries.unshift(['user-admin', 'Gestão de Usuários']);
+  $('user-settings').hidden = !access.admin;
   $('modules').replaceChildren();
   for (const [id, label] of entries) {
     const li = document.createElement('li');

@@ -1,5 +1,9 @@
 -- Apply to the contracts project only when the production integration is ready.
 -- Existing grants and Auth users are read in place.
+grant usage on schema auth, portal_v7_private to service_role;
+grant select (id,email,email_confirmed_at,deleted_at,banned_until,raw_user_meta_data) on auth.users to service_role;
+grant select (pricing_user_id,contracts_user_id,active) on portal_v7_private.contract_sso_links to service_role;
+
 create or replace function public.portal_v7_admin_directory(p_digest text)
 returns jsonb
 language sql stable security invoker set search_path = ''

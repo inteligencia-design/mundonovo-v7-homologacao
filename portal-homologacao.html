@@ -116,7 +116,8 @@ async function start() {
     await request('module-access', { module: screen });
     notice('Acesso autorizado. O conteúdo deste módulo ainda não foi migrado para homologação.');
   }
-  const entries = access.modules.map(id => [id, id]);
+  const labels = new Map((access.moduleCatalog ?? []).map(module => [module.id, module.label]));
+  const entries = access.modules.map(id => [id, labels.get(id) ?? id]);
   $('user-settings').hidden = !access.admin;
   $('modules').replaceChildren();
   for (const [id, label] of entries) {

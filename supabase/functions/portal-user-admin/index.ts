@@ -111,11 +111,12 @@ Deno.serve(async request => {
     }
     const editing = body.action === "user-admin-update";
     const deleting = body.action === "user-admin-delete";
-    if (!editing && !deleting) return fail(404, "Operação desconhecida.");
+    const blocking = body.action === "user-admin-block";
+    if (!editing && !deleting && !blocking) return fail(404, "Operação desconhecida.");
     if (body.issuer !== "contracts" || typeof body.userId !== "string" || !uuid.test(body.userId) ||
         typeof body.revision !== "string" || !/^\d{1,18}$/.test(body.revision))
       return fail(400, "Identificação ou versão inválida.");
-    if (deleting && body.confirm !== true) return fail(400, "Confirme a exclusão.");
+    if ((deleting || blocking) && body.confirm !== true) return fail(400, "Confirme a operação.");
     if (editing && (!Array.isArray(body.modules) || body.modules.length > allowed.size ||
         body.modules.some((id: unknown) => typeof id !== "string" || !allowed.has(id))))
       return fail(400, "Lista de permissões inválida.");
@@ -127,7 +128,7 @@ Deno.serve(async request => {
     });
     if (result.error) return fail(503, "Não foi possível salvar a alteração.");
     if (result.data === "forbidden") return fail(403, "Acesso administrativo revogado.");
-    if (result.data === "protected") return fail(403, "Contas administrativas estão protegidas contra exclusão.");
+    if (result.data === "protected") return fail(403, "Contas administrativas estão protegidas contra bloqueio e exclusão.");
     if (result.data === "missing") return fail(404, "Usuário não encontrado.");
     if (result.data === "conflict") return fail(409, "A lista mudou. Consulte novamente antes de salvar.");
     if (result.data !== "ok") return fail(400, "Operação inválida.");

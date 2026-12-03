@@ -31,12 +31,13 @@ function render() {
     action.setAttribute('aria-label', 'Ações para ' + (user.name || user.email));
     action.add(new Option('Selecionar ação', ''));
     action.add(new Option('Editar permissões', 'edit'));
+    if (user.canDelete && user.active) action.add(new Option('Bloquear usuário', 'block'));
     if (user.canDelete) action.add(new Option('Excluir usuário', 'delete'));
     action.onchange = () => {
       const value = action.value;
       action.value = '';
       opener = action;
-      if (value) open(user, value === 'edit');
+      if (value) open(user, value);
     };
     row.insertCell().append(action);
   }
@@ -49,10 +50,12 @@ async function refresh() {
   render();
 }
 
-function open(user, editing) {
+function open(user, operation) {
+  const editing = operation === 'edit';
+  const blocking = operation === 'block';
   const identity = user.name || user.email;
   el('editor-back').hidden = !editing;
-  el('titulo').textContent = (editing ? 'Permissões de ' : 'Excluir ') + identity;
+  el('titulo').textContent = (editing ? 'Permissões de ' : blocking ? 'Bloquear ' : 'Excluir ') + identity;
   const content = el('conteudo');
   content.replaceChildren();
   el('erro-modal').textContent = '';
@@ -82,11 +85,11 @@ function open(user, editing) {
     }
   } else {
     const message = document.createElement('p');
-    message.textContent = 'Confirma a exclusão da conta ' + (user.email || identity) + '?';
+    message.textContent = (blocking ? 'Confirma o bloqueio da conta ' : 'Confirma a exclusão da conta ') + (user.email || identity) + '?';
     content.append(message);
   }
   const confirm = el('confirmar');
-  confirm.textContent = editing ? 'Salvar acessos' : 'Confirmar exclusão';
+  confirm.textContent = editing ? 'Salvar acessos' : blocking ? 'Confirmar bloqueio' : 'Confirmar exclusão';
   confirm.className = editing ? 'primary' : 'danger';
   el('form').onsubmit = async event => {
     event.preventDefault();
@@ -99,9 +102,9 @@ function open(user, editing) {
     const controls = [...event.currentTarget.elements];
     controls.forEach(control => { control.disabled = true; });
     try {
-      await request(editing ? 'user-admin-update' : 'user-admin-delete', payload);
+      await request(editing ? 'user-admin-update' : blocking ? 'user-admin-block' : 'user-admin-delete', payload);
       el('modal').close();
-      const success = editing ? 'Permissões salvas.' : 'Usuário excluído.';
+      const success = editing ? 'Permissões salvas.' : blocking ? 'Usuário bloqueado.' : 'Usuário excluído.';
       notify(success);
       try { await refresh(); }
       catch {

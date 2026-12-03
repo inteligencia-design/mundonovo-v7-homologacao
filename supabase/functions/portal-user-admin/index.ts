@@ -97,7 +97,7 @@ Deno.serve(async request => {
     let body;
     try { body = JSON.parse(raw); } catch { return fail(400, "Solicitação inválida."); }
     if (!body || typeof body !== "object") return fail(400, "Solicitação inválida.");
-    if (body.action === "portal-access") return json(200, access.data);
+    if (body.action === "portal-access") return json(200, { ...access.data, moduleCatalog: modules });
     if (body.action === "module-access") {
       if (!allowed.has(body.module)) return fail(404, "Módulo desconhecido.");
       return access.data.modules.includes(body.module) ? json(200, { allowed: true }) : fail(403, "Acesso ao módulo negado.");

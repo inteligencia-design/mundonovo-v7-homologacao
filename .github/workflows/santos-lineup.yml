@@ -1,0 +1,76 @@
+name: Line-up Santos (homologação)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/update_santos.py
+      - .github/workflows/santos-lineup.yml
+  schedule:
+    # America/Sao_Paulo (UTC−03): 07h58 e 12h40, inclusive fins de semana.
+    - cron: '58 10 * * *'
+    - cron: '40 15 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: santos-lineup-homologacao
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    if: github.repository == 'inteligencia-design/mundonovo-v7-homologacao' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      SANTOS_MINIMUM_METHANOL_TONNES: ${{ vars.SANTOS_MINIMUM_METHANOL_TONNES }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install beautifulsoup4
+      - name: Coletar e registrar o resultado
+        id: collect
+        continue-on-error: true
+        shell: bash
+        run: |
+          args=()
+          if [[ -n "$SANTOS_MINIMUM_METHANOL_TONNES" ]]; then
+            args+=(--minimum-methanol-tonnes "$SANTOS_MINIMUM_METHANOL_TONNES")
+          fi
+          status=0
+          python scripts/update_santos.py "${args[@]}" || status=$?
+          python - "$status" <<'PY'
+          import json
+          import sys
+          from datetime import datetime, timezone
+          from pathlib import Path
+
+          path = Path("banners-20261202/data/santos/attempt.json")
+          path.parent.mkdir(parents=True, exist_ok=True)
+          path.write_text(json.dumps({"updated_at": datetime.now(timezone.utc).isoformat(),
+                                      "ok": sys.argv[1] == "0"}) + "\n", encoding="utf-8")
+          PY
+          exit "$status"
+      - name: Publicar dados da APS na homologação
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add banners-20261202/data/santos
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Atualiza Line-up Porto de Santos na homologação'
+          for attempt in 1 2 3; do
+            if ! git pull --rebase origin main; then
+              git rebase --abort
+              exit 1
+            fi
+            if git push origin HEAD:main; then exit 0; fi
+            sleep "$((attempt * 5))"
+          done
+          exit 1
+      - name: Sinalizar falha de coleta
+        if: steps.collect.outcome == 'failure'
+        run: exit 1

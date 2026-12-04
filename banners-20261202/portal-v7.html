@@ -202,6 +202,10 @@ document.querySelector('#logout').onclick=async()=>{try{await logoutAll();locati
  }
 
  if(screen==='shipping'){
+  const portSelector=doc.createElement('script');
+  portSelector.type='module';
+  portSelector.src=new URL('assets/js/shipping-ports.js',base).href;
+  doc.body.append(portSelector);
   const script=[...doc.querySelectorAll('script:not([src])')].find(el=>el.textContent.includes("fetch('data/cattalini/current.json'"));
   if(!script)throw Error('Painel marítimo incompatível');
   const source=script.textContent;

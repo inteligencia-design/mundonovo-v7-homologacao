@@ -71,7 +71,9 @@ def row(kind, url, ship, product, terminal, **fields):
     return {
         "ship": ship, "product": product, "category": commodity(product),
         "terminal": terminal, "operator": operator, "status": status,
-        "sources": [{"url": url, "status": status, "terminal": terminal, "product": product}],
+        "sources": [{"url": url, "status": status, "terminal": terminal, "product": product,
+                     **{key: fields[key] for key in ("eta", "etb", "ets", "arrival", "event")
+                        if fields.get(key)}}],
         **fields,
     }
 
@@ -106,7 +108,7 @@ def parse(html, kind, url):
                     operation = parts[7][index] if index < len(parts[7]) else ""
                     rows.append(row(kind, url, parts[0][0], product, terminal,
                                     imo=imo.lstrip("0"), duv=values[11] if expected else "",
-                                    voyage=values[10], eta=date(values[4]) if expected else "",
+                                    voyage=values[10], agency=values[6], eta=date(values[4]) if expected else "",
                                     arrival=date(values[4]) if not expected else "",
                                     operation={"EMB": "Embarque", "DESC": "Descarga"}.get(operation, ""),
                                     quantity=quantity, unit="t" if quantity is not None else "",
@@ -167,6 +169,10 @@ def reconcile(feeds, today):
             if item["terminal"]:
                 match["terminal"] = item["terminal"]
         match["operator"] = item["operator"] or match["operator"]
+    for item in rows:
+        if item["status"] in {"Esperado", "Atracação programada"}:
+            planned = item.get("etb") or item.get("eta")
+            item["needs_review"] = bool(planned and planned[:10] < today)
     return sorted(
         (item for item in rows if item.get("bulk_liquid") or item["category"] != "Outros granéis líquidos"),
         key=lambda item: (item.get("eta") or item.get("arrival") or item.get("etb") or "9999", item["ship"]),
@@ -195,7 +201,10 @@ def main():
     if not feeds["esperados"]:
         raise ValueError("APS não retornou a tabela de cargas esperadas; coleta anterior preservada")
     rows = reconcile(feeds, now.date().isoformat())
+    schedule_dates = sorted({(item["etb"] or item["ets"])[:10] for item in feeds["programados"]
+                             if item["etb"] or item["ets"]})
     payload = {"updated_at": now.isoformat(), "rows": rows, "minimum_methanol_tonnes": args.minimum_methanol_tonnes,
+               "last_schedule_date": schedule_dates[-1] if schedule_dates else None,
                "source_counts": {name: len(items) for name, items in feeds.items()}}
     args.output.parent.mkdir(parents=True, exist_ok=True)
     temporary = args.output.with_suffix(".tmp")

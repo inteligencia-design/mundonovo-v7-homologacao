@@ -10,8 +10,6 @@ const stampFormat = new Intl.DateTimeFormat(locale, { timeZone: brasilia, dateSt
 const numberFormat = new Intl.NumberFormat(locale, { maximumFractionDigits: 3 });
 const shortDate = new Intl.DateTimeFormat(locale, { timeZone: 'UTC', dateStyle: 'short' });
 const shortTime = new Intl.DateTimeFormat(locale, { timeZone: 'UTC', dateStyle: 'short', timeStyle: 'short' });
-const columns = ['Navio', 'Mercadoria', 'Quantidade', 'Operação', 'Terminal / berço', 'Operador',
-  'Status', 'Chegada (ETA)', 'Atracação', 'Saída', 'Fontes'];
 const sourceLabels = {
   'navios-esperados-carga': 'Esperados', 'navios-fundeados': 'Fundeados',
   'atracacoes-programadas': 'Programação', 'atracados-porto-terminais': 'Atracados',
@@ -72,11 +70,15 @@ style.textContent = `
   #mn-port-switcher :focus-visible,#mn-santos :focus-visible { outline:2px solid #d4af37; outline-offset:2px }
   #mn-port-switcher .mn-port-options { display:flex; flex-wrap:wrap; gap:8px; padding:6px }
   #mn-santos label { display:inline-flex; align-items:center; flex-wrap:wrap; gap:8px; margin:0 12px 8px 0 }
-  #mn-santos .mn-santos-table { overflow:auto; max-width:100% }
-  #mn-santos table { border-collapse:collapse; color:inherit; width:100%; font-variant-numeric:tabular-nums }
-  #mn-santos tr { content-visibility:auto }
-  #mn-santos th,#mn-santos td { padding:8px; text-align:left; border-bottom:1px solid #514523; min-width:6rem }
-  #mn-santos td:nth-child(3) { text-align:right }
+  #mn-santos .mn-scale { border-top:1px solid #514523; padding:8px 0; font-variant-numeric:tabular-nums }
+  #mn-santos .mn-scale summary { cursor:pointer; padding:4px; overflow-wrap:anywhere }
+  #mn-santos .mn-scale-grid { display:inline-grid; vertical-align:top; width:calc(100% - 26px);
+    grid-template-columns:repeat(auto-fit,minmax(min(100%,146px),1fr)); gap:6px 12px }
+  #mn-santos .mn-scale-grid small,#mn-santos dt { display:block; color:#e0c773 }
+  #mn-santos dl { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));
+    gap:10px; margin:12px 20px }
+  #mn-santos dd { margin:0; overflow-wrap:anywhere }
+  #mn-santos .mn-source-list { margin:8px 20px; overflow-wrap:anywhere }
   #mn-santos a { color:#f5d773 }
   #mn-santos[hidden] { display:none!important }
 `;
@@ -118,15 +120,16 @@ for (const [label, control, id] of [
   label.firstChild.replaceWith(caption);
   control.setAttribute('aria-labelledby', caption.id);
 }
-const tableBox = node('div', '', panel);
-tableBox.className = 'mn-santos-table';
-tableBox.tabIndex = 0;
-tableBox.setAttribute('role', 'region');
-tableBox.setAttribute('aria-label', 'Programação dos navios');
-const table = node('table', '', tableBox);
-const header = node('tr', '', node('thead', '', table));
-for (const column of columns) node('th', column, header).scope = 'col';
-const body = node('tbody', '', table);
+const operation = node('select', '', node('label', 'Operação', filters));
+operation.setAttribute('aria-label', 'Operação');
+for (const value of ['', 'Descarga', 'Embarque']) operation.add(new Option(value || 'Todas', value));
+const status = node('select', '', node('label', 'Status', filters));
+status.setAttribute('aria-label', 'Status');
+for (const value of ['', 'Esperado', 'Fundeado', 'Atracação programada', 'Atracado']) {
+  status.add(new Option(value || 'Todos', value));
+}
+const body = node('div', '', panel);
+body.setAttribute('aria-label', 'Programação dos navios');
 const empty = node('p', '', panel);
 empty.setAttribute('role', 'status');
 for (const [value, label] of [
@@ -144,7 +147,6 @@ let unavailable = false;
 
 function render() {
   body.replaceChildren();
-  tableBox.hidden = true;
   empty.textContent = '';
   if (!snapshot) {
     stamp.textContent = loading ? 'Consultando a programação…' : 'Programação indisponível. Tente reabrir Porto de Santos.';
@@ -154,46 +156,88 @@ function render() {
   const stale = time < collectDeadline(Date.now()) || attempt?.ok === false && Date.parse(attempt.updated_at) > time;
   stamp.textContent = 'Última coleta: ' + stampFormat.format(time) + ' (Brasília)' +
     (stale ? ' · Atualização atrasada' : '') + (unavailable ? ' · Falha na consulta' : '');
+  const today = new Intl.DateTimeFormat('sv-SE', { timeZone: brasilia, dateStyle: 'short' }).format(Date.now());
+  if (snapshot.last_schedule_date && snapshot.last_schedule_date < today) {
+    stamp.textContent += ' · A APS exibe programação de atracação até ' +
+      localDate(snapshot.last_schedule_date) + '. As janelas atuais aguardam confirmação.';
+  }
+  const needsReview = item => ['Esperado', 'Atracação programada'].includes(item.status) &&
+    Boolean((item.etb || item.eta) && (item.etb || item.eta).slice(0, 10) < today);
   const rows = snapshot.rows.filter(item => {
     if (product.value && product.value !== item.category) return false;
+    if (operation.value && operation.value !== item.operation) return false;
+    if (status.value && status.value !== item.status) return false;
     if (operator.value === 'vopak') return item.operator === 'Vopak confirmada';
     return operator.value !== 'alamoa' || /AL[AE]MOA|\bALA\.|VOPAK/i.test(item.terminal);
-  });
+  }).sort((a, b) => Number(needsReview(a)) - Number(needsReview(b)));
   if (!rows.length) {
     empty.textContent = 'Nenhuma carga identificada nesta atualização';
     return;
   }
   const fragment = document.createDocumentFragment();
   for (const item of rows) {
-    const line = node('tr', '', fragment);
+    const line = node('details', '', fragment);
+    line.className = 'mn-scale';
+    const summary = node('summary', '', line);
+    const grid = node('span', '', summary);
+    grid.className = 'mn-scale-grid';
     const generic = item.category === 'Produto a confirmar';
     const large = item.category === 'Metanol' && item.operation === 'Descarga' && item.unit === 't' &&
       snapshot.minimum_methanol_tonnes > 0 && item.quantity >= snapshot.minimum_methanol_tonnes;
     const quantity = Number.isFinite(item.quantity) ? numberFormat.format(item.quantity) + ' ' + item.unit : notReported;
     const terminal = item.operator || (/AL[AE]MOA|\bALA\./i.test(item.terminal) ? 'Operador a confirmar' : notReported);
-    const values = [item.ship, generic ? 'Granel líquido não especificado · Produto a confirmar' : item.product,
-      quantity + (large ? ' · Carga grande' : ''), item.operation, item.terminal, terminal, item.status,
-      localDate(item.eta), localDate(item.etb), localDate(item.ets)];
-    for (const value of values) node('td', value || notReported, line);
-    const sources = node('td', '', line);
-    if (generic) sources.append(node('div', 'APS: ' + item.product));
+    const values = [
+      ['Navio', item.ship], ['Mercadoria', generic ? 'Produto a confirmar' : item.product],
+      ['Quantidade / operação', [quantity, item.operation, large && 'Carga grande'].filter(Boolean).join(' · ')],
+      ['Terminal / berço', item.terminal], ['Status', item.status + (needsReview(item) ? ' · Revisar previsão' : '')],
+      ['ETA · chegada prevista', localDate(item.eta)], ['ETB · janela de atracação', localDate(item.etb)],
+    ];
+    for (const [label, value] of values) {
+      const field = node('span', '', grid);
+      node('small', label, field);
+      node('span', value || notReported, field);
+    }
+    const detailList = node('dl', '', line);
+    for (const [label, value] of [
+      ['Mercadoria declarada', item.product], ['Operador', terminal], ['Agência marítima', item.agency],
+      ['IMO', item.imo], ['DUV', item.duv], ['Viagem', item.voyage],
+      ['ATA · chegada informada no fundeio', localDate(item.arrival)],
+      ['ATB · atracação efetiva', localDate(item.atb)], ['ETS · janela de saída', localDate(item.ets)],
+      ['ATD · saída efetiva', localDate(item.atd)], ['NOR · aviso de prontidão', item.nor],
+      ['Início da descarga', localDate(item.unloading_start)], ['Término da descarga', localDate(item.unloading_end)],
+      ['Liberação para retirada', localDate(item.release_eta)],
+    ]) {
+      const field = node('div', '', detailList);
+      node('dt', label, field);
+      node('dd', value || notReported, field);
+    }
+    const sources = node('div', '', line);
+    sources.className = 'mn-source-list';
+    node('strong', 'Fontes consultadas', sources);
     const used = new Set();
     for (const source of item.sources) {
       const url = new URL(source.url);
       if (url.origin !== 'https://www.portodesantos.com.br') continue;
-      if (used.has(url.href)) continue;
-      used.add(url.href);
+      const key = JSON.stringify(source);
+      if (used.has(key)) continue;
+      used.add(key);
       const label = sourceLabels[url.pathname.split('/').filter(Boolean).at(-1)];
       const detail = node('div', '', sources);
       const link = node('a', label || 'APS', detail);
       link.href = url.href;
       link.target = '_blank';
       link.rel = 'noopener noreferrer';
-      if (source.terminal && source.terminal !== item.terminal) detail.append(' · ' + source.terminal);
+      const observations = [
+        source.terminal, source.status, source.event,
+        source.eta && 'ETA ' + localDate(source.eta),
+        source.arrival && 'Chegada informada ' + localDate(source.arrival),
+        source.etb && 'ETB ' + localDate(source.etb),
+        source.ets && 'ETS ' + localDate(source.ets),
+      ].filter(Boolean);
+      if (observations.length) detail.append(' · ' + observations.join(' · '));
     }
   }
   body.replaceChildren(fragment);
-  tableBox.hidden = false;
 }
 
 async function refresh() {

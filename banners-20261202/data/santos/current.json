@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T16:58:11.218264-03:00",
+  "updated_at": "2026-12-05T16:00:45.556123-03:00",
   "rows": [
     {
       "ship": "HOEGH GIANT",
@@ -462,40 +462,6 @@
       "needs_review": true
     },
     {
-      "ship": "LILA IZMIT",
-      "product": "GRAN.LIQUIDO NAO ESPECIF",
-      "category": "Produto a confirmar",
-      "terminal": "ALAMOA",
-      "operator": "",
-      "status": "Fundeado",
-      "sources": [
-        {
-          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
-          "status": "Esperado",
-          "terminal": "ALAMOA",
-          "product": "GRAN.LIQUIDO NAO ESPECIF",
-          "eta": "2026-11-29T18:12"
-        },
-        {
-          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-fundeados/",
-          "status": "Fundeado",
-          "terminal": "ALAMOA",
-          "product": "GRAN.LIQUIDO NAO ESPECIF",
-          "arrival": "2026-11-29T18:12"
-        }
-      ],
-      "imo": "9363819",
-      "duv": "564002026",
-      "voyage": "5474-4 2026",
-      "agency": "ROCHAMAR AGENCIA MARITIMA S/A",
-      "eta": "2026-11-29T18:12",
-      "arrival": "2026-11-29T18:12",
-      "operation": "Embarque",
-      "quantity": 8000.0,
-      "unit": "t",
-      "bulk_liquid": true
-    },
-    {
       "ship": "VORIAS",
       "product": "OLEO DIESEL",
       "category": "Outros granéis líquidos",
@@ -560,40 +526,6 @@
       "arrival": "2026-12-01T14:00",
       "operation": "Descarga",
       "quantity": 19000.0,
-      "unit": "t",
-      "bulk_liquid": true
-    },
-    {
-      "ship": "MOYRA",
-      "product": "GRAN.LIQUIDO NAO ESPECIF",
-      "category": "Produto a confirmar",
-      "terminal": "DOW",
-      "operator": "",
-      "status": "Fundeado",
-      "sources": [
-        {
-          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
-          "status": "Esperado",
-          "terminal": "DOW",
-          "product": "GRAN.LIQUIDO NAO ESPECIF",
-          "eta": "2026-12-01T17:00"
-        },
-        {
-          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-fundeados/",
-          "status": "Fundeado",
-          "terminal": "DOW",
-          "product": "GRAN.LIQUIDO NAO ESPECIF",
-          "arrival": "2026-12-01T17:00"
-        }
-      ],
-      "imo": "9271999",
-      "duv": "562402026",
-      "voyage": "5403-0 2026",
-      "agency": "AGENCIA MARITIMA GRANEL LTDA.",
-      "eta": "2026-12-01T17:00",
-      "arrival": "2026-12-01T17:00",
-      "operation": "Descarga",
-      "quantity": 14110.0,
       "unit": "t",
       "bulk_liquid": true
     },
@@ -807,24 +739,58 @@
       "category": "Produto a confirmar",
       "terminal": "ALA.-I.B.",
       "operator": "",
-      "status": "Esperado",
+      "status": "Fundeado",
       "sources": [
         {
           "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
           "status": "Esperado",
           "terminal": "ALA.-I.B.",
           "product": "GRAN.LIQUIDO NAO ESPECIF",
-          "eta": "2026-12-05"
+          "eta": "2026-12-05T10:24"
+        },
+        {
+          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-fundeados/",
+          "status": "Fundeado",
+          "terminal": "ALA.-I.B.",
+          "product": "GRAN.LIQUIDO NAO ESPECIF",
+          "arrival": "2026-12-05T10:24"
         }
       ],
       "imo": "1086702",
       "duv": "574662026",
       "voyage": "5510-- 2026",
       "agency": "ROCHAMAR AGENCIA MARITIMA S/A",
-      "eta": "2026-12-05",
-      "arrival": "",
+      "eta": "2026-12-05T10:24",
+      "arrival": "2026-12-05T10:24",
       "operation": "Descarga",
       "quantity": 2208.0,
+      "unit": "t",
+      "bulk_liquid": true
+    },
+    {
+      "ship": "ORANGE OCEAN",
+      "product": "SUCOS CITRICOS A GRANEL",
+      "category": "Outros granéis líquidos",
+      "terminal": "CUTRALE",
+      "operator": "",
+      "status": "Esperado",
+      "sources": [
+        {
+          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
+          "status": "Esperado",
+          "terminal": "CUTRALE",
+          "product": "SUCOS CITRICOS A GRANEL",
+          "eta": "2026-12-06"
+        }
+      ],
+      "imo": "9675391",
+      "duv": "534652026",
+      "voyage": "5580-9 2026",
+      "agency": "LACHMANN AGENCIA MARITIMA LTDA",
+      "eta": "2026-12-06",
+      "arrival": "",
+      "operation": "Embarque",
+      "quantity": 16800.0,
       "unit": "t",
       "bulk_liquid": true,
       "needs_review": false
@@ -1026,6 +992,34 @@
       "needs_review": false
     },
     {
+      "ship": "DAT VENUS",
+      "product": "OLEO DIESEL",
+      "category": "Outros granéis líquidos",
+      "terminal": "ILHA",
+      "operator": "",
+      "status": "Esperado",
+      "sources": [
+        {
+          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
+          "status": "Esperado",
+          "terminal": "ILHA",
+          "product": "OLEO DIESEL",
+          "eta": "2026-12-10T13:00"
+        }
+      ],
+      "imo": "9948293",
+      "duv": "577872026",
+      "voyage": "5577-8 2026",
+      "agency": "NORTH STAR SUDESTE SERVICOS MARITIMOS LTDA-EPP",
+      "eta": "2026-12-10T13:00",
+      "arrival": "",
+      "operation": "Descarga",
+      "quantity": 42795.0,
+      "unit": "t",
+      "bulk_liquid": true,
+      "needs_review": false
+    },
+    {
       "ship": "YARA FREYA",
       "product": "GRAN.LIQUIDO NAO ESPECIF",
       "category": "Produto a confirmar",
@@ -1141,8 +1135,8 @@
   "minimum_methanol_tonnes": null,
   "last_schedule_date": "2026-11-05",
   "source_counts": {
-    "esperados": 429,
-    "fundeados": 101,
+    "esperados": 404,
+    "fundeados": 104,
     "programados": 62,
     "atracados": 3
   }

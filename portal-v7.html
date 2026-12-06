@@ -17,6 +17,9 @@ document.querySelector('#logout').onclick=async()=>{try{const r=await api('logou
  if(!token){login();return}
  const returning=sessionStorage.getItem('mn.v7.return');sessionStorage.removeItem('mn.v7.return');
  if(!q.has('page')&&returning&&returning!=='home'&&all.includes(returning)){location.replace('?page='+returning);return}
+ if(screen==='home'&&!q.has('cadastro')&&!q.has('recuperar')){
+  location.replace('inicio-homologacao.html'+location.search+location.hash);return;
+ }
  if(screen==='portfolio'){
   const validation=await api('validate');
   if(validation.status===401){if(localStorage.getItem(key)===token)localStorage.removeItem(key);login();return}

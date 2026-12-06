@@ -1,6 +1,11 @@
 {
   "source": "youtube_api",
   "channel": "UCqfm5IQhpMlfeAWMmVL_uNg",
-  "status": "configuration_required",
-  "videos": []
+  "videos": [
+    {
+      "id": "Unsp9erpAQM",
+      "started_at": "2026-12-06T09:49:36Z"
+    }
+  ],
+  "checked_at": "2026-12-06T23:44:48.849834+00:00"
 }

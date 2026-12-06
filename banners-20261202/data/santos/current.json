@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T19:28:09.953375-03:00",
+  "updated_at": "2026-12-06T15:58:50.152505-03:00",
   "rows": [
     {
       "ship": "HOEGH GIANT",
@@ -95,62 +95,6 @@
       "quantity": 65000.0,
       "unit": "t",
       "bulk_liquid": true,
-      "needs_review": true
-    },
-    {
-      "ship": "BOW FORTUNE",
-      "product": "GRAN.LIQUIDO NAO ESPECIF",
-      "category": "Produto a confirmar",
-      "terminal": "ALA.-I.B.-DOW",
-      "operator": "",
-      "status": "Esperado",
-      "sources": [
-        {
-          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
-          "status": "Esperado",
-          "terminal": "ALA.-I.B.-DOW",
-          "product": "GRAN.LIQUIDO NAO ESPECIF",
-          "eta": "2026-11-08"
-        }
-      ],
-      "imo": "9168635",
-      "duv": "557822026",
-      "voyage": "5504-- 2026",
-      "agency": "AGENCIA MARITIMA GRANEL LTDA.",
-      "eta": "2026-11-08",
-      "arrival": "",
-      "operation": "Embarque",
-      "quantity": 1800.0,
-      "unit": "t",
-      "bulk_liquid": false,
-      "needs_review": true
-    },
-    {
-      "ship": "BOW FORTUNE",
-      "product": "GRAN.LIQUIDO NAO ESPECIF",
-      "category": "Produto a confirmar",
-      "terminal": "ALA.-I.B.-DOW",
-      "operator": "",
-      "status": "Esperado",
-      "sources": [
-        {
-          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
-          "status": "Esperado",
-          "terminal": "ALA.-I.B.-DOW",
-          "product": "GRAN.LIQUIDO NAO ESPECIF",
-          "eta": "2026-11-08"
-        }
-      ],
-      "imo": "9168635",
-      "duv": "557822026",
-      "voyage": "5504-- 2026",
-      "agency": "AGENCIA MARITIMA GRANEL LTDA.",
-      "eta": "2026-11-08",
-      "arrival": "",
-      "operation": "Descarga",
-      "quantity": 16795.0,
-      "unit": "t",
-      "bulk_liquid": false,
       "needs_review": true
     },
     {
@@ -824,6 +768,74 @@
       "needs_review": false
     },
     {
+      "ship": "BOW FORTUNE",
+      "product": "GRAN.LIQUIDO NAO ESPECIF",
+      "category": "Produto a confirmar",
+      "terminal": "ALA.-I.B.-DOW",
+      "operator": "",
+      "status": "Fundeado",
+      "sources": [
+        {
+          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
+          "status": "Esperado",
+          "terminal": "ALA.-I.B.-DOW",
+          "product": "GRAN.LIQUIDO NAO ESPECIF",
+          "eta": "2026-12-06T18:00"
+        },
+        {
+          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-fundeados/",
+          "status": "Fundeado",
+          "terminal": "ALA.-I.B.-DOW",
+          "product": "GRAN.LIQUIDO NAO ESPECIF",
+          "arrival": "2026-12-06T18:00"
+        }
+      ],
+      "imo": "9168635",
+      "duv": "557822026",
+      "voyage": "5504-- 2026",
+      "agency": "AGENCIA MARITIMA GRANEL LTDA.",
+      "eta": "2026-12-06T18:00",
+      "arrival": "2026-12-06T18:00",
+      "operation": "Embarque",
+      "quantity": 1800.0,
+      "unit": "t",
+      "bulk_liquid": false
+    },
+    {
+      "ship": "BOW FORTUNE",
+      "product": "GRAN.LIQUIDO NAO ESPECIF",
+      "category": "Produto a confirmar",
+      "terminal": "ALA.-I.B.-DOW",
+      "operator": "",
+      "status": "Fundeado",
+      "sources": [
+        {
+          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
+          "status": "Esperado",
+          "terminal": "ALA.-I.B.-DOW",
+          "product": "GRAN.LIQUIDO NAO ESPECIF",
+          "eta": "2026-12-06T18:00"
+        },
+        {
+          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-fundeados/",
+          "status": "Fundeado",
+          "terminal": "ALA.-I.B.-DOW",
+          "product": "GRAN.LIQUIDO NAO ESPECIF",
+          "arrival": "2026-12-06T18:00"
+        }
+      ],
+      "imo": "9168635",
+      "duv": "557822026",
+      "voyage": "5504-- 2026",
+      "agency": "AGENCIA MARITIMA GRANEL LTDA.",
+      "eta": "2026-12-06T18:00",
+      "arrival": "2026-12-06T18:00",
+      "operation": "Descarga",
+      "quantity": 16795.0,
+      "unit": "t",
+      "bulk_liquid": false
+    },
+    {
       "ship": "YANGON",
       "product": "SODA CAUSTICA",
       "category": "Outros granéis líquidos",
@@ -959,6 +971,34 @@
       "arrival": "",
       "operation": "Descarga",
       "quantity": 36699.0,
+      "unit": "t",
+      "bulk_liquid": true,
+      "needs_review": false
+    },
+    {
+      "ship": "MERSEY",
+      "product": "OLEO DIESEL",
+      "category": "Outros granéis líquidos",
+      "terminal": "ALAMOA",
+      "operator": "",
+      "status": "Esperado",
+      "sources": [
+        {
+          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
+          "status": "Esperado",
+          "terminal": "ALAMOA",
+          "product": "OLEO DIESEL",
+          "eta": "2026-12-09"
+        }
+      ],
+      "imo": "9865752",
+      "duv": "582002026",
+      "voyage": "5582-1 2026",
+      "agency": "CONE SUL AGENCIA DE NAVEGAÇÃO S/C LTDA.",
+      "eta": "2026-12-09",
+      "arrival": "",
+      "operation": "Embarque",
+      "quantity": 45000.0,
       "unit": "t",
       "bulk_liquid": true,
       "needs_review": false
@@ -1135,8 +1175,8 @@
   "minimum_methanol_tonnes": null,
   "last_schedule_date": "2026-11-05",
   "source_counts": {
-    "esperados": 404,
-    "fundeados": 98,
+    "esperados": 395,
+    "fundeados": 112,
     "programados": 62,
     "atracados": 3
   }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T15:58:50.152505-03:00",
+  "updated_at": "2026-12-06T19:29:02.569342-03:00",
   "rows": [
     {
       "ship": "HOEGH GIANT",
@@ -1175,8 +1175,8 @@
   "minimum_methanol_tonnes": null,
   "last_schedule_date": "2026-11-05",
   "source_counts": {
-    "esperados": 395,
-    "fundeados": 112,
+    "esperados": 392,
+    "fundeados": 105,
     "programados": 62,
     "atracados": 3
   }

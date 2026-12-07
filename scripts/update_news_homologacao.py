@@ -388,14 +388,14 @@ def publisher_articles(source, domain, feed_url):
   url=(node.findtext("link") or "").strip()
   host=news_host(url)
   pub=parse_date(node.findtext("pubDate"))
-  title=headline_key(node.findtext("title") or "")
+  headline=(node.findtext("title") or "").strip()
+  title=headline_key(headline)
   if pub and len(title.split())>=4 and url.startswith("https://") and (host==domain or host.endswith("."+domain)) and urllib.parse.urlsplit(url).path.strip("/"):
-   results.setdefault((source,title),set()).add((url,pub))
+   results.setdefault((source,title),set()).add((url,pub,headline))
  return results
 
-def publisher_index(items):
- sources={item.get("source","").casefold() for item in items}
- relevant=[(name,*feed) for name,feed in PUBLISHER_FEEDS.items() if name in sources]
+def publisher_index():
+ relevant=[(name,*feed) for name,feed in PUBLISHER_FEEDS.items()]
  with ThreadPoolExecutor(max_workers=4) as pool:
   tasks=[pool.submit(publisher_articles,*entry) for entry in relevant]
   return {key:value for task in tasks for key,value in task.result().items()}
@@ -412,7 +412,7 @@ def apply_news_link(item, sources, articles):
  if domain and domain!="news.google.com":
   item["publisher_url"]=publisher
  published=dt.datetime.fromisoformat(item["published_at"])
- matches={url for url,date in articles.get((source.casefold(),headline_key(title)),())
+ matches={url for url,date,_ in articles.get((source.casefold(),headline_key(title)),())
           if abs((date-published).total_seconds())<=36*3600}
  direct=VERIFIED_ARTICLES.get(item["id"]) or (item["url"] if item.get("link_kind")=="article" else None)
  if not direct and len(matches)==1:
@@ -420,11 +420,32 @@ def apply_news_link(item, sources, articles):
  if direct:
   item.update(url=direct,link_kind="article",verification="Link direto conferido na fonte. Texto integral não verificado pelo portal.")
   return
- headline=" ".join(re.findall(r"\S+",title)[:20]).strip('"')
- site=(" site:"+domain) if domain and domain not in ("news.google.com","facebook.com","www.facebook.com") else ""
- query=urllib.parse.urlencode({"q":'"'+headline+'"'+(site or " "+source)})
- item.update(url="https://www.bing.com/search?"+query,link_kind="headline_search",
-             verification="Link direto não confirmado. O botão busca esta manchete no veículo.")
+
+def is_article_link(item):
+ url=item.get("url","")
+ host=news_host(url)
+ return bool(url.startswith("https://") and host not in ("","news.google.com","bing.com","www.bing.com","google.com","www.google.com")
+             and item.get("link_kind") not in ("publisher_site","headline_search")
+             and urllib.parse.urlsplit(url).path.strip("/"))
+
+def direct_feed_items(articles):
+ source_names={"agência brasil":"Agência Brasil","cnn brasil":"CNN Brasil","repórter maceió":"Repórter Maceió","valor econômico":"Valor Econômico"}
+ categories=("Óleo de palma","Soja","Biodiesel","Petróleo","Câmbio","Economia Brasileira","Logística","Comércio exterior","Mercado Financeiro Global")
+ for (source,_), matches in articles.items():
+  for url,pub,title in matches:
+   if not NOW-dt.timedelta(days=30)<=pub<=NOW+dt.timedelta(minutes=10):
+    continue
+   category=next((name for name in categories if re.search(MARKET_TERMS[name],title,re.IGNORECASE)),None)
+   if category is None:
+    continue
+   key=hashlib.sha256(("publisher|"+url).encode()).hexdigest()[:18]
+   yield {"id":key,"title_original":title,"title_pt":title,"summary_pt":None,"summary_original":None,
+          "source":source_names[source],"url":url,"link_kind":"article","published_at":pub.isoformat(),
+          "collected_at":NOW.isoformat(),"regions":["Brasil"] if category=="Economia Brasileira" else ["Global"],
+          "category":category,"commodities":[category] if category in ("Óleo de palma","Soja","Petróleo") else [],
+          "impact":"Baixo","impact_reason":"Monitoramento informativo; impacto econômico não confirmado",
+          "context_confirmed":None,"commercial_analysis":None,"verification":"Link publicado diretamente no RSS do veículo.",
+          "language":"pt","source_type":"RSS do veículo"}
 
 def main():
  items={};errors=[];publisher_urls={}
@@ -498,6 +519,16 @@ def main():
    if article["id"] in items and items[article["id"]]["category"]=="Economia Brasileira" and items[article["id"]].get("source_type")!="Fonte oficial direta":
     items[article["id"]]=dict(article,category="Economia Brasileira",regions=list(dict.fromkeys(["Brasil",*article.get("regions",[])])))
    else:items.setdefault(article["id"],article)
+ direct_articles=publisher_index()
+ for key,article in list(items.items()):
+  apply_news_link(article,publisher_urls,direct_articles)
+  if not is_article_link(article):
+   del items[key]
+ existing_urls={article["url"].rstrip("/") for article in items.values()}
+ for entry in direct_feed_items(direct_articles):
+  if entry["url"].rstrip("/") not in existing_urls:
+   items[entry["id"]]=entry
+   existing_urls.add(entry["url"].rstrip("/"))
  ranked=sorted(deduplicate_news(items.values()),key=lambda article:article["published_at"],reverse=True)
  reserved={}
  for source, *_ in OFFICIAL:
@@ -519,10 +550,8 @@ def main():
   if len(reserved)>=200:break
   reserved.setdefault(article["id"],article)
  ordered=sorted(reserved.values(),key=lambda article:article["published_at"],reverse=True)
- direct_articles=publisher_index(ordered)
- for article in ordered:apply_news_link(article,publisher_urls,direct_articles)
  if not ordered:
-  if OUT.exists():print("Nenhuma notícia nova; preservando último arquivo válido.");return
+  raise RuntimeError("Nenhuma notícia com link direto disponível; mantendo a última publicação.")
   raise RuntimeError("Nenhum RSS acessível com notícias verificáveis: "+"; ".join(errors))
  api_key=os.environ.get("PIXABAY_API_KEY", "").strip()
  image_dir=ROOT/"data"/"news-images"
@@ -649,7 +678,7 @@ def main():
     if failures>=5: failures=0; break
  print("Pixabay: downloads tentados",attempts,"notícias com imagens",count,"de",len(ordered))
  translate_titles(ordered)
- payload={"updated_at_utc":NOW.isoformat(),"feed":"Google News RSS e fontes oficiais diretas","collection_metrics":metrics,"limitations":"Manchetes traduzidas automaticamente quando disponível; original preservado; resumo e análise não gerados sem acesso ao texto. Classificação heurística, não avaliação factual do impacto.","errors":errors,"news":ordered}
+ payload={"updated_at_utc":NOW.isoformat(),"feed":"Editores e fontes oficiais com links diretos; descoberta via Google News RSS","collection_metrics":metrics,"limitations":"Manchetes traduzidas automaticamente quando disponível; original preservado; resumo e análise não gerados sem acesso ao texto. Classificação heurística, não avaliação factual do impacto.","errors":errors,"news":ordered}
  OUT.parent.mkdir(exist_ok=True)
  print("Métricas da coleta:", json.dumps(metrics, ensure_ascii=False))
  OUT.write_text(json.dumps(payload,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")

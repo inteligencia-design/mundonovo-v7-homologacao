@@ -132,8 +132,10 @@ def main():
     username = os.environ.get("IMAP_USERNAME", "")
     password = os.environ.get("IMAP_PASSWORD", "")
     authserv = os.environ.get("IMAP_AUTHSERV_ID", "")
-    if not username or not password or not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9.-]*", authserv):
-        parser.error("Provide IMAP_USERNAME, IMAP_PASSWORD and the trusted IMAP_AUTHSERV_ID")
+    if not username or not password:
+        parser.error("Configure IMAP_USERNAME e IMAP_PASSWORD no ambiente de homologação.")
+    if authserv and not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9.-]*", authserv):
+        parser.error("IMAP_AUTHSERV_ID inválido. Use somente o identificador confirmado pela TI.")
     if username.strip().casefold() == "igorregulatorio@mundonovotrading.com.br":
         parser.error("This collector requires a dedicated homologation mailbox")
 
@@ -141,12 +143,16 @@ def main():
     tls = ssl.create_default_context()
     tls.minimum_version = ssl.TLSVersion.TLSv1_2
     try:
-        with closing(sqlite3.connect(args.db)) as db:
-            db.execute("PRAGMA foreign_keys=ON")
-            with imaplib.IMAP4_SSL(MAIL_HOST, 993, ssl_context=tls, timeout=20) as client:
-                client.login(username, password)
-                source = json.dumps([MAIL_HOST, username, "INBOX"])
-                print(json.dumps(collect(client, db, source, "INBOX", authserv), sort_keys=True))
+        with imaplib.IMAP4_SSL(MAIL_HOST, 993, ssl_context=tls, timeout=20) as client:
+            client.login(username, password)
+            if authserv:
+                with closing(sqlite3.connect(args.db)) as db:
+                    db.execute("PRAGMA foreign_keys=ON")
+                    source = json.dumps([MAIL_HOST, username, "INBOX"])
+                    print(json.dumps(collect(client, db, source, "INBOX", authserv), sort_keys=True))
+            else:
+                response_ok(client.select("INBOX", readonly=True))
+                print("IMAP: login e abertura somente leitura confirmados. Coleta desativada: falta IMAP_AUTHSERV_ID.")
     except (OSError, imaplib.IMAP4.error, sqlite3.Error, ValueError) as error:
         print(f"Falha na coleta IMAP ({type(error).__name__}).", file=sys.stderr)
         return 1

@@ -82,9 +82,10 @@ def fetch_literal(client, uid, query):
     return int(size[1]), parts[0][1]
 
 
-def collect(client, db, source, folder, authserv):
+def collect(client, db, source, folder, authserv, *, mailbox_open=False):
     db.executescript(SCHEMA)
-    response_ok(client.select(folder, readonly=True))
+    if not mailbox_open:
+        response_ok(client.select(folder, readonly=True))
     _, validity_data = client.response("UIDVALIDITY")
     if not validity_data or not validity_data[-1] or not validity_data[-1].isdigit():
         raise imaplib.IMAP4.error("Missing UIDVALIDITY")
@@ -142,19 +143,25 @@ def main():
     os.umask(0o077)
     tls = ssl.create_default_context()
     tls.minimum_version = ssl.TLSVersion.TLSv1_2
+    etapa = "conexão TLS e inicialização IMAP"
     try:
         with imaplib.IMAP4_SSL(MAIL_HOST, 993, ssl_context=tls, timeout=20) as client:
+            etapa = "autenticação IMAP"
             client.login(username, password)
+            etapa = "abertura da INBOX em modo somente leitura"
+            response_ok(client.select("INBOX", readonly=True))
             if authserv:
+                etapa = "coleta e gravação temporária"
                 with closing(sqlite3.connect(args.db)) as db:
                     db.execute("PRAGMA foreign_keys=ON")
                     source = json.dumps([MAIL_HOST, username, "INBOX"])
-                    print(json.dumps(collect(client, db, source, "INBOX", authserv), sort_keys=True))
+                    print(json.dumps(collect(client, db, source, "INBOX", authserv, mailbox_open=True), sort_keys=True))
             else:
-                response_ok(client.select("INBOX", readonly=True))
-                print("IMAP: login e abertura somente leitura confirmados. Coleta desativada: falta IMAP_AUTHSERV_ID.")
+                confirmation = "IMAP: login e abertura somente leitura confirmados."
+                print(f"{confirmation} Coleta desativada: falta IMAP_AUTHSERV_ID.")
+            etapa = "encerramento da sessão IMAP"
     except (OSError, imaplib.IMAP4.error, sqlite3.Error, ValueError) as error:
-        print(f"Falha na coleta IMAP ({type(error).__name__}).", file=sys.stderr)
+        print(f"Falha na etapa: {etapa} ({type(error).__name__}).", file=sys.stderr)
         return 1
     return 0
 

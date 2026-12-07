@@ -360,22 +360,71 @@ def news_host(url):
  except ValueError:
   return ""
 
-def apply_news_link(item, sources):
+PUBLISHER_FEEDS = {
+ "agência brasil": ("agenciabrasil.ebc.com.br", "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml"),
+ "cnn brasil": ("cnnbrasil.com.br", "https://www.cnnbrasil.com.br/feed/"),
+ "repórter maceió": ("reportermaceio.com.br", "https://reportermaceio.com.br/feed/"),
+ "valor econômico": ("valor.globo.com", "https://valor.globo.com/rss/valor/"),
+}
+# Links conferidos pelo título na publicação do próprio veículo.
+VERIFIED_ARTICLES = {
+ "834a48e74c6ac86a21": "https://apnews.com/article/e14dabab1d0cca96a6e87156ead44110",
+ "9e5dea185181a12867": "https://www.cnnbrasil.com.br/economia/money/mercado/warren-buffett-e-sepultado-em-omaha-filho-anuncia-homenagem-publica-em-2027/",
+}
+
+def headline_key(title):
+ return " ".join(re.findall(r"[^\W_]+", unicodedata.normalize("NFKC", html.unescape(title)).casefold()))
+
+def publisher_articles(source, domain, feed_url):
+ results={}
+ request=urllib.request.Request(feed_url, headers={"User-Agent":"MundoNovoNoticias/1.0"})
+ try:
+  with urllib.request.urlopen(request,timeout=8) as response:
+   root=ET.fromstring(response.read(2_000_000))
+ except (OSError,ValueError,ET.ParseError) as exc:
+  print("Feed direto indisponível:",source,type(exc).__name__)
+  return results
+ for node in root.findall("./channel/item"):
+  url=(node.findtext("link") or "").strip()
+  host=news_host(url)
+  pub=parse_date(node.findtext("pubDate"))
+  title=headline_key(node.findtext("title") or "")
+  if pub and len(title.split())>=4 and url.startswith("https://") and (host==domain or host.endswith("."+domain)) and urllib.parse.urlsplit(url).path.strip("/"):
+   results.setdefault((source,title),set()).add((url,pub))
+ return results
+
+def publisher_index(items):
+ sources={item.get("source","").casefold() for item in items}
+ relevant=[(name,*feed) for name,feed in PUBLISHER_FEEDS.items() if name in sources]
+ with ThreadPoolExecutor(max_workers=4) as pool:
+  tasks=[pool.submit(publisher_articles,*entry) for entry in relevant]
+  return {key:value for task in tasks for key,value in task.result().items()}
+
+def apply_news_link(item, sources, articles):
  original=item.get("discovery_url") or item.get("url","")
  if news_host(original)!="news.google.com":
   return
  item["discovery_url"]=original
  source=item.get("source","").strip()
+ title=(item.get("title_original") or "").removesuffix(" - "+source)
  publisher=sources.get(source.casefold()) or item.get("publisher_url","")
- if publisher.startswith("https://") and news_host(publisher) not in ("","news.google.com"):
-  item.update(url=publisher,publisher_url=publisher,link_kind="publisher_site",
-              verification="Manchete do Google News RSS. Link para o site do veículo.")
- else:
-  title=(item.get("title_original") or "").removesuffix(" - "+source)
-  headline=" ".join(re.findall(r"\S+",title)[:16]).strip('"')
-  query=urllib.parse.urlencode({"q":'"'+headline+'" '+source})
-  item.update(url="https://www.bing.com/search?"+query,link_kind="headline_search",
-              verification="Manchete do Google News RSS. Link para busca pela manchete.")
+ domain=news_host(publisher)
+ if domain and domain!="news.google.com":
+  item["publisher_url"]=publisher
+ published=dt.datetime.fromisoformat(item["published_at"])
+ matches={url for url,date in articles.get((source.casefold(),headline_key(title)),())
+          if abs((date-published).total_seconds())<=36*3600}
+ direct=VERIFIED_ARTICLES.get(item["id"]) or (item["url"] if item.get("link_kind")=="article" else None)
+ if not direct and len(matches)==1:
+  direct=next(iter(matches))
+ if direct:
+  item.update(url=direct,link_kind="article",verification="Link direto conferido na fonte. Texto integral não verificado pelo portal.")
+  return
+ headline=" ".join(re.findall(r"\S+",title)[:20]).strip('"')
+ site=(" site:"+domain) if domain and domain not in ("news.google.com","facebook.com","www.facebook.com") else ""
+ query=urllib.parse.urlencode({"q":'"'+headline+'"'+(site or " "+source)})
+ item.update(url="https://www.bing.com/search?"+query,link_kind="headline_search",
+             verification="Link direto não confirmado. O botão busca esta manchete no veículo.")
 
 def main():
  items={};errors=[];publisher_urls={}
@@ -470,7 +519,8 @@ def main():
   if len(reserved)>=200:break
   reserved.setdefault(article["id"],article)
  ordered=sorted(reserved.values(),key=lambda article:article["published_at"],reverse=True)
- for article in ordered:apply_news_link(article,publisher_urls)
+ direct_articles=publisher_index(ordered)
+ for article in ordered:apply_news_link(article,publisher_urls,direct_articles)
  if not ordered:
   if OUT.exists():print("Nenhuma notícia nova; preservando último arquivo válido.");return
   raise RuntimeError("Nenhum RSS acessível com notícias verificáveis: "+"; ".join(errors))

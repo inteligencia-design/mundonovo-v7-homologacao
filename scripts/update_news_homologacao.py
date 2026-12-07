@@ -68,7 +68,7 @@ MARKET_TERMS={
 }
 
 def fetch(topic, language):
- q=urllib.parse.quote(topic+" when:30d")
+ q=urllib.parse.quote(topic+" when:7d")
  url=f"https://news.google.com/rss/search?q={q}&{LOCALES[language]}"
  req=urllib.request.Request(url,headers={"User-Agent":"TradingGlobalNews/1.0 (+https://github.com/antoniosilvagc9-design/Mundonovo-global-oils)"})
  with urllib.request.urlopen(req,timeout=22) as resp:
@@ -433,7 +433,7 @@ def direct_feed_items(articles):
  categories=("Óleo de palma","Soja","Biodiesel","Petróleo","Câmbio","Economia Brasileira","Logística","Comércio exterior","Mercado Financeiro Global")
  for (source,_), matches in articles.items():
   for url,pub,title in matches:
-   if not NOW-dt.timedelta(days=30)<=pub<=NOW+dt.timedelta(minutes=10):
+   if not NOW-dt.timedelta(days=7)<=pub<=NOW+dt.timedelta(minutes=10):
     continue
    category=next((name for name in categories if re.search(MARKET_TERMS[name],title,re.IGNORECASE)),None)
    if category is None:
@@ -446,6 +446,21 @@ def direct_feed_items(articles):
           "impact":"Baixo","impact_reason":"Monitoramento informativo; impacto econômico não confirmado",
           "context_confirmed":None,"commercial_analysis":None,"verification":"Link publicado diretamente no RSS do veículo.",
           "language":"pt","source_type":"RSS do veículo"}
+
+def curated_week():
+ path=ROOT/"data"/"news-curated-week.json"
+ for entry in json.loads(path.read_text(encoding="utf-8")):
+  published=dt.datetime.fromisoformat(entry["date"]+"T00:00:00-03:00").astimezone(dt.timezone.utc)
+  category=entry["category"]
+  url=entry["url"]
+  key=hashlib.sha256(("publisher|"+url).encode()).hexdigest()[:18]
+  yield {"id":key,"title_original":entry["title"],"title_pt":entry["title"],"summary_pt":None,
+         "source":entry["source"],"url":url,"link_kind":"article","published_at":published.isoformat(),
+         "published_precision":"date","collected_at":NOW.isoformat(),"regions":entry["regions"],
+         "category":category,"commodities":[category] if category in ("Óleo de palma","Soja","Petróleo") else [],
+         "impact":entry["impact"],"impact_reason":"Classificação editorial indicativa do tema.",
+         "context_confirmed":None,"commercial_analysis":None,"verification":"Endereço direto conferido na fonte.",
+         "language":"pt","source_type":"Seleção editorial"}
 
 def main():
  items={};errors=[];publisher_urls={}
@@ -472,7 +487,7 @@ def main():
    if not title or not link.startswith("https://") or not pub or not source:continue
    headline=title.removesuffix(" - "+source).strip()
    if not re.search(MARKET_TERMS[category],headline,re.IGNORECASE):continue
-   if pub>NOW+dt.timedelta(minutes=10) or pub<NOW-dt.timedelta(days=30):continue
+   if pub>NOW+dt.timedelta(minutes=10) or pub<NOW-dt.timedelta(days=7):continue
    # Google News fornece manchete, fonte e link; não fornece o texto integral verificado.
    normalized=re.sub(r"\W+","",title.lower())
    key=hashlib.sha256((normalized[:100]+"|"+source.lower()).encode()).hexdigest()[:18]
@@ -499,7 +514,7 @@ def main():
   for title,link,published,summary in articles:
    title = (title or "").strip()
    link = (link or "").strip()
-   if not title or not link.startswith("https://") or not published or not NOW-dt.timedelta(days=30)<=published<=NOW+dt.timedelta(minutes=10):continue
+   if not title or not link.startswith("https://") or not published or not NOW-dt.timedelta(days=7)<=published<=NOW+dt.timedelta(minutes=10):continue
    key = hashlib.sha256(("official|"+link).encode()).hexdigest()[:18]
    items[key] = {"id":key,"title_original":title,"title_pt":None,"summary_pt":None,"summary_original":summary,
     "source":source,"url":link,"published_at":published.astimezone(dt.timezone.utc).isoformat(),"collected_at":NOW.isoformat(),
@@ -513,9 +528,11 @@ def main():
   archive=json.loads(OUT.read_text(encoding="utf-8")).get("news",[])
  except (OSError,ValueError,TypeError):
   archive=[]
- cutoff=(NOW-dt.timedelta(days=30)).isoformat()
+ cutoff=NOW-dt.timedelta(days=7)
  for article in archive:
-  if article.get("published_at","")>=cutoff and article.get("id"):
+  try: archived_at=dt.datetime.fromisoformat(article.get("published_at",""))
+  except (ValueError,TypeError): continue
+  if archived_at.tzinfo and cutoff<=archived_at<=NOW and article.get("id"):
    if article["id"] in items and items[article["id"]]["category"]=="Economia Brasileira" and items[article["id"]].get("source_type")!="Fonte oficial direta":
     items[article["id"]]=dict(article,category="Economia Brasileira",regions=list(dict.fromkeys(["Brasil",*article.get("regions",[])])))
    else:items.setdefault(article["id"],article)
@@ -525,7 +542,8 @@ def main():
   if not is_article_link(article):
    del items[key]
  existing_urls={article["url"].rstrip("/") for article in items.values()}
- for entry in direct_feed_items(direct_articles):
+ for entry in [*curated_week(),*direct_feed_items(direct_articles)]:
+  if not cutoff<=dt.datetime.fromisoformat(entry["published_at"])<=NOW:continue
   if entry["url"].rstrip("/") not in existing_urls:
    items[entry["id"]]=entry
    existing_urls.add(entry["url"].rstrip("/"))
@@ -545,14 +563,13 @@ def main():
    for article in matching[:4]:
     reserved[article["id"]]=article
    if len(matching)<4:
-    print("Cobertura em 30 dias:",label,len(matching),"de 4")
+    print("Cobertura em 7 dias:",label,len(matching),"de 4")
  for article in ranked:
   if len(reserved)>=200:break
   reserved.setdefault(article["id"],article)
  ordered=sorted(reserved.values(),key=lambda article:article["published_at"],reverse=True)
  if not ordered:
   raise RuntimeError("Nenhuma notícia com link direto disponível; mantendo a última publicação.")
-  raise RuntimeError("Nenhum RSS acessível com notícias verificáveis: "+"; ".join(errors))
  api_key=os.environ.get("PIXABAY_API_KEY", "").strip()
  image_dir=ROOT/"data"/"news-images"
  image_dir.mkdir(parents=True,exist_ok=True)

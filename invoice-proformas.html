@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Invoice | Mundo Novo Trading</title>
+<style>
+:root{font:16px system-ui,sans-serif;color:#23222b;background:#f5f5f8;--wine:#6b033b;--line:#e5e2e8;--muted:#625d6c}
+*{box-sizing:border-box}body{margin:0}header{background:#2a1423;color:#fff;padding:1rem max(1.25rem,calc((100vw - 1180px)/2));display:flex;justify-content:space-between;gap:1rem;align-items:center}header span{font-size:.875rem;color:#ead5e2}main{max-width:1220px;margin:auto;padding:2.25rem 1.25rem}h1{font-size:clamp(2rem,5vw,3.6rem);letter-spacing:-.055em;margin:0}h2,h3,p{margin-top:0}p{line-height:1.5;color:var(--muted)}.hero,.bar,.actions{display:flex;align-items:center;justify-content:space-between;gap:.8rem;flex-wrap:wrap}.hero p{margin:.45rem 0 0}.card{background:white;border:1px solid var(--line);border-radius:16px;padding:1.25rem;margin-top:1.1rem}.sync{min-width:min(100%,300px);background:#f1e5ed;border-radius:14px;padding:1rem}.sync p{margin:.3rem 0 0;font-size:.875rem}.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;text-align:left}th,td{padding:.9rem .65rem;border-bottom:1px solid var(--line);font-size:.9rem;vertical-align:top}th{color:var(--muted);white-space:nowrap}tbody tr:last-child td{border:0}small{color:var(--muted);font-size:.875rem}.badge{display:inline-block;background:#f1e5ed;color:#6b033b;font-weight:650;border-radius:999px;padding:.3rem .65rem;font-size:.84rem}.warning{background:#fff3d8;color:#704703}.ready{background:#e1f2eb;color:#175640}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,215px),1fr));gap:.9rem}label{display:grid;gap:.35rem;font-size:.9rem;font-weight:600}input,select,button{font:inherit}input,select{width:100%;padding:.64rem;border:1px solid #bcb5c1;border-radius:8px;color:inherit;background:white}button{border:1px solid var(--wine);border-radius:8px;padding:.58rem .8rem;color:white;background:var(--wine);cursor:pointer;font-weight:650}button.secondary{color:var(--wine);background:white}button:focus-visible,a:focus-visible{outline:3px solid #b34a86;outline-offset:3px}.bar label{width:min(100%,410px)}.bar h2{margin:0}.tabs{display:flex;gap:.5rem;flex-wrap:wrap;margin:1rem 0}.tabs button{font-size:.9rem}.meta{margin-top:1rem;padding:1rem;background:#f7f5f8;border-radius:10px}.meta p:last-child{margin-bottom:0}.actions{justify-content:flex-start;margin-top:1rem}details summary{cursor:pointer;font-weight:650;color:var(--wine)}details p,details li{margin-top:.65rem;line-height:1.5}#message{min-height:1.5em;margin:.75rem 0 0;color:#5f1741}a{color:var(--wine)}[hidden]{display:none!important}@media(max-width:620px){main{padding-top:1.25rem}.card{padding:.85rem}th,td{min-width:95px}}
+</style>
+<style>
+.dashboard{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:1rem;margin-bottom:1.35rem}
+.chart{min-width:0;background:#faf8fa;border:1px solid var(--line);border-radius:12px;padding:1rem}
+.chart h3{font-size:1rem;margin:0 0 .65rem}
+.chart-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.25rem .7rem;width:100%;text-align:left;background:transparent;color:#342531;border:1px solid transparent;padding:.35rem .45rem;font-size:.875rem}
+.chart-row:hover,.chart-row[aria-pressed="true"]{background:#f0e3eb;border-color:#b57d9d}
+.track{grid-column:1/-1;display:block;height:.34rem;border-radius:999px;background:#e9dfe6;overflow:hidden}
+.track span{display:block;height:100%;background:var(--wine);border-radius:999px}
+.chart[data-chart="pending"] .track span{background:#9e5b2e}
+.filter-bar{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap;margin:.8rem 0}
+.filter-bar p{margin:0}.filter-bar button{margin-left:auto}
+:root{color-scheme:dark;color:#f5f5f5;background:#07090b;--wine:#edc84e;--line:#414144;--muted:#bcbdc2}
+main{max-width:1220px;padding-top:1rem}
+.portal-header{margin:0 0 1.1rem;padding:1.1rem 1.25rem;flex-wrap:wrap;border:1px solid #61532c;border-radius:14px;background:linear-gradient(110deg,#13171a,#182631)}
+.portal-header p{margin:.25rem 0 0;font-size:.9rem}
+.portal-header strong{font-size:1.35rem;letter-spacing:.025em}
+.view-picker{display:inline-flex;gap:.25rem;padding:.25rem;border:1px solid #61532c;border-radius:9px;background:#090b0d}
+.view-picker button{border-color:transparent;background:transparent;color:#ececf0;min-height:44px}
+.view-picker button[aria-pressed="true"]{background:#edc84e;color:#171306}
+.view-picker button:hover:not([aria-pressed="true"]){background:#242522}
+.card,.chart,.meta,.sync{background:#0e0f11;border:1px solid var(--line)}
+input,select{background:#141518;border-color:#5f6067}
+button{background:#edc84e;color:#171306}
+button.secondary{background:#101113;color:#f6d675;border-color:#7a6936}
+button:focus-visible,a:focus-visible{outline-color:#f6d675}
+.badge{background:#27251d;color:#f6d675}
+.badge.warning{background:#382b14;color:#ffe09a}
+.badge.ready{background:#133127;color:#a3e9cc}
+.chart-row{background:transparent;color:#ededef}
+.chart-row:hover,.chart-row[aria-pressed="true"]{background:#28251b;border-color:#ad9140}
+.track{background:#302d26}
+.chart[data-chart="pending"] .track span{background:#cc9544}
+#message{color:#f6d675}
+.lineup-summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,165px),1fr));gap:.65rem;margin:1rem 0 0}
+.lineup-summary div{border:1px solid var(--line);border-radius:9px;background:#131416;padding:.8rem}
+.lineup-summary dt{color:#f6d675;font-size:.875rem}
+.lineup-summary dd{margin:.3rem 0 0;font-size:1.25rem;font-weight:700}
+@media(max-width:620px){.portal-header{padding:.85rem}.view-picker{width:100%}.view-picker button{flex:1}}
+:root,body{background:transparent}
+main{width:100%;max-width:none;padding-inline:0}
+#billing-view :is(.card,.chart,.meta,.sync){background:#000}
+.invoice-heading{
+  display:flex;align-items:center;gap:clamp(.8rem,2vw,1.35rem);
+  min-height:155px;margin:0 0 1rem;padding:clamp(1rem,3vw,2rem);
+  background-color:#000;
+  background-image:linear-gradient(90deg,rgba(0,0,0,.72),rgba(0,0,0,.48) 50%,rgba(0,0,0,.23)),
+    url("https://cdn.pixabay.com/photo/2015/12/29/13/54/calculator-1112860_1280.jpg");
+  background-position:center,center 54%;
+  background-size:cover,cover;
+  background-repeat:no-repeat;
+  border:1px solid #61532c;border-radius:14px;
+}
+.invoice-heading h1{margin:0}
+.invoice-heading p{margin:.35rem 0 0;color:#dddde0}
+html.invoice-standalone{background:#07090b}
+html.invoice-standalone main{width:min(100%,1260px);padding-inline:clamp(.75rem,2vw,1.25rem)}
+.invoice-mark{
+  display:grid;place-items:center;flex:none;
+  width:clamp(3rem,7vw,4.25rem);aspect-ratio:1;
+  border:1px solid #edc84e;border-radius:50%;color:#edc84e;
+  background:rgb(0 0 0 / 75%);
+}
+.invoice-mark svg{width:50%;height:50%}
+#billing-view .sync{margin-top:1rem;min-width:0}
+.iuk-contract{color:#f6d675;white-space:nowrap}
+@media(max-width:620px){
+  .invoice-heading{min-height:128px}
+}
+.invoice-filters{display:grid;gap:.65rem;margin:0 0 1rem}
+.invoice-filter-row{display:flex;align-items:center;gap:.5rem;flex-wrap:nowrap;overflow-x:auto;padding:.2rem .2rem .45rem}
+.invoice-filter-row button{white-space:nowrap;flex:none;min-height:42px}
+.invoice-filter-row button[aria-pressed="true"]{background:#edc84e;color:#171306;border-color:#edc84e}
+.invoice-filters p{margin:0;font-size:.875rem}
+</style>
+
+<main>
+<header class="invoice-heading" id="invoice-heading" hidden>
+  <span class="invoice-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6m-6 4h6"/></svg></span>
+  <div><h1>Invoice</h1><p>Operações de importação · ICOF e Golden Agri</p></div>
+</header>
+<p class="badge" id="stamp">Acervo privado de invoices</p>
+<section class="sync"><strong>Homologação · Proformas ICOF e Golden Agri</strong><p id="sync" role="status">Verificando acesso…</p><div class="actions"><button id="refresh" type="button">Recarregar lista</button><button id="import-open" class="secondary" type="button" aria-expanded="false" aria-controls="import-panel" hidden>Importar invoices</button></div><p id="mail-status" role="status" hidden></p></section>
+<section id="import-panel" class="card" hidden>
+<h2>Importar invoices da ICOF</h2>
+<form id="import-form">
+<label>PDFs da ICOF<input id="invoice-files" type="file" accept=".pdf,application/pdf" multiple required></label>
+<p>Confirme o número e o tipo de cada invoice conforme o PDF. Limite de 6 MB por arquivo.</p>
+<div id="import-fields"></div>
+<div class="actions"><button id="import-submit" type="submit" disabled>Importar PDFs</button></div>
+<p id="import-status" role="status" aria-live="polite"></p>
+<ul id="import-results" hidden></ul>
+</form>
+</section>
+<section id="result" class="card" hidden>
+<div class="invoice-filters">
+  <div class="invoice-filter-row" id="supplier-filters" role="group" aria-label="Fornecedor">
+    <button class="secondary" type="button" data-supplier="" aria-pressed="true">Todos os fornecedores</button>
+    <button class="secondary" type="button" data-supplier="icof" aria-pressed="false">ICOF</button>
+    <button class="secondary" type="button" data-supplier="golden" aria-pressed="false">Golden Agri</button>
+  </div>
+  <div class="invoice-filter-row" id="month-filters" role="group" aria-label="Mês de emissão"></div>
+  <p id="month-empty" hidden>Sem Proformas com mês de emissão cadastrado para este fornecedor.</p>
+</div>
+<div class="dashboard">
+<section class="chart"><h3>Documentos por tipo</h3><div id="types"></div></section>
+<section class="chart" data-chart="pending"><h3>Situação da leitura</h3><div id="states"></div></section>
+</div>
+<div class="bar"><h2>Documentos</h2><label>Buscar por invoice, proforma ou IUK<input id="query" type="search"></label></div>
+<div class="filter-bar"><p id="count" role="status"></p><button id="clear" class="secondary" hidden>Limpar filtros</button></div>
+<div class="table-wrap"><table><thead><tr><th>Tipo</th><th>Invoice / Proforma</th><th>Sales Contract No. (IUK)</th><th>Emissão</th><th>Valor</th><th>Leitura</th><th>Ações</th></tr></thead><tbody id="rows"></tbody></table></div>
+<div id="details" class="meta" hidden></div>
+</section>
+</main>
+<script>
+const node=id=>document.getElementById(id);
+if(window.self===window.top){
+ document.documentElement.classList.add('invoice-standalone');
+ node('invoice-heading').hidden=false;
+}
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=v=>String(v??'').toUpperCase().trim();
+const securityKey='mundonovo.v7.homologacao.session';
+const endpoint='https://hdsjwbgnlfqgnlidthrc.supabase.co/functions/v1/mn-invoice-private';
+const value=(d,...keys)=>d.campos?.find(f=>keys.includes(f.campo)&&f.valor!=null)?.valor||'';
+const kind=d=>d.tipo||'A classificar';
+function isProforma(doc){
+ if (/\b(?:commercial invoice|invoice comercial)\b/i.test(kind(doc))) return false;
+ const labels=[kind(doc),doc.descricao,doc.description,doc.titulo,doc.title,name(doc)];
+ const isLabel=value=>/\b(?:pro[\s._-]*forma[\s._-]+invoice|invoice[\s._-]+pro[\s._-]*forma|fatura[\s._-]+pro[\s._-]*forma)\b/i.test(String(value??'').normalize('NFD').replace(/\p{M}/gu,''));
+ return labels.some(isLabel)||/^PI-\d{4}-\d+(?![A-Z0-9])/i.test(String(number(doc)||name(doc)||''));
+}
+const status=d=>d.leitura?'Conferido':String(d.situacao).startsWith('Falha')?'Falha de leitura':'Pendente de revisão';
+const contract=d=>value(d,'Sales Contract No.','Contract No. (IUK)');
+const number=d=>value(d,'Invoice Number','Número');
+const issued=d=>String(value(d,'Invoice Date','Emissão'));
+const name=d=>d.origens?.[0]?.arquivo||d.arquivo;
+const iso=d=>/^\d{4}-\d{2}-\d{2}$/.test(issued(d));
+const month=d=>iso(d)?issued(d).slice(0,7):'unknown';
+const monthLabel=s=>s==='unknown'?'Sem data de emissão':new Intl.DateTimeFormat('pt-BR',{month:'long',year:'numeric',timeZone:'UTC'}).format(new Date(s+'-01T00:00:00Z'));
+const filterDefaults=()=>({supplier:'',month:'',types:'',states:''});
+let docs=[],filters=filterDefaults(),active='';
+function supplier(doc){
+ const origins=(doc.origens||[]).flatMap(o=>[o.remetente,o.origem]);
+ return [doc.fornecedor,doc.supplier,number(doc),...origins].some(value=>
+  /golden[ .-]+agri|^gais20\d{2}\//i.test(String(value??'')))?'golden':'icof';
+}
+function invoiceMonths(documents){
+ return [...new Set(documents.filter(iso)
+  .map(month))].sort();
+}
+function renderFilterRows(months){
+ for(const button of node('supplier-filters').querySelectorAll('button')){
+  button.setAttribute('aria-pressed',String(button.dataset.supplier===filters.supplier));
+ }
+ const strip=node('month-filters'), offset=strip.scrollLeft;
+ strip.hidden=!months.length;
+ node('month-empty').hidden=!!months.length;
+ strip.innerHTML=months.length?['',...months].map(key=>
+  '<button type="button" class="secondary" data-month="'+esc(key)+'" aria-pressed="'+
+  (key===filters.month)+'">'+esc(key?monthLabel(key):'Todos os meses')+'</button>').join(''):'';
+ strip.scrollLeft=offset;
+}
+async function api(action,sha256){
+ if(action!=='list'&&action!=='original')throw Error('Homologação somente leitura.');
+ const token=localStorage.getItem(securityKey);
+ if(!token)throw Error('Entre no portal para consultar o Invoice.');
+ const r=await fetch(endpoint,{method:'POST',cache:'no-store',headers:{Authorization:'Bearer '+token,'Content-Type':'application/json'},body:JSON.stringify({action,sha256}),signal:AbortSignal.timeout(action==='sync'?100000:16000)});
+ const data=await r.json().catch(()=>({}));
+ if(!r.ok)throw Error(r.status===403?'Sua conta não tem permissão para consultar o Invoice.':r.status===401?'Sessão expirada. Entre novamente.':data.error||'Acervo privado indisponível.');
+ return data;
+}
+function charts(id,key,categories,source){
+ const counts=categories.map(label=>[label,source.filter(d=>key(d)===label).length]);
+ const max=Math.max(1,...counts.map(([,n])=>n));
+ node(id).innerHTML=counts.map(([label,n])=>'<button class="chart-row" data-key="'+esc(label)+'" aria-pressed="'+(label===filters[id])+'"><span>'+esc(label)+'</span><strong>'+n+'</strong><span class="track" aria-hidden="true"><span style="width:'+100*n/max+'%"></span></span></button>').join('');
+}
+function render(){
+ const q=norm(node('query').value), t=filters.types, s=filters.states;
+ const scoped=docs.filter(d=>!filters.supplier||supplier(d)===filters.supplier);
+ const months=invoiceMonths(scoped);
+ if(filters.month&&!months.includes(filters.month))filters.month='';
+ const m=filters.month;
+ renderFilterRows(months);
+ const source=scoped.filter(d=>(!m||month(d)===m)&&[number(d),contract(d),name(d),d.descricao,d.description,d.titulo,d.title].some(x=>norm(x).includes(q)));
+ const visible=source.filter(d=>(!t||kind(d)===t)&&(!s||status(d)===s));
+ charts('types',kind,[...new Set(scoped.map(kind))].sort(),source.filter(d=>!s||status(d)===s));
+ charts('states',status,['Conferido','Pendente de revisão','Falha de leitura'],source.filter(d=>!t||kind(d)===t));
+ node('clear').hidden=!(filters.supplier||m||q||t||s);
+ node('count').textContent=visible.length+' de '+scoped.length+' documentos';
+ node('rows').innerHTML=visible.map(d=>'<tr><td>'+esc(kind(d))+'</td><td>'+esc(number(d)||name(d)||d.titulo||d.title||d.descricao||d.description)+'</td><td><strong class="iuk-contract">'+esc(contract(d)||'Pendente')+'</strong></td><td>'+esc(iso(d)?issued(d).split('-').reverse().join('/'):issued(d)||'Pendente')+'</td><td>'+esc(value(d,'Total','Amount','Valor')||'Pendente')+'</td><td><span class="badge">'+esc(status(d))+'</span></td><td><button class="secondary" data-doc="'+esc(d.sha256)+'">Abrir ficha</button></td></tr>').join('')||'<tr><td colspan="7">Nenhum documento encontrado.</td></tr>';
+}
+function openDetail(d){
+ active=d.sha256;
+ const fields=(d.campos||[]).map(f=>'<div><strong>'+esc(f.campo)+'</strong><p>'+esc(f.valor??'Pendente de revisão')+(f.origem?' · <small>'+esc(f.origem)+'</small>':'')+'</p></div>').join('');
+ const origins=(d.origens||[]).map(o=>'<li>'+[o.arquivo,o.remetente,o.assunto,o.pasta,o.data_email].filter(Boolean).map(esc).join(' · ')+'</li>').join('');
+ node('details').innerHTML='<div class="bar"><h3 id="detail-title" tabindex="-1">'+esc(number(d)||name(d)||d.titulo||d.title||d.descricao||d.description)+'</h3><button id="close" class="secondary">Fechar ficha</button></div><p>'+esc(kind(d))+' · '+esc(d.situacao)+'</p><div class="grid">'+fields+'</div><h3>Contratos internos</h3><p>Compra · Depósito · Venda — pendentes de vínculo.</p><h3>E-mails de origem</h3><ul>'+origins+'</ul>'+(d.arquivo?'<button id="original">Gerar acesso ao original</button><p id="file-status" role="status"></p>':'<p>PDF original indisponível.</p>');
+ node('details').hidden=false;
+ node('detail-title').focus();
+}
+async function load(){
+ const refresh=node('refresh');
+ if(refresh.disabled)return;
+ refresh.disabled=true;
+ node('sync').textContent='Consultando acervo privado…';
+ try{
+  const data=await api('list');
+  docs=data.documentos.filter(isProforma);
+  const stamp=Date.parse(data.gerado_em);
+  node('stamp').textContent=Number.isFinite(stamp)?'Última importação · '+new Intl.DateTimeFormat('pt-BR',{dateStyle:'short',timeStyle:'short',timeZone:'America/Sao_Paulo'}).format(stamp)+' (Brasília)':'Última importação · data indisponível';
+  node('sync').textContent=docs.length+' documentos · '+docs.filter(d=>!d.leitura).length+' pendências';
+  node('result').hidden=false;node('import-open').hidden=true;
+  render();
+ }catch(e){
+  node('import-open').hidden=true;node('import-panel').hidden=true;node('import-open').setAttribute('aria-expanded','false');
+  docs=[];active='';node('rows').innerHTML='';node('details').innerHTML='';node('details').hidden=true;node('result').hidden=true;
+  node('stamp').textContent='Acervo privado de invoices';node('sync').textContent=e.message;
+ }finally{refresh.disabled=false;}
+}
+for(const id of ['types','states'])node(id).addEventListener('click',e=>{const b=e.target.closest('button[data-key]');if(!b)return;const key=b.dataset.key;filters[id]=filters[id]===key?'':key;render();[...node(id).querySelectorAll('button')].find(x=>x.dataset.key===key)?.focus();});
+node('supplier-filters').addEventListener('click',event=>{
+ const button=event.target.closest('button[data-supplier]');
+ if(!button||button.dataset.supplier===filters.supplier)return;
+ filters={...filterDefaults(),supplier:button.dataset.supplier};
+ render();
+});
+node('month-filters').addEventListener('click',event=>{
+ const button=event.target.closest('button[data-month]');
+ if(!button||button.dataset.month===filters.month)return;
+ const monthKey=button.dataset.month;
+ filters.month=monthKey;
+ render();
+ [...node('month-filters').querySelectorAll('button')].find(item=>item.dataset.month===monthKey)?.focus();
+});
+node('query').addEventListener('input',render);
+node('refresh').addEventListener('click',load);
+node('clear').addEventListener('click',()=>{filters=filterDefaults();node('query').value='';render();node('query').focus();});
+node('rows').addEventListener('click',e=>{const d=docs.find(x=>x.sha256===e.target.closest('[data-doc]')?.dataset.doc);if(d)openDetail(d);});
+node('details').addEventListener('click',async e=>{
+ if(e.target.id==='close'){node('details').hidden=true;active='';node('query').focus();return;}
+ if(e.target.id!=='original')return;
+ const id=active, p=node('file-status');e.target.disabled=true;p.textContent='Preparando o acesso…';
+ try{
+  const response=await api('original',id);
+  if(active!==id)return;
+  const link=document.createElement('a');
+  link.href=response.url;link.rel='noopener noreferrer';link.target='_blank';
+  link.textContent='Abrir original (link válido por 1 minuto)';p.replaceChildren(link);link.focus();
+ }catch(error){if(active===id)p.textContent=error.message;}
+ finally{e.target.disabled=false;}
+});
+load();
+</script>

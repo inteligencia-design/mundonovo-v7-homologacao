@@ -46,6 +46,11 @@ document.querySelector('#logout').onclick=async()=>{try{const r=await api('logou
   html=html.replace('await import("./assets/js/portal-v7-resource.js")',()=> '({loadRefineryCatalog:async()=>'+ '('+data+')})');
  }
  const doc=new DOMParser().parseFromString(html,'text/html');
+ if(screen==='news'||screen==='stocks'){
+  for(const script of doc.querySelectorAll('script:not([src])')){
+   script.textContent=script.textContent.replaceAll('Ler publicação original','Abrir link da fonte');
+  }
+ }
  const baseTag=doc.createElement('base');baseTag.href=base;doc.head.prepend(baseTag);
  if(screen!=='home'){
   doc.documentElement.classList.add('mn-earth-page');

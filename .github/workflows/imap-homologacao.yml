@@ -1,0 +1,48 @@
+name: Coletor IMAP de homologação
+
+on:
+  push:
+    branches: [main, integracao/imap-homologacao]
+    paths:
+      - 'scripts/collect_homolog_imap.py'
+      - 'scripts/test_collect_homolog_imap.py'
+      - '.github/workflows/imap-homologacao.yml'
+  workflow_dispatch:
+    inputs:
+      conectar:
+        description: Conectar à caixa de teste dedicada
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  testes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: python3 -B -m unittest discover -s scripts -p test_collect_homolog_imap.py -v
+
+  conexao:
+    if: github.event_name == 'workflow_dispatch' && inputs.conectar && github.ref == 'refs/heads/main'
+    needs: testes
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    environment: imap-homologacao
+    concurrency:
+      group: imap-homologacao
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Coletar um lote de teste em memória
+        env:
+          IMAP_USERNAME: ${{ secrets.IMAP_USERNAME }}
+          IMAP_PASSWORD: ${{ secrets.IMAP_PASSWORD }}
+          IMAP_AUTHSERV_ID: ${{ vars.IMAP_AUTHSERV_ID }}
+        run: python3 -B scripts/collect_homolog_imap.py

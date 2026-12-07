@@ -2,6 +2,8 @@ name: Radar de notícias - homologação
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '12,32,52 * * * *'
   push:
     branches: [main]
     paths:

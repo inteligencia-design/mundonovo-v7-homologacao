@@ -353,8 +353,32 @@ def timed_fetch(fetcher, *args):
  except (OSError, ValueError, TypeError, KeyError, ET.ParseError) as exc:
   return None, type(exc).__name__, time.monotonic() - started
 
+def news_host(url):
+ try:
+  parts=urllib.parse.urlsplit(url)
+  return (parts.hostname or "").lower() if parts.scheme in ("http","https") and not parts.username and not parts.password else ""
+ except ValueError:
+  return ""
+
+def apply_news_link(item, sources):
+ original=item.get("discovery_url") or item.get("url","")
+ if news_host(original)!="news.google.com":
+  return
+ item["discovery_url"]=original
+ source=item.get("source","").strip()
+ publisher=sources.get(source.casefold()) or item.get("publisher_url","")
+ if publisher.startswith("https://") and news_host(publisher) not in ("","news.google.com"):
+  item.update(url=publisher,publisher_url=publisher,link_kind="publisher_site",
+              verification="Manchete do Google News RSS. Link para o site do veículo.")
+ else:
+  title=(item.get("title_original") or "").removesuffix(" - "+source)
+  headline=" ".join(re.findall(r"\S+",title)[:16]).strip('"')
+  query=urllib.parse.urlencode({"q":'"'+headline+'" '+source})
+  item.update(url="https://www.bing.com/search?"+query,link_kind="headline_search",
+              verification="Manchete do Google News RSS. Link para busca pela manchete.")
+
 def main():
- items={};errors=[]
+ items={};errors=[];publisher_urls={}
  started = time.monotonic()
  with ThreadPoolExecutor(max_workers=6) as pool:
   google = [pool.submit(timed_fetch, fetch, query, language) for _,query,language in TOPICS]
@@ -371,6 +395,10 @@ def main():
    pub=parse_date(node.findtext("pubDate"))
    source_node=node.find("source")
    source=(source_node.text or "").strip() if source_node is not None else ""
+   source_url=source_node.get("url","").strip() if source_node is not None else ""
+   if source and news_host(source_url) not in ("","news.google.com"):
+    if source_url.startswith("http://"):source_url="https://"+source_url[len("http://"):]
+    publisher_urls.setdefault(source.casefold(),source_url)
    if not title or not link.startswith("https://") or not pub or not source:continue
    headline=title.removesuffix(" - "+source).strip()
    if not re.search(MARKET_TERMS[category],headline,re.IGNORECASE):continue
@@ -442,6 +470,7 @@ def main():
   if len(reserved)>=200:break
   reserved.setdefault(article["id"],article)
  ordered=sorted(reserved.values(),key=lambda article:article["published_at"],reverse=True)
+ for article in ordered:apply_news_link(article,publisher_urls)
  if not ordered:
   if OUT.exists():print("Nenhuma notícia nova; preservando último arquivo válido.");return
   raise RuntimeError("Nenhum RSS acessível com notícias verificáveis: "+"; ".join(errors))

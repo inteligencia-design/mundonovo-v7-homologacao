@@ -48,7 +48,12 @@ document.querySelector('#logout').onclick=async()=>{try{const r=await api('logou
  const doc=new DOMParser().parseFromString(html,'text/html');
  if(screen==='news'||screen==='stocks'){
   for(const script of doc.querySelectorAll('script:not([src])')){
-   script.textContent=script.textContent.replaceAll('Ler publicação original','Abrir link da fonte');
+   script.textContent=script.textContent
+    .replaceAll('Ler publicação original','Abrir link da fonte')
+    .replace('age<=720','age<=168')
+    .replace(/const archive=matching\.filter\([^\n]*;\s*\n/,'const archive=[];\n')
+    .replace('ranked.slice(0,6).map(card)','ranked.slice(0,4).map(card)')
+    .replace('newsDate(n.published_at)',"(n.published_precision==='date'?new Intl.DateTimeFormat('pt-BR',{timeZone:'UTC'}).format(new Date(n.published_at)):newsDate(n.published_at))");
   }
  }
  const baseTag=doc.createElement('base');baseTag.href=base;doc.head.prepend(baseTag);

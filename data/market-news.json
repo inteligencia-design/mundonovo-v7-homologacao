@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-07T00:21:23.594457+00:00",
+  "updated_at_utc": "2026-12-07T00:26:34.971390+00:00",
   "feed": "Google News RSS e fontes oficiais diretas",
   "collection_metrics": {
-    "fetch_wall_seconds": 2.81,
-    "request_seconds_total": 13.44,
+    "fetch_wall_seconds": 2.76,
+    "request_seconds_total": 13.28,
     "official_items": {
       "Banco Central do Brasil": 1,
       "Federal Reserve": 3,
@@ -12,7 +12,7 @@
   },
   "limitations": "Manchetes traduzidas automaticamente quando disponível; original preservado; resumo e análise não gerados sem acesso ao texto. Classificação heurística, não avaliação factual do impacto.",
   "errors": [
-    "Biodiesel: HTTPError"
+    "Aviação: HTTPError"
   ],
   "news": [
     {
@@ -24,7 +24,7 @@
       "source": "Repórter Maceió",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNGxtSkNIT05EQklOREhJczNiWmdnc1liSXExMWV5eGZoVE5Zd1k0ZjUyQ0tmbmZGdHdXa0ZLSjJVRXRoeWZlSmFyVnBScTNIS0ZObk1zSnpHWVUyNXVfUC0wTDg0N0JFZEdqcUxmLV9icTJ3ZktNWjl1V25ocDUtb2NLd00tVEZ0THc3R1hvbkJQX2laR2QzRVVRd3VQTGVPaEtzSVM0Z3hMMkZvT1dFeDhyZl8zZUxlWWhSa3JpcEs?oc=5",
       "published_at": "2026-12-06T21:40:00+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -47,21 +47,21 @@
     },
     {
       "id": "48b5e79b0de5dc6016",
-      "title_original": "Hakan Fidan, Turkey’s foreign minister, has expressed concern over the possibility of a resumption of war between Iran and the United States, stressing that Ankara wants an end to the wars involving Iran and Ukraine. Anadolu Agency reported on Sunday, De - Facebook",
-      "title_pt": "Hakan Fidan, ministro dos Negócios Estrangeiros da Turquia, manifestou preocupação com a possibilidade de retomar a guerra entre o Irão e os Estados Unidos, salientando que Ancara quer acabar com as guerras que envolvem o Irão e a Ucrânia. Agência Anadolu informou no domingo, De - Facebook",
+      "title_original": "Hakan Fidan, Turkey’s foreign minister, has expressed concern over the possibility of a resumption of war between Iran and the United States, stressing that Ankara wants an end to the wars involving Iran and Ukraine.\n\nAnadolu Agency reported on Sunday, December 6, that Fidan made the remarks on the sidelines of the 24th Doha Forum in Qatar’s capital, saying that the most pressing concern under the current circumstances was the risk of renewed war between the United States and Iran and the potential expansion of the conflict.\n\n“We hope a result will be achieved. This is our most important wish at the moment. We want both wars to end, one in Iran and the other in Ukraine,” Fidan said.\n\nIn another part of his remarks, Fidan warned of possible destabilising actions by Israel in Syria and urged regional countries and the international community to remain vigilant.\n\n#8am_media - Facebook",
+      "title_pt": "Hakan Fidan, ministro dos Negócios Estrangeiros da Turquia, manifestou preocupação com a possibilidade de retomar a guerra entre o Irão e os Estados Unidos, salientando que Ancara quer acabar com as guerras que envolvem o Irão e a Ucrânia.\n\nA Agência Anadolu informou no domingo, 6 de dezembro, que Fidan fez as observações à margem do 24o Fórum de Doha na capital do Qatar, dizendo que a preocupação mais premente nas circunstâncias atuais era o risco de uma nova guerra entre os Estados Unidos e o Irã e a potencial expansão do conflito.\n\n“Esperamos que um resultado seja alcançado. Este é o nosso desejo mais importante neste momento. Queremos que ambas as guerras terminem, uma no Irã e outra na Ucrânia”, disse Fidan.\n\nEm outra parte de suas observações, Fidan advertiu sobre possíveis ações desestabilizadoras de Israel na Síria e exortou os países regionais e a comunidade internacional a permanecerem vigilantes.\n\n#8am media - Facebook",
       "summary_pt": "No Fórum de Doha, o chanceler Hakan Fidan disse temer uma escalada e defendeu o fim das guerras envolvendo o Irã e a Ucrânia.",
-      "summary_original": null,
+      "summary_original": "Hakan Fidan, Turkey’s foreign minister, has expressed concern over the possibility of a resumption of war between Iran and the United States, stressing that Ankara wants an end to the wars involving Iran and Ukraine. Anadolu Agency reported on Sunday, December 6, that Fidan made the remarks on the sidelines of the 24th Doha Forum in Qatar’s capital, saying that the most pressing concern under the current circumstances was the risk of renewed war between the United States and Iran and the potential expansion of the conflict. “We hope a result will be achieved. This is our most important wish at the moment. We want both wars to end, one in Iran and the other in Ukraine,” Fidan said. In another part of his remarks, Fidan warned of possible destabilising actions by Israel in Syria and urged regional countries and the international community to remain vigilant. #8am_media",
       "source": "Facebook",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOXzhEY2tLYWhSSW9CYWlBeXVvWWNPbU56dWVKTXRuSmU0ZGk1cVdSaFJQTkd1X2RzTE0zMG56UFZCSXh6WXNjcXVQMUV3cTVqU011Rl9mVGxiYjN4NEg5YUJTcFZTRnNENExjNjdUelhfNEVkS3R5eVpsZDlCdGJ2X0MzWVdMWGdSRlltVjBlTk1XNHhlQ04wWW9BaHN0eGlDbjZZYXN4akFsd1JBNTNCWmpJb1NyUFViaEhCckNuR0JaVy1XZzNxa1JPdS13MFI5R1NBd09BVQ?oc=5",
       "published_at": "2026-12-06T20:16:17+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Estados Unidos"
       ],
       "category": "Conflitos Internacionais",
       "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "impact": "Médio",
+      "impact_reason": "A manchete menciona fatores de mercado: import",
       "context_confirmed": null,
       "commercial_analysis": null,
       "verification": "Metadados RSS; conteúdo integral não verificado",
@@ -114,7 +114,7 @@
       "source": "Radio Pauta 100.5",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVWNvSDU2Z0ZzWXlZVlFKMjBnN050TFB6cVBMcnBqRVpaRU0teGRva1JMQjdsS3hhZFNSY2FIT0ZxOGFaT0FHVlZkTFhmUldYSHRyb3pkT0FTakpET3l0dVVkdmkxYTk4QjNBMko3X3Fzbnpwc0hEekhhQjVqcU5BNi0wdVd4LXJJRHgzTnNGM21PbDZ6Qk54TjVudDBXOGtxNThEaHpJMldvaExSV085ZlVLWWJDOHhrMWUyOGpfQUZkTWFPRlo5LVJvSUxhd3ROUjhKaHJCV21vZUsyN0h3cFZKZw?oc=5",
       "published_at": "2026-12-06T17:04:28+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -144,7 +144,7 @@
       "source": "CNBC",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUkNhWV9HZ29xVXRiRzFELXQtNGNEVU5lNjh1TnJpU2s4M3pzNVI5OGtsMlFteEdIYW9pdzJVRkx2bGlvZm01MWYzSXdBeGNsMmliZ0I5Z2VORkJ3RGZWSHdVdWNZaWQ1MDFLd3V1V3FPRm82aDl5ZDhwYmNmemFPUjYtX1A2T1BYMFN2S2cxTzRFTVBRdWlwQV9RcUllM0hmYUVMRFhGeHpwSHVsVjFlN2Z0c3JJUQ?oc=5",
       "published_at": "2026-12-06T16:09:14+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -174,7 +174,7 @@
       "source": "www.ecotvpanama.com",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMURiMGRUY3VWMkRNUHlYUE1fMUJLSUI0YkwyS1czTS1ueGtXM05iLXMxZEZIOXE1d3BFc2tzeHBKSkpOV2UwNjZhQXBNSTl1N29LNEl4b2hscG9mZ3prb3c3MkNRa1VOV2dqOGVtT3RVTVFzVXc5U1g1eFkwN2F2M1o3MzQ4aWxjd0daSjdzaWdad3VUd1hJWGo1bEs4V0RaQ3doYkFRbVZZTWFIejJzOE1oOTBGZ1ZYQXpCakU4djdYd1JE0gHKAUFVX3lxTE91SFF4LURDZkVWc0l0YmwwdG5XR0g4VjQzY1U3SXhnQ3Ytdmp6X0kwaGZLeDZrMVBfaUl1dGJmd1BUcDNCM2VlQURWbVR6R1czUjZuelIwdjU5SjBzTGV4ajdPbGp2NG84MkF6SC10Uy1tNnZCLTVmZDlTMWhJZmE4QkJWUFFZcHU3cFFvVG16c0Z5OE1KN1d5cFctUjBNaW9ZVjdSZVB5Mk96U3o5REIybEpsZXYweWpuUmlQUkVzU1JjQTdUeHVGUlE?oc=5",
       "published_at": "2026-12-06T12:35:00+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -264,7 +264,7 @@
       "source": "CNN Brasil",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdEdMM1NSbWVVSS1RVTB4VzZKcEtGNHZsNDF4UDE2Mi15NUw2NTFaaHg5ZEdZSWxmcElTNDlhZXdRZjM2elR5bWgydnZ4T2RhOTZhSDRrYXpKZEEwY0JvTVVMVTFrX05BUHJIVTQ2SjlyRDRNbmZ3ZllSODZodHJPTHpFcVNHX3BuS21lVktzRjdWaWVwWHFKeHN1RG8zSzJpUHdNZXZQTkNvVUFySDNRYmdiaTZGZ01mN2ZZMFEwZXJuZlRfenlF?oc=5",
       "published_at": "2026-12-05T21:25:35+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Brasil"
       ],
@@ -294,7 +294,7 @@
       "source": "DDC",
       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOb0FURFZFTFZ6ODBNUWxzcy1iWjQ1ck9rd1JNVU5neXhCRzM5cVppR3loRGdWN1Y2czlDMWNxTWEtVTlHTmhhSkJtUmlVZGNBN3BDWXRyeUVjNnhiZ2V0bV9WRWlaUkZnVlJiMGRXVE85ZGVaOUVDc0dVMy1MdEJGc1E4WjFBTUNkMUhJZVpYNDdPSnBncXdUSkw1TmlOZUtqQ1Frdk05c3lENUE2VEt2MEg0U3d5SU8wVDM4TFkxbTJkWHdhMU03RkxlVHhyRFIxYTVGbnRLMThkYjFOazNkd0tEZG52RzRxUC1Ud0JiRko4NnEtT0E?oc=5",
       "published_at": "2026-12-05T17:59:08+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Estados Unidos"
       ],
@@ -384,7 +384,7 @@
       "source": "EnergyNow.com",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxON0NERGpwbGs2bFVWUG04cXBHQkd5NEptTkFmLW5lSnBwdko0UEVNMnpFUkd2UFBVVGJzUmpCX1hmbWtyNnlYWmp4Wm1aVkRGZHhHT082a29fSlduT0VncmQ4RFhRR0kzMU9McmR4NzFfZk5BR3lScEpoTDZ6cko2QlZTeGNackZSeDdPRVd1TDZOQzl5LVFVSzRydWpuQQ?oc=5",
       "published_at": "2026-12-05T17:22:40+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -444,7 +444,7 @@
       "source": "EnergyNow",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRDNSdVdTUTJoR2VLb09paVJPR2lrcTUwdzIzY1RIU1RJVmZkSE83WHdITDd3OHI1cmpQbzdQYk9EYzNwWnc0cjNDOTA0QlFubzNEZVZsVGZwVFhUTHY2MldnYTlQd1piRVJoNWNQSHhlVzVMeDhqczRKSUc3ZFo1amx3?oc=5",
       "published_at": "2026-12-05T15:45:46+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -474,7 +474,7 @@
       "source": "Cadena 3 Argentina",
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOWl9EcnF0VGtpU1lDT2RMS29NNjhSQkw1dVhEQWNLUFVSYzFzT1hxRW1wZGlYZ1RoVXlsclEtX1lkd1AwQmdMV1VBb0xLV1FkWWFjNWNQVTRiOENLV194MVFLLV9NOXJGWVdJRng2MExHc2VtRVBicmpCSGFMeWNRcVY1Z2hTZUc1OUhhSkdtbGs5R1pPOWQ4MTFDU21CY1A4Vk9wN25SOW1aRFpSUzNMR1VxRkZNVlVBWmxOT1VhQmJrdDdrcTROa1lPd09xQ3JFb1B6TDhnNEp2bnVkYWc5NnU2UXPSAeQBQVVfeXFMTlpfRHJxdFRraVNZQ09kTEtvTTY4UkJMNXVYREFjS1BVUmMxc09YcUVtcGRpWGdUaFV5bHJRLV9ZZHdQMEJnTFdVQW9MS1dRZFlhYzVjUFU0YjhDS1dfeDFRSy1fTTlyRllXSUZ4NjBMR3NlbUVQYnJqQkhhTHljUXFWNWdoU2VHNTlIYUpHbWxrOUdaTzlkODExQ1NtQmNQOFZPcDduUjltWkRaUlMzTEdVcUZGTVZVQVpsTk9VYUJia3Q3a3E0TmtZT3dPcUNyRW9Qekw4ZzRKdm51ZGFnOTZ1NlFz?oc=5",
       "published_at": "2026-12-05T14:58:41+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Argentina"
       ],
@@ -504,7 +504,7 @@
       "source": "Diario Público",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOa2p4ck9RYnV5b09rbXRrQndFRVJMX2U1MFBZcnNyTHBqaEJ6Wl9FWjRsMTdTSXJYR0hrMGJwMHNSYTBiQUxQVm1hTjJ2Nk9JNDBHSjd4LU9GVVRKRHFiYndRRWtzWFl2b1dxajlMcXUzTlBGTzRMZ3VhYWMyWURnOGtNT2U2NktzcXdGd3VRdkpwa1BHUXFhdVVOemFOTnpOVWF1UUlEd21RYXNLOHZCOW9KN3RiZ2FDNm96WUlVN0lOWVBmNXAyRWxn0gHKAUFVX3lxTE5ranhyT1FidXlvT2ttdGtCd0VFUkxfZTUwUFlyc3JMcGpoQnpaX0VaNGwxN1NJclhHSGswYnAwc1JhMGJBTFBWbWFOMnY2T0k0MEdKN3gtT0ZVVEpEcWJid1FFa3NYWXZvV3FqOUxxdTNOUEZPNExndWFhYzJZRGc4a01PZTY2S3Nxd0Z3dVF2SnBrUEdRcWF1VU56YU5Oek5VYXVRSUR3bVFhc0s4dkI5b0o3dGJnYUM2b3pZSVU3SU5ZUGY1cDJFbGc?oc=5",
       "published_at": "2026-12-05T14:37:53+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -534,7 +534,7 @@
       "source": "CNBC",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOXBUOGRYMDZlYnhFbVZ6RnpkZWV1WHE3MkswSzRBdF96dG96Wmx1ZWZqaUFIN3NlamhVbmpxWFhkb0s0QnYzYk1PYXFqQXk5UXJ5VmRxY1d1TmFta09PSlowRGNtX05QQmlnQUhXNHpMU0hoVXV6OEVQODB0WHpHMk12c3VjYm9wT0VQamlReUhLbG9Yc3lSSmRwdGrSAaIBQVVfeXFMUFNuTmxPZUFGVXBSM3M4NFh3U3RBLXZUU19FckllZGJ0M0dwcUhOMklqMjkwZXZjT3piTnNuM1dyOHRUYmY4bmxRSFRVaC1CZlhfTHRJM1ZoejRGaGJRanlwa2RKbjBxWGJUWWNxWlBzVWY3LTJmUV9OWHhNNE40OWg3c29SblZRWFl6YmNDeko0cTU3ZnQzMzAtRWxrVHc2b0hR?oc=5",
       "published_at": "2026-12-05T13:40:53+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -564,7 +564,7 @@
       "source": "ANTARA News",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTbnlha2tZel9CM3hyZTR2MS12RFJhZGZfMzVtd05FaXRoRGM1MDJsWXMyR0hXTkN5aVVSTUZlTHBnMVlPSFN6XzVGX25PS3JVQ3owU0hxSU1OU2ctVTFXNXhwWk1OblhrZDhDdjg3SDBOdw?oc=5",
       "published_at": "2026-12-05T12:04:03+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -656,7 +656,7 @@
       "source": "EnergyNow.com",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYWlabFJwbC11MFlBVkl2UnIzbUFCZEpZZnNUTExsdC11R2lpYkM4NllGVXJqMXU5amdaQ3pTbmVHMGx4aE1KZ1JueDM3enNYTHVMWFctTkxTd0ZtMDZsenhiN0VhdXhpZ3IyZE16Mkk1ZXV3TXVzSUUyVGdYSlFvWTI0RnhDamFIQlhQNXFoOE1mU1VjODdpMUZNLU5vVm5Od2d1UUxDYUYtbE1GU2l5SA?oc=5",
       "published_at": "2026-12-05T10:53:53+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -686,7 +686,7 @@
       "source": "EnergyNow.com",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaGRxVzJMUGFPeTZJb19RSzdxcEdiTjZPMGhleXFLZ3R6eTRzSkd4eTlvSVJ4NHhHTmhTX0tCR2ZDb1o5QUVnOHg2TG5vc0N0dUZTZ3ZzZ0Jvc2V6MFJUZFlpYUZyU051NUEtLW1LcG9mcXZvYUhBejBmbzJPMTZTWjRXUkkwZ2F2RDM2bG81SEdqMWljQjRDM3Q1Uy1jLVJraVo2QzZZR3pLT3BlOUk4YUFn?oc=5",
       "published_at": "2026-12-05T10:43:29+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -746,7 +746,7 @@
       "source": "The Edge Malaysia",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE85UVM1dklyaVdTalpJOTE5LXdWdWtYelN5RjFHeGMtUENnZUJFeUtSQ0IyTld6NENrT3IyODF6R080aG9DZkdBdWFXcU44WHR0?oc=5",
       "published_at": "2026-12-05T04:59:08+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Malásia"
       ],
@@ -808,7 +808,7 @@
       "source": "Gulf News",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYmxaQ1l1bkxNQzlySHFieFhqbzhLSDZ4UzFrRVlya1FIeEJvV01qazVvR2YtVVI0T2JVSnVONWV3emFKQXAyY2xCdkNuZkIyallXMmR5QmxGM1lYMnYzbWdlOE1nU2R5MXE1VzgwOGo3UkNySlpJQlN4MWgyUUtqYW02SkpoRzE0RTN5TXpiUmRKaW04WFBRbFdPWkh6Rkp3TmNlYzZhYjltWTZjN2ZDRk8yUFfSAccBQVVfeXFMTnAyWlZfTjFqUVRnQmhmZDY5bmdhbUtiQTVGZGR1ZTBueHJvRXZZOFNoNkFzelctTHpESDZYX3F4Y1RWQklkVnMyUWprX2ZNWUtmV0V5d2hhb3dDRVVFQU81bXMtYThYR1NKNFdaR1lEMld5SzdKdFozd2lqMEo4bWFWZXNKSUJKYkhKVklzUlN3NjIxMU81RDF2RkRWQnJIdmFMLTZzOU9NekZYMk1jVlM2Xy1lalNKUWtUaXByVDhlS1o0c194WQ?oc=5",
       "published_at": "2026-12-05T02:17:40+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -838,7 +838,7 @@
       "source": "Repórter Maceió",
       "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNVHdIVmNqeER1WnMwZmk1Zk9NZXhQRkdVZm1yR3NWbTYyNWRscVhPZTRzOW9CczFLVWo0ZlNvY0MtSEdWa0kzVlhueDUxSnVvbEhuR1NLZC1HdG1zb29RdnFRQmlyekw3cTBxNHZmMnp6VUxQd0NXenBoamJDSi1xQUZEV183bDZ6UjA1bDFnTG52eUJMVkphcjk5RTl2cjc2ZlpJSWptUUhpdVpxOGhYSjVfUjZvSnc2NlJLa2w3dWZfR3VONFhJaEg4dlpqZk50SE53M3EtWktIQUs1Nnd3alNkUU1USjgwOG1qRGdSTmdWeEZDNUEwVXc0YWY4ajlHamtZ?oc=5",
       "published_at": "2026-12-05T00:00:00+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -898,7 +898,7 @@
       "source": "Canal Rural",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTTFzdEc2NFlTWC04VEpyT3h1bVhzRmhWeTlEenpUdm9SV0hVM3htV1RMSjZVYk5tdk9vN3A5Zy1mSmhYQTlXYnpHUEhXQUFrRHN1QXlGc2hHRVBSTkhmRVZXclJBc19ia0czRlZqRTNJcVFfQWNiZHVlamg4dEtCUU5UcDJ5WXZfUDN4SS1sOGg5VDhWNDNDbnAwUkFPVVhfRTRLMW93eGU4SmxCNGFfbmdYSmItYXNQWkxFQ3FObGF6b1pkaE1r?oc=5",
       "published_at": "2026-12-04T22:31:10+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -930,7 +930,7 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYXhhUHlrcjJiaFdFTk1qNUkwS0RCQVZ3Q1JwLU9NTFVMR3VaS3BSekltMS1rQWM2NEtXbU5pT2M3UktlTDJpM1VwaC1zNzFCbVJ3YlNvSUNhUUJwYVBPMDlvV1NsSWNfaFVkZ3NhSkdaN1B4SWYwVm52YjAtaU5CUFh3TFZhMmpHS19rUzQ3RjJ5QXI3V1lQbklkVDdDMS1YTTZXQWxuV0NUcy1BdU1YUThwSFFQQQ?oc=5",
       "published_at": "2026-12-04T22:11:20+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -990,7 +990,7 @@
       "source": "Canal Rural",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNGFfSk41SXVIZUJIZ1BIQk1rSmtSWHphcVJSMkRicXpqZndWMFAzUnJQUmRRQWFWZkFnbGYxNjlSUW1hODZCMjhpR1FSTGxWYUJQcUU0UVhVNkZsXzZoUUJ1SU51VFBiMk1lYmU2emdKLTZMQm44RlA5VGRfZVY2RlRfRzczbU10TWRvUTVMODJoTnFsRkEzM2xfcWtBc2w5Qy0tVHAzTld0akJsOHFUdnYwSkgyQUZKemJITDZrWlhnc1RubTVDRTFsOG1Lblk4V1E?oc=5",
       "published_at": "2026-12-04T21:53:58+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -1022,7 +1022,7 @@
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNODdSRUpPYzQ1SGF1T01UVU8xaUVkYXFka1RfSUdnelBpYWFnVEhxOEo2c3dNRjdkaUlvY1AyclM2Wms3dE5jQlZJaTQzTzgwQndJQS1JME9YQzdTVk5iQUpBQXdmdmRJZWFfSEhPM0hWeVJZYkFpeGtHZkhMWnlmczBJeUR0YTFVeWpVMV9nN2tPUFBRY2g0?oc=5",
       "published_at": "2026-12-04T21:53:00+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -1082,7 +1082,7 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMFVHUFdSNmhZQVNvd1lJYjhxTGFnbVFLMmtNNWpyUjlkeEpzd2xkMjFRZERaaEs1LU44WjByYjM2cW1Ncm5WSDBSQllOZWNhbUpDRV9NcndqMHlIQmJyamQweWpCVmVkZmtWeFItemVLWmtjT1BtaDFTaERWT28yX1BuYUR5NU4tR09DbGQ1X05OelAzVXR2dkhKV0IxdEEwS3dJNEdLaw?oc=5",
       "published_at": "2026-12-04T21:33:24+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -1142,7 +1142,7 @@
       "source": "Canal Rural",
       "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPMjJhOUlLcW9tY081M0JoN0pNNEVQYmZneTFRa3EyOHVQeUNncFNGemwtdkdaQjJmNG1vRGVuRHBBX09oZEtuZ1FpTEd1dEpXcUR4M25pMFlKcVExaHRyam1wUVRXVmQzSDMwM0hhb0tUcE5XY2Naa01aZ0Fnc2RjcmYwMjdMbW9DOWlqbkNESFZNQWc4OG82dGk4LTh6bVVkZDFZOVlIcXR4SXhDLUJvb3hPRkZ2MmtDUGFUMmxFU0FacVF1Mk55TXJxd1VzSHpRV1hVRTJGdll3YkVjMDVMbmM3dl9TTTNQeXAyR19sUHg5N2htaG94aks3VGR2RmdyNF80?oc=5",
       "published_at": "2026-12-04T21:04:02+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -1234,7 +1234,7 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMl91X3NXYy1fdUJPQllpcmVoOEJQUjJad2paX1ktMDNNSDFGeGVhcmxPTjJGSVFqb1Z6OEY3bkJRS3p5UlZJWG11V0lvdEdxX2NjOUNxYmFtNmdSN3ZLRFZrR1VhbS1LbHZYU2dEUFVHNVFuWG5QbXp3QVQ3RXR6dE9qcWFLR2pISzZ3RFBjRlJIUGVKazZ1WkRWNWEwQS14VmE4SkZENA?oc=5",
       "published_at": "2026-12-04T20:47:57+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -1354,7 +1354,7 @@
       "source": "EnergyNow.com",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcEJndXMtbHRQb1Q1YnhKMk1vdGtSUG5GWGdDZHRMOUFwbVVDM3V0OHVCTzVhemt2clNmZFFTUjRKa05kdFNLYUNrTU9fQ1dHQnpCLWJ5YzFqazJESlhBOGtCU1F0MlVaVHBzbG5Bcmx3b1ZNS0E3X2pkNTF5TXVIUC1KMVJqNUNHZThmNF83T05jUHN5QzFlMmU1SzBpMkJQVWdUSFJlbGNXUVgxdGJ3cFN1dw?oc=5",
       "published_at": "2026-12-04T19:33:40+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -1414,7 +1414,7 @@
       "source": "Canal Rural",
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNUkEwSHU5ZV96eXhlQ0ZmaGlUNmVHQ0VmSjEtd01BM3QwUWZqYnUzZUJoRVJzazlSMFdzci1yaFhQb0hLelpxWDl2czJzaERlY0NFOGFzcHY3VzY0d01hTmU1UnU1QlZTUDRZZGRuWTRTc2hGZXNNbzYxZlJRYjJlOTdqcDhHX1lkaUV2Zm5Zc2J0U1VCLVlNRW8xWDBNRF9XREt2UnNrXzJ3N1drbXlDV2dTZWVua3FHWFJpSEUycnBWYzZiVGlVN1Zta2p0VWxrS1BuYlJFTF9tM1FraEFGeHY3WWxDbVRreWxmbWJn?oc=5",
       "published_at": "2026-12-04T19:03:41+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -1446,7 +1446,7 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOUtvY1BDS000WFoyZ2dONVZKamxjUUMwRUl5YWRUTTE5M3Z5SlZJaldvM1RPMVM2T0gwVmFPUWtxNGlMMWUzY3hmNEFocDBKdnVkZi1SZElpZUdBSmZoUEVwTUowUG1PajFxTVRfckwtdzFUYVJ6NmZPOW1uTV84SUIzQTFkWGkwMmVhZnB5S3FtR2I2Z0dmSVZmZ2hWU2VCNlRNRFEyNHhRVkE1UGtqckJqOA?oc=5",
       "published_at": "2026-12-04T18:42:19+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Brasil"
       ],
@@ -1478,7 +1478,7 @@
       "source": "Panrotas",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPX1Rhc2k2Rm5Nb0w0X0M2YVE1ZWw5U0taY0s5bkp5M2tOWGlMTzhkV29EMWMxMnpXLXdiYmVyb2dzYjdfS18tcGpZRFpPZjVUOUxVRVdsa1o3ZmxaU1UzX0dNcnJzVEhhcUpETDhKY21aSEVWZEpmSlRKRjZoWVByd0RTX2hndW5DdWhWMW1sNVFQelNGejFWYXpnYl85RFdsNEx3LVBDVlV5ZzVBX2dIcDB5VnZ2V3BuVUh1NDZleUZFSnpDYUIxZFVDZmIxVTVoakdKQkw3MGlmbVFtREVnVllVZ003Zw?oc=5",
       "published_at": "2026-12-04T18:33:00+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -1568,7 +1568,7 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPX0VTQVZnb0N1SzRlZmd4cHJCeDZCMG1NUGZham1HOVZ6RmhaV3pkREFjU0IwR3N0VFlDTFpMMmd1MXR0eHBfX1NLM0MzWTdmSFN0VERJT2IwVVJKZWFmczBYcF8wX1hKdC0wc0xCZlpVRkx5OHVla1RodzNiWjk1Nko5ZS0wY0Z3al9zUG9ULTIwTy0xeUl0YnhlXzJtUkNHRnllVkFLT0JlNnJyTEdxd25YMVdSYWxGVWVfeVdFYlUzaHF2bHVoR2RR?oc=5",
       "published_at": "2026-12-04T17:49:09+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -1598,7 +1598,7 @@
       "source": "Canal Rural",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOUE1PWFBXcDZHaU42WkxPRkFFZ01Na1NCUFdTMUM1T0c5WEZTOTZoc2wxdFczUnA1VnFyOHpiNVpEM0pSTS1PZEUtY1BQZVFWc1NOZ28xSHZYSG1KY2JPQ2k1ZnYtWlB0cDYwWWNNQ2FnX19VSmttYlFHRWQxMVo2c0VJamVkeVl0X3A2ZVZnaEdWbFZjUG8zZUo5RTVzcGRxTEhGY0lmT0FQZzhRanVxSE5yUjVxdnRLUVN6cUk0ZnZzekhaM1B2cGZQaVpzUzlpck1uN3FmUDl3RmJRclFpQ3lxdmtmdzZiOGF3?oc=5",
       "published_at": "2026-12-04T17:49:00+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Brasil"
       ],
@@ -1630,7 +1630,7 @@
       "source": "ba.gov.br",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVnFuS0dzaTRrLUYzRF9zTHR1VEhxcGNjbll6VFVHMkl1TFI0ZC1tSGhxNWNrYXdKdXdkb2ZlMS10MXJuYUE4SmtTdFdaYmZjZnBOa2wzT1g3TUN5aXhyQ1hfdDBodElDOTJKdjJFRTh1aE5vb0NiR3hUNThGMm1aeEJ0bVhMRXB2ejRBb1FhVzFNT1UyMWp0U2xtV0Jab0ozY202Q24xWHlxWHh1LV9nRWc4bF9OYnIyaE0zcUNETS0yRWRw?oc=5",
       "published_at": "2026-12-04T17:19:13+00:00",
-      "collected_at": "2026-12-07T00:12:32.965680+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -1660,7 +1660,7 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNLVFkV3NFbVRlNzh3VjE3bG9xNTFaakRZRG5RU3MteEdlNkhUcXJHVjNJU0xFcEZQUXlBMVItT3J4WTg3YnBKaWNQZFptbWxZUV9xTDcxUTZza2t1dFZUVmMxWlpVT3RfRVA3dkx2V2UtS3kyeXNCM3BWZEE2TWk3dlNjRGxDNzFkZWdVQTNmaEh0Q0txdDhzWDBxZnhqWUl1ZnBkWVZaamRpUVVGNFZWSzJhYTB3MktsU2lOaXF3aXVEN0FWSnBjOQ?oc=5",
       "published_at": "2026-12-04T17:17:43+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -1690,7 +1690,7 @@
       "source": "CNBC",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4xd21UbVh2c1MtY3dnNmtiM3M1ZjA3QnR6WF9ZeXlfaDQwcVUwSFZOMENaTDE5MzZERXpaNVpFdm0yVXNTNFhaVlhDZHBzeXVJWjR6YWtLQ0hMaGxZUFFNNDhKTENMRFYyVmNmTWdfOUhJQXpBRVg3TTdaMEhFUQ?oc=5",
       "published_at": "2026-12-04T17:10:44+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -1720,7 +1720,7 @@
       "source": "Gulf News",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdk1TY0Z2UUlqOGh2MHJlaUZXMmVaQWZWUlo2QVV6eFNMOEc4RHZZXzJ5NGV2YmZ0cXpWbWsyTU8wRlc5SGpYYVpxUl9FYzYxbko1OUNBakkwcDk4eFJJT0lSMU83VnZOT0wyUWpHRTMzY3d3RTJnaEVsZFhfR1dXZmphd0tFOUNxY19rOFh0REszbXA1NGZlLUtyTVlaaUVXeE1mS1FoTXVqYjR4WlpKTS1rdWVfZ9IByAFBVV95cUxOMmpWNmxTZWRNYTdLZjZhbW9ObFo3SnBxTWFSeHVkQng1bU1iMXlXMXA2WjB2SDUxN3lUaERBTElPVC1JWTBob05Sa0kweld6ei11T3Q2d3dHSWpfbnhmRWNVMEZROUdHMkxzOW8yTGcwV3ViYzREbXNDM2hwNk4xVGtSRkQyNXRHcXJrYlVURkc2YWFuRlk4N0Z3TUUwWUhISGVxWU90Mjc4cGQ4ZHB3Vkh2VFp0M2tWYXI0WlR5R2g4S1ZIYWZmVA?oc=5",
       "published_at": "2026-12-04T16:14:06+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -1750,7 +1750,7 @@
       "source": "La Nación",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdkVXRDlRQ2Eza3ZWNmlJZXRPckFnbGRkRmpLcDBtNlZoOTZjWi1CUHNhSFRjNVlkaVY2QTdNeDVfY1RKQ2ZLNjdJUVhTTXBKd2hmVkFQR1YySFlvVE15TWZCYS1JTENVYlg3anVUZ1N3SEFydS1FWDJqcWJoSE0yVHk5bXFkVS1iV1RLMG1OaWszcGk1WEViYU04c3ppMzZSREhzazdodWU3OTQ1LW1wbzRTblVQSHFJa1N3WS1vQVBGUFBFYnhqY2UyR0lENkx4ejlmNk0xWkFFY0tmV2hZMnJraWd1Zw?oc=5",
       "published_at": "2026-12-04T15:46:00+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -1840,7 +1840,7 @@
       "source": "CNBC",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZjJoNURieUM0OG9CdG9renNiTWRWMGNnM0lBVWIySGd5YXhlV1ZLcTZzczZJLTBGYTZfazUzc2psTmhnQkhfTF82OVRhaVBqdFVpejM3dkY3RDFrVW9ZS3c0NGx4SXhBRDFaVUU2QUlwT3ozblItTlBoLTVDT1J2NzB5TTVnbV9vWm9zV2xjUS1NbWZrTnYyMnQwSdIBoAFBVV95cUxOQmwwTkVEWHgtdG5jUlZOS2VzYTZGa3NtU3RJOWxPbDBEc0I2bU43cjFPTE8yWDUwOVlSQlliZGkwVWFJR2syd1c0aFFSY1MzYTNwR2lTb2lBMXlkYzJKOEJLNU43d1pwdjZRUlRwWnlDdHpQcld3Sm93d0ptWFh4MEg2QzI4eF9UalJHNHppUW9UeXVvRjBpWlZHNUdxdnhx?oc=5",
       "published_at": "2026-12-04T15:19:13+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -1870,7 +1870,7 @@
       "source": "Canal Rural",
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUTlxT01fZExSdy13dUpyOURwUlZsRFRRa01sWjdmZWZhR01zaEJKY1FwcU92OVlHQV9HUnN0TWNHd1RrYjRZTmVvTGpaXzMycVVWRFIyTWNMSEJEY1FWYm5lejJyNk1yR2hjQWdSVTlqRHNJOTU0dDFfemxOM3dQcF8xOVVGWWo4V2h5a09FbmlNa214QU1JVnpvQlhFREpoQXdBUjc2Nk9wMnlHdTV2RGJZdGNzQUxNUW9Ma0xWYmQ3N0xneGxqanQydVhKWmNhQUM1QW9uRFJxelpzZ0hRdXN3TGo?oc=5",
       "published_at": "2026-12-04T15:04:48+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -1932,7 +1932,7 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXFxLXpxNXd0dFpjUmJrQXRvd3JGUko1MmhDalZrazNDOW9zaWg1QkN6cUtfVi1EdzF6TFFDcUhObVBoVGpQLW9ETTB4a2pWNFZYQXJxZWtMS21LSG15SEFackJZNWhERGQzME1rR2g5QzRRT2VQa0FfbU1KLXpZVU9jbjBDbjQ1UnlXZGxyQWdCNll0Z2lVYlAzcU04MDgybkV0bHN3dHoyVVlLVTA4eF9MWmduMXZGZDI0OFR1WndLcnJu?oc=5",
       "published_at": "2026-12-04T14:12:15+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -1994,7 +1994,7 @@
       "source": "Argentina.gob.ar",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPejlIS2hkQUFBSldmcmFhNmM3MmhBODR4MG5NMDhWeXFaVVhxMlBFVjdqM0F5WFZ2ZjllN3BiQzYxUmVrY2VsSVhWYjNUZ2N3Ykd4N0o0alMyeE04TGtDb0J2aG9ZZ0thQ2xFUEhsXzk0czNnT2k5T09uNGNJdlpSM2FOendTSEU1bVhUQkRlSzFmY1VMclZDNWNRRUtZWEFQc3p6OW5GVQ?oc=5",
       "published_at": "2026-12-04T13:28:00+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Argentina"
       ],
@@ -2024,7 +2024,7 @@
       "source": "Valor Econômico",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPS3JVV2ttN3VqRjZTV0ZROUV6aWNZb00tMnRtdUkwNnhsNlJtSjhJSkx2dmcwNkhMOEplVWZDT0FuV0xSbHJsQTZPNUI0dnh4Y0dfMUwtQ0ZNVzNsMk4tcWg4XzlYLXBiTTJ6MWlMUzdXR1lsV2RWQTRkNFFCczRnZmplX2pCWHJSVC01NWhHX3ZvbUhGQkl2UVRhWlRSR3UyM0xFZzB6MVhYcnVkbFZfN0RzWWFpajhkMmRXWlBTaW5jUzFsblRSRWdzTFHSAdsBQVVfeXFMTzdhZmxzRk5GX3ZFV2Q4M1BBTDhQcGRJcE9ILUFJVU5yNk8yVHhwRmo3anB0UkoyYVVmLWpKQlhUc0NSNFRWV0thcS03UFhxNWZsNlI0bGw3QzJlMzZuWFU3YmdJNHlUcGtNeDNJWjZrT1VoeWNJR1JraEtueEE1VzBvRUU1RGpWTjFzYjhibVJVOUcyRUlVcWVhUHBSNFBvTzhjQXVFSTFta1pUNkhjdlJsUll5REdDdUFiamhDbXNmTUx2eTRiTGw4N3pqVWZ4V05xcUVXRVNUbDRF?oc=5",
       "published_at": "2026-12-04T13:00:44+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -2114,7 +2114,7 @@
       "source": "Valor Econômico",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeEYxc3JRVkl3S3N1STdpOXBIVTdVQlduYTdWWXQ1eElVZ3hfRExkY0ozZFNWNFpZN3VpdERCU0tVWkFYUlZEbFd1TVZtaG02V0xPdDdCQV8zMkw5VXB5Vm8wU2wyN1paNEJMMUp6a3JYRHZKdFRtbE9nWEVYYTVtY256RlVLdnRDQzhHeGpzWDZCX0FxU1FRM3dJbURxT3hVWGQ1UUplWDRnWVNHMV9CVzJHV3JuS0st0gHHAUFVX3lxTE9mNWJ4cFBBQWdnUWI3RzdHY2F4U3hOVHR5WlREN3gxX0pNaGxtOElnZWxad2x3WE1RbURYVkRtNGIzS2ZibzJJeERob25tN2MyQ0ZpdjFsREpNYzhZYVRJaEdDV0dOVTgteEluU1JqYmNCWUtENGcwdzFlSlpVdlpVQmZiU0plMy1xRGExT3lqdXVNMjVrcU1MV1JtUHNXQjQzS2pyQ0o4eUlTRjNaYjVCQm9PQXlMZkwyWFN6eDZrREhVeXQ0S3c?oc=5",
       "published_at": "2026-12-04T12:35:55+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -2174,7 +2174,7 @@
       "source": "Panrotas",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMWd2NElIVlc2X0hhT1RtNGZNQXdUcGlsZEFYcFFGN3Z5eUN6TWFBZ1A2WUVydEE2WFNUTW5OUlV4VzhaVmZ0UXZza01GbEVlbkozZkxLSVBVMHZWUy1uSkRsRnc2anRmUFZOOWd3NEV6dU1XN1N6eEhKV0lmU0VfbEpuQmNielp4TnVPQVNkOGx1REZWOWFLTU9aSFAyUXNiMktudmhnSlJOX1ZTVGMtTkZlOGtWZUc0cEVyNWh1ZkFna251MHFibGtxMG1RVWNZZWMtZE9hUQ?oc=5",
       "published_at": "2026-12-04T12:19:00+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -2264,7 +2264,7 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdEFkX3QyOHlCVVlTZGc4ODhpc2U4emRVNXBhTk1RcngybjNvMXNLaFYtY2RjMnJ3dXBFU2FYaHV5SXlnRjJfakZPdkFfTmhjRlpnb25ydDB0ak13U1ZqYkxvX3I3TEVCc3ZkNGhEQ2cxaFBGMTQzWnJlN2plOWlxUHBfejgwOWdYV2Fud0lBS3Jsb0VmamN4YkhwbWRkYjhlbWV3aXBwU1V6NzVoNVYxZw?oc=5",
       "published_at": "2026-12-04T11:04:29+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -2294,7 +2294,7 @@
       "source": "policy.trade.ec.europa.eu",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSmNfRnFoenVWQmQ2YlZ1YXFSU09COElWbzdkR0ItZFVxUmJmY2tuRWRhQ0trWVFlNVFjTm5JOUNLbi1FTmVveDN1QThySHptQ0xlVVFEVm9NNFhBMENMNllIR0hoMmg0cUpKQlJsODZZa19xYmxkem5HSkxxY3Y0OHRORnZDNWNMX1V5Y0JSUG9RUG85Um1PQXF1UXFWbFdpZk03ckZGUXFpV3AxNXZZRzRWRVVVRUV3bTVJVXlHWkFSLW1KdWtUNmJIUEg?oc=5",
       "published_at": "2026-12-04T11:01:03+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -2324,7 +2324,7 @@
       "source": "The Edge Malaysia",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB5dGswVnl0ekVhdm10dnhlanpIaXR3c2hQWG1RVm1rUGFQVmU1Z3ZiblMtdU9HSExkOGJHZ0ZBc18wbTRWdndqUi1RSTlIMjU4?oc=5",
       "published_at": "2026-12-04T10:58:35+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Malásia"
       ],
@@ -2356,7 +2356,7 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNm1xT0tkeTZQOTlDRWhJcVFQbUV0dl9sN0luODlielJya0V6UlBhODZSbVdWdTczTzJrMXFWSVgtSzZsTkRhUF9uQWZzU2lGQ0w3OGVqZUI5TUhFWmNpUkJadEJMTERTdXJSZjRkSkhfNEtiblU2NVUzWUp0bnJWRDFrUHFadmVscVpFMmxyWkpQYkRQcU1nTWUtTmJmNnc2S2JXOGdITmFfZGRrUjdwSFRLeXk0eFdTNUd0dkpCS2ZFSWRH?oc=5",
       "published_at": "2026-12-04T10:48:10+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Índia"
       ],
@@ -2386,7 +2386,7 @@
       "source": "Perfil",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeVUxUF9ZY1ZMRGhNTFpqSTJLT3Fkams1QUUtZDBtZ09iY0sweUVwQlNMQjVQZ1lDbU4zTldLcGtfVXNnNnNrU2xJSkVETmp3cFc4YmJtaUpYa2Y3NXZtcEh0VTFKU0YzRkRWQ3F1V1h4NXJLTWZQblNKQlFMYmNqMXlVZXc1TkJVekRYXzRndjAtT3RvU3NjTlRiWmRuM2tWbmQ3Y25KZHRVc2lTcmhneUhJXzFEVXBLd1JpYjFqMnEwMEt5MmhDQg?oc=5",
       "published_at": "2026-12-04T10:35:00+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -2416,7 +2416,7 @@
       "source": "ANTARA News",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MdGZtcGxadXZzcFQ0WDlsRU9KX1UwaUtEb3BkTkw4SVBXbWp6V1FyZm8xZEJPOEp4U1EyZHFtenRtTWtXX3hBV2xmVjExUHo0NG1MVjdqYmk0dGRtUGFRYzhucFp2VzZSclliVA?oc=5",
       "published_at": "2026-12-04T10:31:36+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Malásia"
       ],
@@ -2448,7 +2448,7 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcTZ5b28yQjlYcHAxT1VyUTlDTm82N1Zac2VWa1ViOEpFZzdxcnRPbXlGSUZkWUhGaFVfMlJNbm5ySHhxUjluTGRCZm1KbGkzcnJjbFJvcE1QdnpaWWNoZy1GS0wwYWpnaUotUXlfTVJYeHJUVENrRHlwVzAtdXloS0ZWaGtqdE4wZDFNT21HYmRCNVI1R1JVMDZmcS1Jbl9PSFE?oc=5",
       "published_at": "2026-12-04T10:27:43+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -2480,7 +2480,7 @@
       "source": "ANTARA News",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPT3Y3cFJMWGFWMFE3TDNOZHNlbzRmTmlKV0dfaFBmSnBJTnNfWWQteHFpUXhZMXBWTGVoc1E2TnRPUlhBQVc4RUk3N1hSbmo0eldXMFh3TGVjQjhKd1M2T3JiTDFyOE0zbW8xdUNEbzBFLTJpM0JtSWtHYmx0NzJTa3NrOVdiQ1hmOFN3YUs3VXlsYTNzSVHSAZsBQVVfeXFMTVZyX3hKUHhZc3hhS3lhcHFxUUFhS3dvakdTazNXYVgyWFlRWFFoZTZuSHJ0a3ZNRkN4QVczUHVhZmhFcHhuYkc4V1N2ZURBODdfLVNvZjNYXzhRTWhPMm16OGVxbE84SkNrMXJwZFN3SlNCWjdWdVF1U1pGNzlPZy16OHhvTzU5WmhHakZjMEU0cHpscjZyVHA0dlU?oc=5",
       "published_at": "2026-12-04T10:27:15+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Indonésia"
       ],
@@ -2543,7 +2543,7 @@
       "source": "ANTARA News",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYllLdkZ4NS13TW1kbS0tZmJ4TjNTY05VcWVvZG85Y0R3TklnNVlqR3dJb3g1aE11ZkgtdGh3TldadHJCUHUtT1VRak9LcXoyUTQ4dHJUbHZkYlJubHNDeFhLLTNEdzVXbXd0XzZmTnNDRzF1VW1CcWRzUk15UkhveFJoVFVGTjdQVDRjNlQ0RUQ4SV9JLUI1MnhieE5oQXpDdUtrOXhqb9IBrAFBVV95cUxPVEo0ZFd6dDRSZzE4bkpYUlBSanI2OVZSbFVBQjVTN1prQTEycnVZcE9mUDhMVVRXNEFuR0VTTk5yUU1POFBZSFRma25NaUxpdVFMRGxvdXQ3QkRlMURpY2J4U2Q4a0FPZXY1THg0MnFBWVZoMXp5R2RUdUpicFBibmRCd3JEOUlxYlBnQk5XeDNPcExzdnh5bkNHai11dW96ek9SWWdvZFlCR2w3?oc=5",
       "published_at": "2026-12-04T10:16:25+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -2635,7 +2635,7 @@
       "source": "Equiti Global",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOXF3YzNTVlEwaVpLUlp4UUdzUlhpa0VFeENfM25pMEd3eDM3M29mcUxyOFdsZUFSRUpPSGN5OHlYa0hNRjROZzBWSkRPanZSZU1Ia3lTRzh0LUNuam5zV2YyX0tTTlhMMVdOUjJzeTNMY2taTko1cGlERzJndTduSXNVejlURVUwYkpaRkJTbF9wd29BU28zQTNqSGlWeWFVWXFQZ2l5X25odUNUWE1Wd1ZUa2g0NzA?oc=5",
       "published_at": "2026-12-04T08:41:42+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -2695,7 +2695,7 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxON1pCVVN1Rm1pZG9KaVRKODM5UzN6Ti13Wmppdldtd010blRQQTlWMURGTEFoVzhrXzNYNGNDUm03SlB5VUNUT2Qtb1k2aG5TQlk1OWJZUUthd2FpbnVuQzRmM0FUUVdEZWJPdEZoSFNEN3FIaW1qTHRTOGZET1MtanhPOS1CbzJNSmFHblpqenBKQkFhMkk2YW9IVnFxcUJTM0JaenpKTncwdUU0Z3BFcGNMTTRXa2JVRGc?oc=5",
       "published_at": "2026-12-04T08:25:04+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Índia"
       ],
@@ -2845,7 +2845,7 @@
       "source": "GOV.BR",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DZHBxWlhvNkdtdTlwZkQ5NjRMX3NWMU1penNOOFFYTTlFdVNiZ1JBZ3I2ZHZFRlY0R1h3YmRFYXhMUk9OVVF3V2hVNEdOMWh2RE1rb2NQSjJVYVo5NFM3VkRNVm1qd0VfZklScQ?oc=5",
       "published_at": "2026-12-04T08:00:00+00:00",
-      "collected_at": "2026-12-07T00:12:32.965680+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -2875,7 +2875,7 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOc3otQzhOVThHVFhGNk5Ya1o4blJ5UWlQeGZ2bzFZNmRWTWRqdkhGWGtFU01FMlBLM0Y3cnVVeV9aUDBzUm1aQldzUzF3bk5CUTNZSTF3MUh6dU9vOHlFS0twRV9oXzdMblFvSjluOWFOSjN2LU1EQnN1VjVTbW1fSHhzcXBoT2IyeURSeDFYZ1FHQzctMXMyVVNBNElPckdTdFhVaC15TjRNMmRaRkRoQ1BYRzlMZw?oc=5",
       "published_at": "2026-12-04T08:00:00+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -2907,7 +2907,7 @@
       "source": "Inkorr",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWUdRTUhLOU5vVUdzYWV5THFNbkEtUWVCekZldlB2cm1LQVoxYkl4aDRucGhJYzJPUGRmVEJWajdlcmhoR2J2T3czLXVoRVRRVHlzSm1rSTBqRGdVZHVNSVBaeXJuRlo0a3h1bEM2UWlIYlZtRVpLQ1A3bDhaNUZJcGZwLWRkNHFpdVNFZlhuNWt5aEJVM1hkRnpEbHZuYkpuS21sTmVscnVMMHctMElGVWlIVW9aZjJqbkdLMkNqcGhDZWw0RkRpeUNscGRWWFNYT2fSAdIBQVVfeXFMTVlHUU1ISzlOb1VHc2FleUxxTW5BLVFlQnpGZXZQdnJtS0FaMWJJeGg0bnBoSWMyT1BkZlRCVmo3ZXJoaEdidk93My11aEVUUVR5c0pta0kwakRnVWR1TUlQWnlybkZaNGt4dWxDNlFpSGJWbUVaS0NQN2w4WjVGSXBmcC1kZDRxaXVTRWZYbjVreWhCVTNYZEZ6RGx2bmJKbkttbE5lbHJ1TDB3LTBJRlVpSFVvWmYyam5HSzJDanBoQ2VsNEZEaXlDbHBkVlhTWE9n?oc=5",
       "published_at": "2026-12-04T07:52:15+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Estados Unidos"
       ],
@@ -2967,7 +2967,7 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcUw1cHVNQVRLTlRtUGtuelFvYXd1ZnNsT0FkeExXWTFCVllDUmdSa0VwY3RhRkZOejNvZUtQeUZqLXd0dkVrYi1ISVlHSF8zQ1E4RXNkM3NyLVgwZXBmWXJ0MTFJcV9zSWR0WS1IQ3c3bkJIQlQwTnVkQUV2VDU1WVhZQmp1UFhacFZ5REFmRFR6ekdiaHFkOUVZeEhfNXZHU1k3TGxRNXZtTkxCMGZpOVNjSlRFc185d3c?oc=5",
       "published_at": "2026-12-04T07:03:00+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -3179,7 +3179,7 @@
       "source": "Banco Central do Brasil",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1jX25VTUQ0WVR0MXlqdGFnMW1RTnFjOUkzaldCNjRXVnZQRDZYb0Z2RTVZdHAzOXN0czdNdEdVYmdUaFY4MVVUMHFmNFdpeFpSeVEwT21aZUhpX0tM?oc=5",
       "published_at": "2026-12-04T03:03:52+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Brasil"
       ],
@@ -3330,7 +3330,7 @@
       "source": "Agência Brasil",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeWJiaWdpQ0J6OVZ5cC04dUlwTlBhRE04OEY2RmpJN0h5LS04R196c1pRXzAwV0xnakZHM0hTQ2cyMTNlRXNPanljbktZS19LbEEyaGhIS0JSb0djZlNOTFFoYXdnamY1TXlVTFdlSEhidE44Ung0ZC1xOUlwNFlidTRIRnNjTC1QNm9ZZUY4eDdNeFRrcXdNTEtrV3pqM0JhblZiRmwyVHJFOW1TWjVtYjFkUGd1dElaQ0NsT2J2LUI?oc=5",
       "published_at": "2026-12-03T22:46:00+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Brasil"
       ],
@@ -3360,7 +3360,7 @@
       "source": "GOV.BR",
       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNaDh2YVQ0UEZ2NjZ6Y2tRM09ydS0ycGNBb2xPTVFiU3VVcjJycjh5dGJxendLQTlnMGlLNXR6UWdESUVTU1Zmel9pbWQ5bDJQQkRYZFNzWERUVjVqNTVDa29KRzJTd0xXZGdaMDZTQWZDLUdPY1ZwRVhmelNRRTVTU1g4ci1ucG1LQ0ZnYnJGVGUwMENmLUlNNzd3Qk5fN1p5WUhNMDV2WXUwcklNeGVHZjNWRGctd0xoMGJ3ZjV2V19talh0a0lwY1VtcW9fLXdTSVNvM3V6S21FLWVxbWlJMC01MS13Ml9HVGkwRXVZeDFUY2dtWW1ra3RoX1k?oc=5",
       "published_at": "2026-12-03T21:51:41+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -3420,7 +3420,7 @@
       "source": "EnergyNow.com",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOWtVOFBSWVhzVG5kSEI5SVlscW9HNHg5QUZsTHQ3V0d5eFlFV1Y0cEFsa0U0d2VqUV9uNGd1VUFkbjZJV0VnY2sxQ3RCUTJaMHBmUXpYbjByWkRna2p4S2tfd1NmN3RQU3ZMOFoyeldsQ2hhU3RuYlBfQ3hxMVRnV0Q0UGh5X0NvM2xidmdpaVZWaGttOUI3ZzFLb1FWRUhfaHozSlVn?oc=5",
       "published_at": "2026-12-03T21:28:40+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -3450,7 +3450,7 @@
       "source": "Canal Rural",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNzdYMlJIa1cyejFtMnJYYk5kX3NIMGY4V2szWEZ3Uk9PR1ppMGhCenpDUTF5dzZ5OEprLXVrNzBxRVRKWk4tTFk1UkZiR0FZWWJvY2lrU2xkSC1hTmFpNDI2N0xpN1FRMUgwN2t2RFhLV2dLVWJMVndTbEJYRnBNTmZwT3FfSFlJSkhhYlE4OGRzMmVfQ1FJYVNndW01bXg0SzJ0d25HaV9rdUh2TnFhN3RUd3FBSURjakZnN2VmdnR0d0t5OF93NHhzbGJGdkNLcU8wMHhfMA?oc=5",
       "published_at": "2026-12-03T21:24:05+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Brasil"
       ],
@@ -3482,7 +3482,7 @@
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV1hUa19SaHBnMWYzSFVqZW5uSTZqX1AyTVVkLXlLbVZwVXZjNVB6bkliaFZMdF9ieHpabDJLTkJ4THV4czZZeEQtWGdaVDhGZ19xWk1VVHE2clh1d3dPUVNvWTBHaFhGZnV3Y1BENmtFdHA3NkpVU2lOLVhGeWNjbjZfTHAyelBDenBuQWtZREJlbGstOWgwV1pn?oc=5",
       "published_at": "2026-12-03T21:22:00+00:00",
-      "collected_at": "2026-12-07T00:12:32.965680+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -3632,7 +3632,7 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbWtHMmZuMXFFM29tNFJ6b1RPRjBNdzU5U1ZBTnd4cllTVC1RWmlNWW80LS1PTmtDMV9mUms1ZGRsZEttOU1GSTNwZEw0WlA4ZXhNSnlzbUtfMVcxOHc5c1Nwd1IxendSVlZaQ3dyUWMwMS1WVm96QTNTVUloNXFONjRqTEIyRTU2YmZBd0pBRkI0VkNMLXR4WUtCSzBKU3lTbW9ldFRVVmE5VFBB?oc=5",
       "published_at": "2026-12-03T20:17:00+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -3662,7 +3662,7 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbl90aTdhRXRfaEFDQWdVZjlaN2FxLWcxVU9lOGg5UkItLUVIQUc1OHRkSFlsRDZGVGZSUHU2S1BMYWN4RjRCY0hCWHRYUTNCN2U1T2lka3p3VXRIMmJYUDZYakV2MVZiVHFIVWF2S3N1QlI5SVBjNWk1cWRiM0NkcHZ0a3otQWt0X0c5dEJsVmV0ZlNNQ0ctRVVEeVlIa01OOFYwakNZWQ?oc=5",
       "published_at": "2026-12-03T19:50:04+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -3812,7 +3812,7 @@
       "source": "Agência Brasil",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQel9JTFpMZ25YNHJDOEw1ZWlxS2IzSC14VzlOS1VOZWp4VGVUX3IzSGFXWDZXNm0tSm02QlltRVVQWlZ6TTNaMGJFRkprRFNFWkVEbndtUDg2YzJtMmNhSHBCa0E4WUptN1NoUXVhOEFDYmQ5NUNHVnFhREc5TldoTFdKdkRjUVBwOFREeTdHVFZGOV9aSnNQOFpQSmR4YVBiZ01JemgyV0ZnUHRtdW9OWmVYNGV1V0N3Wm9FYlh2NlZXbnI0YlE?oc=5",
       "published_at": "2026-12-03T16:50:00+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Brasil"
       ],
@@ -3842,7 +3842,7 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeFVabFcwVHcyRkdnMWRaVUo0SVJJUU1LX1VOT0JZSjBWZXpnVHZFSmJuS2I3WExOZzBaOElNNWZZSlphXzloUDBFamstUGJQZF96c1MwN1N0bno4b1l3REt1b1BoUTdxaUZnaXlzSkQzUzhjMUNOSWVrLXFlMllKTkpKTVdpcVR2aW83VHBGZ29DY1VCMlI5aGpUTFNDM3FYYzY0R2tsRTlaSkdZcl9wTVdqT2dqLVRJa19ibmdPa3VZZw?oc=5",
       "published_at": "2026-12-03T16:29:43+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -3872,7 +3872,7 @@
       "source": "CNBC",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB2eUdxcUlocTMzQ2wxQ1lnZEFEd3Izek5MLTFYOXhNUGxtNnlZTDJla1REUldHbFQ3WWlKdzBqTGxEVTNhaWxLMWN5QTRzS2tNemkwbUZNMC1lWm5rcV85cFd1c3p6VlRXaTVZdmtBa1Z4Q1BtcTBuLQ?oc=5",
       "published_at": "2026-12-03T16:13:23+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -3962,7 +3962,7 @@
       "source": "La Nación",
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRFZLeGlFYU9PallFdTlTd0JSeUxYcUNfM0ljdzJFYThubnlhbVc1b0ViamN2d3c5Z01Bc3pJd1hLd09md3JmdTEwSFVBY3BhY2pYa1NUNGhmQ0xHLTRPZktNaUNrSjlocmZWTGpXQURFUU0teTVRakNtalV1Q2dVdTdIWFI5eUtSVDYxVFpvalVYczBSaUdoWnFjOWxDT3FPQnFIOTA3c1B0RmlTZVNhUUE2T3Q1eHhWU01XLXAzYkw1bHdSTUJ5UFZKUE91YTR4WGxkcGpoLUlwLUw0X21LRjRB?oc=5",
       "published_at": "2026-12-03T15:13:00+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -3992,7 +3992,7 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOM3pxa1JYa1ctaDVJSThZemVpQzdvd194ZDliVk9ZQzlwZ3djZVRjTjJJNDRxNE9WZF9pTl9rTW1NTGFYS1MwSlFINXpJVEdNSmd3dGFMdzBUbjhHVWRiRnkxS1pWcEpvNU96WHZfSndIZG55TUoxNm04WEw5TU1oczI1ck1pZExCUnJxSjZoTXQ4bDB0MEYyWWNhMzlXRWVmd2R0azM1Z1ZvT1JSLWhfYlMyNGJaUG9CRUNoWkxLZHNzNVlDaU92SXpaOA?oc=5",
       "published_at": "2026-12-03T15:08:43+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -4022,7 +4022,7 @@
       "source": "The Edge Malaysia",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBGMmdPbFFOSTVsaktFQVBham1OVkF4NndVa1VaYUFkQ2NzLXdKbXItaWl1OUJyS3dObjFIRVh6NDJTcnN1ZVNJNkpPUVp2VUhC?oc=5",
       "published_at": "2026-12-03T15:08:25+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Malásia"
       ],
@@ -4054,7 +4054,7 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMGJUbVZFWmhPUlUwYm95YUJLaE1HenlYMDJjVUhxcDR6MFl0RThaYkF3N01yRTRpS0ZPVmZqRnhkRTAwdTZOenR5UEdXc3drT2Q3NEQ5TjBmQWdPbWxaSWhLcVZ0QWJ2UXBXZWRxME5Zb3dqSjAyc2xNRUhsWmFRcDNYV2xEaXZLOF9yVzV3NmY4OHF5a2lTRVRXeGdXYnBNRGpobUxuVQ?oc=5",
       "published_at": "2026-12-03T15:01:55+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Índia"
       ],
@@ -4084,7 +4084,7 @@
       "source": "CNBC",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORXNBVFlPTGE3MnRHeU9JX05hQS1GdndoQ0hOaWUwQVZHaWthQkRKSE05bUNsdndVWmQwRXV6TjUwN3d3RUxpTWFIOGZoc0p0YlhQX0VnOC1MZlNwbjBJTHlkNEhPYTZYZzlhOUhTSlFxanA1RnlfQnZGUFZGUEJ4OElOamxkbXJ2QUo4Sm03bUQ5c1V6QWtXdtIBngFBVV95cUxNNUdhY1pGS1lDTFQxLTBrck0zcVBpZmhpN3dZSWVsbTZIWVdLNV9mMHFMWldhUnI2SndSS185NjhNRTdPVmdLQmo2aUhwb2JoT0JMeGpWaXJkejZ6Rk9yMnJzc19oaDhoZFZkX1lfUTQzVDhBbDJYUGY3bm8yWHdnLUdVd1QtWTlHTWNRSEl4NTZVTEphVjVjZUtIYng2QQ?oc=5",
       "published_at": "2026-12-03T14:58:49+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -4114,7 +4114,7 @@
       "source": "Bernama",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBLcTB2LVBtYTVEbm9hdXBqQnJHSzBHYXh4bVdTVnhIUzBIWW00aWlFeFhkUmVnTDZCWHVNN2lHdkF0cHNwOFdISGtDdno2QXBRVEUteGZCLUtILVRXSHJ1OFlLWQ?oc=5",
       "published_at": "2026-12-03T14:46:12+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -4146,7 +4146,7 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeDF0eVB2SjBlNXZTZVRMcWxQeW1tUnVoRmdXb19vQXkwMmR6cURXanBERGZaMHI5YWZ1VlpVLXhzUldBOXhYeWhyWFEyOFJwejF2dnFzaGt6bHZ5d3NEbDBLcnVWMTlhVWZFQ3VWRDdDWURvZ1BpTVZsMUlfbXNlSXZHNWdwTXIxRHo4TFFBZmoyU0Q1UWh3dWh2amlDNHVOYk1JMnNVMjBzc1pYMkE?oc=5",
       "published_at": "2026-12-03T14:23:11+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -4176,7 +4176,7 @@
       "source": "CNBC",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZS13cHJMLU5wRFFsUUtWbjFBc3hwX3B0dVJSODJKaG1xSWU1MDkybmN1WnhQU1YtTURTaWdpWUZXeURoQktSbGEzUE1wZ1ZPcFZjeFBRYVg2eXNCMV9Va3pWb3B4Z0hqbmZ4NXI4dHNMdl8xV25oR0ZsMEo3OEpBTlc5YVdKQkJyNHBlRDlFWGrSAZYBQVVfeXFMUGRBS1RoVGdqVmhhSDg5M29HVVVnUFphTlhia0c5UWRSTVk5N19xenpLTi1TSXI4T2stTUo0Ti0zZTdQaUJ6QS1uWGdMUU9uM0k0Q1dSMDM1WXhXblJPenNDaTU4VXFuWTltYzFXTFlPUjNfc1ZMWnJvZGNQMGFCUUtaSEQ1YXdQNDhhTDBWLWl5a1JHcEtn?oc=5",
       "published_at": "2026-12-03T13:46:23+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -4206,7 +4206,7 @@
       "source": "CNBC",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9BWHo1X3U3Z3cxa2FtZWVtMXJPSVBnVGxkM3Z6bHRBd0dxSjE2U2g5RW4tLVBaeVVkYjV4YjA4ZWdzVkxUczhkUE9nanFqSmphcTJ6TV84NnE2dzlnU1hmUWM2eTFRbU43cXBOdFY3TGFhTmRSc1pZ0gF8QVVfeXFMT05kU3ZkYnBSSW5qa1pUbXVsZ2tIZHdyNHNpaEUxYnVnWXJyMHhLSUl6alFVbmtpR21HM29YRjl1RHFpRTNVSHBkTmdPUnhKODdlN1dYcWs0aUY1aHNCNGxJSW5OcHZYZmlFMV9qVDI3TmVmZVNJZ3ZnQWVMbw?oc=5",
       "published_at": "2026-12-03T13:40:08+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -4266,7 +4266,7 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPXzhTZFRJU1FqSkZqblFvZmlKeTliRFMzTVNld0loWFJPM3dFbVFGM21nMlRGam9GV0g4RHNHZ3F4QVY2VkxrSHV1S1htWFlzUExLREVSbnlkbTFfc3BFTGUwRWY5bzYyRlRlbTl1LXFvQmhqakhhOXBHNV9FSzZQcTl5S0taVGNRRXJ4R3lXS2w2VFVHdmxvZXNPTFZNN1JfUGlUSGFUVXhGWGtSNU8wTHNBSV92THV1WmZMQ0oyZFNTLTNfM2FBT3dnNGE?oc=5",
       "published_at": "2026-12-03T13:20:47+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -4296,7 +4296,7 @@
       "source": "Argentina.gob.ar",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOUNpSkVkUUl6WmVqMS14T1cxa1JqeGNjMWplLTZUY09NN0ZJTHB2Q0ZJTnloSmlxZHlhamNKQzBHVnpFLWR3MzZEWnJ5RHFrVDhkOXRMT2NXeU12cDBzLWpKT3RwbmljU2NLQ0FqVzdUS3p1RGFlNXVDaXozcmU1alByS3FEQmpwUk5icllGOUVWdmRvaWZqN3pMMHJSNldWRVdJek1xNkhVM2U2azlZVWRzVDZOTTJzbFFnMENjWkJydERCYmc?oc=5",
       "published_at": "2026-12-03T13:14:31+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Argentina"
       ],
@@ -4356,7 +4356,7 @@
       "source": "CNBC",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMDhSNnhrbmkzbk1GVzJTaklYODdjLWtORFozWUxLd1M2bzVwN3J1NHZYY0hGT2h1VE1ZY1VuZHZpa1ZXQ2JmOTBRUVU1YTY4Zk9zVlBaWU94UzkwYXMyZUZTVjFsTkVtSkl4ZlJBM0VWM21iU25kUjBPWDNnWmVjQWdDckxOLW1lX09RZ3RvN0xlalpFeG85VUV0TVdwLTExcUg5RVVoXy13eTRMYU05TDR2bFRFdXRLV09MbGVyM2VnY0k0S3FYSE5vWVVYNi1R?oc=5",
       "published_at": "2026-12-03T13:08:00+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -4536,7 +4536,7 @@
       "source": "Canal Rural",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd0Q5eDZpV0pxWnptTmZCRzJIVXVrbVhtRXlYcDFYWmp3QzVLRXBJeVlWaDQ5cmtXU3QwQ2UxUDg2Slk2QXRJRWJvNEltQVBRa2UwVmtBbnhTWnVmMW1ObzRhNC1tUkZZdk5CY056SUVBbklacmtKdmI4amtvUktnOXc5UDBDQ19GZHExckVfT1NuSDR5NVRlTnZPYWg1eC1TNndKMGxpQWNIZw?oc=5",
       "published_at": "2026-12-03T12:32:15+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -4568,7 +4568,7 @@
       "source": "CNBC",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeEJ5eGhWc2tDTVBuUnpaQ2ZkSjIxMnlJMW5RSFBhM0dMdHh5eTl0a3VTMWNCN1czMXNEOFc5eFVMa3Rya2lQeEo4MnZQbDFvTjRNLTRBc01DTEdRb0x4QklxOUYzakkzZ2M3dzNKTm9BR3huMDlwaWVOYzZrTy1mYjRSQjBaX3p0VmlvQ0RUZTAzY01jMG5v0gGcAUFVX3lxTE5ISmlHSHB1dVB2b2FQTjlSc1l3OG8zY1ROWjhGU0tTM0pPVk1UcnU3Y1h3MFlGUVhYOUMtM2luam9BazJ5SFc1WlI0cDFYSnlGSFFTTERhUHhMeHlXbnVxekw4dnh1NUZBLWdDQnRHSm16NUc3RnZaMGxaTmxzSk0zcDlweGY2OWN6U1FkazN0NWF3TjUyVlV2YXMwMQ?oc=5",
       "published_at": "2026-12-03T12:30:01+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -4688,7 +4688,7 @@
       "source": "IBGE",
       "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48863-producao-industrial-varia-0-2-em-outubro-de2026.html",
       "published_at": "2026-12-03T12:00:00+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Brasil"
       ],
@@ -4711,7 +4711,7 @@
       "source": "Canal Rural",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQN0dHQVdheDlYR1lDZFY5RFI4MFFoZ2pBaHRNbE5rZFNUM3hLYWlIY1ZFOVQwUDVwRzVoRUc5RHl0Tmh3bVFtQ1c1N3Vrcmt6X0J1QjlFZlZuNGdqeWdqc1NLX3ZOb1RqZ1Nqb2pBSWlTT2daWGtuQk4xSFliMm0wU0dSWi14aktYT2pvSjVKai1hY3pFWXdJR1Q0YURDcFkxeVpsUGM0eFVYZF9ScWRhUEJtR20yNFNMOEViWl9VT210NlRDUHZzX210ajBfVzBxSWxxX3pfbXN3dDJENnpNdkRaY1R5Q3M?oc=5",
       "published_at": "2026-12-03T11:57:05+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -4803,7 +4803,7 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMUdXMmhMdklhMnpqbnM2X0JpRnhmZlVSSmNaczZzUy1Kb1A0Q0FWTFNsbGxaSFMxWk9PcXROV2dyWFQ3Y1NKaEk2akFlWFZXZmN6dTZ0MWw5V19vaEVrSkYwNkFiQnY2LVk4RmNyZE9Od2J2R3ZsZk9MdHA2cDlkcUFWQWd5a2FwS2hJRlU3RHFkVVJfQWN2NDZqYm1fZ0FFOURJVXFB?oc=5",
       "published_at": "2026-12-03T11:18:00+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -4833,7 +4833,7 @@
       "source": "The Edge Malaysia",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1feVI3WXMza2dxZGM1VVZ6bWFPLUViWkRla3lQMUR3Y1JLLW9pMjJNMmdfdjBVWWVsQXRqNU56QjdYaWVaTGNOcjdQVXVIVlhB?oc=5",
       "published_at": "2026-12-03T11:13:12+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Malásia"
       ],
@@ -4895,7 +4895,7 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQmlhTmJZZWFsN21IcnhIcTNuQnYzTHJaT1djSndUWVB3N1p3T3pmNEdRVjFhd0VhQ1lFenlWdFhnMk5rdzR3cGhCRGF4WmtGVDctd0tnaHRUVVp4NS1tYVA4V2hhQ0ItdzhoU1AwQ0F6Mm5ESm5pUEVhZXd6OExRTmRyQzhsazZoUzhXY0pmYU5qTGpvd0hhTHJsU01QQzl3VXFOSGJmaDBqc25iVXBMM19ha3k4VE1L?oc=5",
       "published_at": "2026-12-03T10:07:30+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -4955,7 +4955,7 @@
       "source": "Valor Econômico",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOWR1Mm9BN0x2V05lLVk1OTNCYWxfMjhGekxJSi1ZNGdnMTQ2bHFwaW80aTVWX2JfNFBqWjJrU0M0ZjMzSkpBRUszT3hfeGdnbjdlZURjUDFCSEtjZHdUU3pLWk5oU2xidlNTYUlsVzZ3andXb2Z6dUN1dzVBSVRXVk5pa3NISFVIamxOM2t0aDcwVm9nV0tDbkRPYUdpVTNnX3dkV3VJUW8zZUYxSmUxUUVqdDFqZjI3LUVNdUtHbWxsTEXSAdIBQVVfeXFMTlJRelljdzNJOGhIYlJrblZtM3JpTE5yM0FXc2JhRHBRaVRHR1A5VVRRUl9OTDRhV054TzAwdzBrMTFEcktTREtmOXUtN0hKZjkwZUZUTGpURDBaVVRtTnB1elphLWJlcXpONGNKQjhWd21fVmFZQ0RIaGxkTThseUJ6czZLWFdWbmRaN3ZuS1BFSmVkMnlMNWJRZ2lSX2J5VHZZSzRXak4tVGVvcmd0ZEZhby1yTU52ZzNwSU02R3pFXzVGam5pdG1wQjg5aXdPU0xB?oc=5",
       "published_at": "2026-12-03T09:30:40+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -5015,7 +5015,7 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeFd5czkwYWJOU2ppOFp2RE8xSTFMbFk1SkdFQkxUT1YwSTZjTlctelZVNGRaOF80RDFCNTdHSzlCZFg2ejBVMVZfalJiOEliZm5pY2UybXJaRU9ORGRzX19PYU5IQzRPcUVtZjRBZFdieGQ1LUVIXzdDbjlEejB4d0ZiUURPek1nRlhGYXR5LVY4ZDBZS3MtS3lGaTE5c2FveUVfY0t5aXV3QQ?oc=5",
       "published_at": "2026-12-03T07:31:00+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -5045,7 +5045,7 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVGJHY1ZESWZHOWFsVzVsQlVkM2k1UzAxUVJoeUxoNVFxVmpQSnBaOXQ2OHJobGJVTm9OTm9ablI0eTcyU0JrVUE4SUhkV09pQnowbFpvQWpDYkw0U0xLUFZ3QTZIVzYzUks4aG5MSlpNTjVTSS05UUV2dGZoVGFURVF0cF96cmZNcGw1ZUd5ZVJXUzFETXY3YzVKU01GeUlXM1c2cXhrZnI4NUVHTXhKbng4SmhSckVySnU3MA?oc=5",
       "published_at": "2026-12-03T07:30:27+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -5075,7 +5075,7 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRlZmS1BXV3hHcVc2YjFKSVMzb3Z5ZE0xTGtDS2dJMVUtUVBEZ2FXNUFoRDhGTDZGMm13aGdUR3hHZWNNMm4zR3YyOGVsSTA5TTFlZHhuTVBJLU5ScjNOLTM4MU03dUNoajFEa0pmcmJyVTBiSlBfbUhhMW51SXpsUXg0MnRuT1ZCV19TcTB6dU5Dd0l4ekMtbVVsUW4za2RONEtia1V0dHBVZkE4R3k4WGxCd3ZVc2ZYdlpaZ25VeFdkQjlvY0ZFRlYwSks?oc=5",
       "published_at": "2026-12-03T07:30:00+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -5105,7 +5105,7 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbmxiNm5TUHE2T3dYTFBzRUU5aS1OWjFISWpJR2QwdVFMQmxDUUlOREp1SXQyZEhVYVVEVVFvTkhWcmx4NkpDT0w5MlhkSWwwd0pzLTY4eFFmVk1uUm5lOF9ldW5sR3N6X1hMQllpblBoMXZZTmdwc2dMMTA5M0ozV052N3ZKanpTSWp3WWhfUVBGRS1QUUI3aU0za0EzaVlK?oc=5",
       "published_at": "2026-12-03T06:58:00+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Índia"
       ],
@@ -5135,7 +5135,7 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUTE1Yzl3M2VZaDdiZHQ1U1Z0YnJWVW5xbXNuNi04cENxRWpFV1dVenN0Vy1pOWpjUWtKeHpsbDhna1Q2VmZWajlGeHFmcXU5VXJtZ1FvX1hhd2ZUZTloSmVKcXVrYlVadGc4NDA4a2ZsMkZPUGFwc3ZIblFhUFk4TThVWVB4ZXhEdWhoZ2xxQk9KQl9HZUJTUERnV0c2YXg2Smt2WGdHNnNEWmZwZ1Fnb2pUTFhpZw?oc=5",
       "published_at": "2026-12-03T05:23:39+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -5165,7 +5165,7 @@
       "source": "The Edge Malaysia",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBBUzhiZURmeXpnX0JFdjJOMDZrWkkwY0xhNnp2T0hMSURhcWN4MTNLT084cGY5aWNwakFHS1VzNjN6SklJX0JEaGNPMlUwSDMx?oc=5",
       "published_at": "2026-12-03T05:12:54+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Malásia"
       ],
@@ -5197,7 +5197,7 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUFFOaS00UXdJNndaMXhwcnUtdkdDR3VYVEpCeGVFOGFCZWY5c29EVHFuTDhOOGJKV3pMYXl2di1TcjZDcjdLLXZMdjVnc29TTE4tUVptRG90aW94T3lwS0EzTW9FbENaZUZfSFM4TUpYNWtpQUlQRlJyVVhWNkhfNWhVUHNXelpUemN1cjU4QmJTT1IwVUJYMndxcHV0TmNzMXQzSnp3QWk1VGtaWFhMc2ZmNFN1Zw?oc=5",
       "published_at": "2026-12-03T05:08:00+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -5227,7 +5227,7 @@
       "source": "The Edge Malaysia",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBJendjR1hhSm5pWEwwR2Fla3JIX0pKWS0tUmk3aHk4TTZ4MlUxSW4wcTMzS25YemN0LUktYW0xR2sxQzcxSU1pblJucF9fSGNI?oc=5",
       "published_at": "2026-12-03T04:30:27+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Malásia"
       ],
@@ -5321,7 +5321,7 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSC1SS1FUTUY5NUhIZ3hKbWMzelBpeDJfYXJvRS1mMm4zRlAxOGpZRGdpSnVrQUtvYlQzcGpSTTdBQXVBa1hOejNsSlE2YS1nSzhVMHVERHMzUmI0bWJ0elRfRGZPY29iOEs0MGFKd1FuNk5aeTh0bmVOeFo1SFNDWE4za1UzeUd3cjBCb1pKdmsza204M2FydV8wYUdKUmNaVTVjX0FIRElReWpXZGx5UENUQ19acTkxaUhwZDNxM0VuRDBmSEhyeGhJcDQ?oc=5",
       "published_at": "2026-12-03T01:12:46+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -5381,7 +5381,7 @@
       "source": "Canal Rural",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTWNzQVpJeEF1SFk2SlZ6SjE3SzVlNkFKZmtDS0VQbjRld2xRSm9KcW9GTDQ2eEJPV0luWktZNF9TUTlWbHE3NUhJbGxTXzQ0d3BvOU1mUEtyVFByRFV5akJOSGg2eFdtcjNHTVFCYTFlTUV4MEl3R2hfWTBORmE1UmFvaGJkemVWS0t0N3JUV0ZOaXp2bVB0clp0NGRYc1RUcEEya3JaMmxNam9GMnp1M0ZXX21yOVlFSml1TXVB?oc=5",
       "published_at": "2026-12-02T21:18:10+00:00",
-      "collected_at": "2026-12-07T00:12:32.965680+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -5411,7 +5411,7 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdC1LRTdYWDhVLWg1X0JBWV9CLWsya0dfQm1LZGFVdV8xMkJZUE5CbVM1NVNqa2ZfUThDVDJLS0xyb1RtdTBJMGJJMi14Y1BqRXNIWjBxNzJZVTEzYjhTelFWS3B2Vk1QM2d0YXpGZF8zem5OR3FlbmVRdTJwLUJMNDdaaUhmRTg3NXdIeFE4NlU0M3dNcjcwRDEtcDFidV9qdDFXZG1NaE9kUTFKZDBueVFRd2hlRFFSWnRWMm51S19ucHNy?oc=5",
       "published_at": "2026-12-02T16:34:18+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "China"
       ],
@@ -5441,7 +5441,7 @@
       "source": "IBGE",
       "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48823-pib-varia-0-4-no-terceiro-trimestre-de-2026.html",
       "published_at": "2026-12-02T12:00:00+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Brasil"
       ],
@@ -5464,7 +5464,7 @@
       "source": "GOV.BR",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcWlobDhFS0FScWpxTlNtcHFQR0cxWUdzdlVIZzhXMWRqVlJLaGh2REdySkFyemdfVWVjYU9uU0JUQWpreU0wV1dvNzZOajRHTE1NSXBsVmtOTmIyQkFBaFFsTUJyLXdvNU4zN0p0MktVMUFfejEtRy1OMTZyeWlaYi1kdkhHZXUwaG11RWQwUjZVRUVvS3FPaDZfYzFIUQ?oc=5",
       "published_at": "2026-12-02T11:57:00+00:00",
-      "collected_at": "2026-12-07T00:12:32.965680+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Global"
       ],
@@ -5556,7 +5556,7 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOODRlRkNXeEhTNW1mbjNFeWNONW9BUklEaWZCb0tSR2t2WVJxQmR2aW9tUnZ3Um56R05RNUVEYnhLZUZwbkV3bGE1SWs3bGcwcFZkX1JJTkZXSFpwcVpsTmtmQzZQZ050U1ViZFZINEtTOWFZQkhFNWdybFlNdTFwRGJrM25GWTNpNk1rM001MXdDV3dTMUJFM24waWpnWE1YZ2NUOHVmZm9TWXVWZ2MzM2RtSWE4VEVFUGxPR3BHcmxBaHZza1RhNQ?oc=5",
       "published_at": "2026-12-02T08:00:00+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Malásia",
         "Indonésia"
@@ -5589,7 +5589,7 @@
       "source": "The Edge Malaysia",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBKNW5DZ1ZuT19mUExVVWZORGhSZmw4b054SXUwUkNoNGxHM241QlhtTDZVWS1TcFRjN2Z6UE9JS25JVm9tV3I3R3hMb25vdzlq?oc=5",
       "published_at": "2026-12-02T07:58:26+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Malásia",
         "China",
@@ -5623,7 +5623,7 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN1pCb0daSDhvMjNGNnNnY0w4WGotYWU1YTk2UEJ2WFMtWlFHWXo2dzZtYmc4WjdwYVVaZ0F0U0xKWml5alpBbkJGLTZEcTIwLXBWWFlfSVFpTk9TUFNkVDVXNm05R1ljaW15REVQWHpPUjFMMVpjeXl0U3BRZ2tQdTV0YXJtTlJHcWkxcHJqajNlWjFaTHgzT3BMdTgzeDlMMG1LeFE5ODgxQldZR1M1UmNkcw?oc=5",
       "published_at": "2026-12-02T04:49:47+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "China"
       ],
@@ -5713,7 +5713,7 @@
       "source": "IBGE",
       "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48778-pnad-continua-taxa-de-desocupacao-e-de-5-1-e-taxa-de-subutilizacao-e-de-12-7-no-trimestre-encerrado-em-outubro.html",
       "published_at": "2026-11-27T12:00:00+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Brasil"
       ],
@@ -5766,7 +5766,7 @@
       "source": "IBGE",
       "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48745-conta-intermediaria-2025.html",
       "published_at": "2026-11-26T13:00:00+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Brasil"
       ],
@@ -5914,7 +5914,7 @@
       "source": "Federal Reserve",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
       "published_at": "2026-11-24T19:00:00+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Estados Unidos"
       ],
@@ -5967,7 +5967,7 @@
       "source": "Federal Reserve",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
       "published_at": "2026-11-18T19:00:00+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Estados Unidos"
       ],
@@ -5990,7 +5990,7 @@
       "source": "Federal Reserve",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
       "published_at": "2026-11-12T17:45:00+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Estados Unidos"
       ],
@@ -6013,7 +6013,7 @@
       "source": "Banco Central do Brasil",
       "url": "https://www.bcb.gov.br//publicacoes/atascopom/04112026",
       "published_at": "2026-11-10T14:29:49+00:00",
-      "collected_at": "2026-12-07T00:21:23.594457+00:00",
+      "collected_at": "2026-12-07T00:26:34.971390+00:00",
       "regions": [
         "Brasil"
       ],

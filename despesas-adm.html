@@ -8,17 +8,20 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' blob:; connect-src https://hdsjwbgnlfqgnlidthrc.supabase.co https://brasilapi.com.br; worker-src 'self'; base-uri 'none'; form-action 'none'">
   <title>Despesas ADM | Mundo Novo Trade</title>
   <link rel="stylesheet" href="./assets/css/mn-earth-background.css">
-  <link rel="stylesheet" href="./assets/despesas-adm/scan.css">
+  <link rel="stylesheet" href="./assets/despesas-adm/scan.css?v=banner-interno">
   <script type="module" src="./assets/despesas-adm/scan.mjs"></script>
 </head>
 <body>
   <p id="session-status" role="status">Validando sessão do portal…</p>
   <div id="workspace" hidden>
     <a class="skip" href="#smart-scan">Ir para Smart Scan</a>
-    <header>
+    <header class="mn-module-banner" aria-labelledby="expenses-title">
       <img src="./assets/mundonovo-trade-logo-oficial.svg" alt="Mundo Novo Trade" width="146" height="68">
-      <div><h1>Despesas ADM</h1><p>Inteligência Financeira e Controladoria</p></div>
-      <a href="./portal-v7.html">← Voltar ao portal</a>
+      <div class="mn-module-banner-copy">
+        <h1 id="expenses-title">Despesas ADM</h1>
+        <p>Inteligência Financeira e Controladoria</p>
+        <a href="./portal-v7.html">← Voltar ao portal</a>
+      </div>
     </header>
     <main id="smart-scan">
       <section aria-labelledby="scan-title">

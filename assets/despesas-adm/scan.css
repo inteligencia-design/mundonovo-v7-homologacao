@@ -7,7 +7,9 @@
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
 body { color: #fff; background: #080808; margin: 0; font: 1rem/1.5 system-ui, sans-serif; }
-main, #session-status { max-width: 1120px; margin: auto; padding: 1rem; }
+#workspace { --module-width: min(calc(100% - 2 * clamp(.75rem, 1.35vw, 1.25rem)), 1600px); }
+#session-status { max-width: 1120px; margin: auto; padding: 1rem; }
+.mn-module-banner, #smart-scan { width: var(--module-width); margin-inline: auto; }
 /* Proporções do cabeçalho do Mundo Comex com a foto do Card Despesas ADM. */
 .mn-module-banner {
   position: relative;
@@ -17,9 +19,7 @@ main, #session-status { max-width: 1120px; margin: auto; padding: 1rem; }
   grid-template-columns: clamp(76px, 18vw, 155px) minmax(0, 1fr);
   align-items: center;
   column-gap: clamp(.625rem, 1vw, .875rem);
-  width: min(calc(100% - 2 * clamp(.75rem, 1.35vw, 1.25rem)), 1600px);
   min-height: 132px;
-  margin: 0 auto;
   padding: 1rem 1.25rem 1rem 0;
   border: 1px solid #51452e;
   border-radius: 16px;
@@ -86,7 +86,7 @@ h2, h3, a { color: var(--gold); }
 h1, h2, h3 { margin: 0 0 .35rem; line-height: 1.2; text-wrap: balance; }
 h2 { font-size: 1.25rem; margin-bottom: .8rem; }
 h3 { font-size: 1.05rem; }
-main { display: grid; gap: .8rem; }
+#smart-scan { display: grid; gap: .8rem; padding-block: 1rem; }
 section { padding: clamp(.8rem, 3vw, 1.3rem); background: #141414f5; border: 1px solid #51452e; border-radius: .55rem; min-width: 0; }
 section:hover { box-shadow: 0 0 15px #d4af3730; }
 .actions { display: flex; align-items: center; gap: .55rem; flex-wrap: wrap; }

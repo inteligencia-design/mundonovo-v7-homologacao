@@ -90,7 +90,7 @@ h3 { font-size: 1.05rem; }
 section { padding: clamp(.8rem, 3vw, 1.3rem); background: #141414f5; border: 1px solid #51452e; border-radius: .55rem; min-width: 0; }
 section:hover { box-shadow: 0 0 15px #d4af3730; }
 .actions { display: flex; align-items: center; gap: .55rem; flex-wrap: wrap; }
-button, input { border: 1px solid #777; border-radius: .35rem; padding: .55rem .7rem; min-height: 44px; min-width: 0; background: #222; color: #fff; font: inherit; }
+button, input, select { border: 1px solid #777; border-radius: .35rem; padding: .55rem .7rem; min-height: 44px; min-width: 0; background: #222; color: #fff; font: inherit; }
 button { cursor: pointer; touch-action: manipulation; }
 button:hover, a:hover { border-color: var(--gold); box-shadow: 0 0 9px #d4af3755; }
 button:disabled { opacity: .65; cursor: wait; }
@@ -98,6 +98,7 @@ button:disabled { opacity: .65; cursor: wait; }
 :focus-visible { outline: 2px solid var(--lime); outline-offset: 3px; }
 .key-row input { flex: 1 1 15rem; }
 .fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 225px), 1fr)); gap: .75rem; }
+.fields-stack { display: grid; gap: .75rem; align-content: start; min-width: 0; }
 .fields label { display: grid; gap: .2rem; align-content: start; }
 small, .muted { color: var(--muted); }
 small:empty, #key-status:empty { display: none; }

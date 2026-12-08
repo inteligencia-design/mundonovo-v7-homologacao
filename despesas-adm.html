@@ -8,7 +8,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' blob:; connect-src https://hdsjwbgnlfqgnlidthrc.supabase.co https://brasilapi.com.br; worker-src 'self'; base-uri 'none'; form-action 'none'">
   <title>Despesas ADM | Mundo Novo Trade</title>
   <link rel="stylesheet" href="./assets/css/mn-earth-background.css">
-  <link rel="stylesheet" href="./assets/despesas-adm/scan.css?v=paineis-alinhados">
+  <link rel="stylesheet" href="./assets/despesas-adm/scan.css?v=centro-de-custo">
   <script type="module" src="./assets/despesas-adm/scan.mjs"></script>
 </head>
 <body>
@@ -52,7 +52,21 @@
         <p id="key-status" role="status"></p>
         <p class="muted">Dados em conferência nesta sessão. Gravação financeira indisponível.</p>
         <div class="fields">
-          <label>Fornecedor<input name="supplier" data-field autocomplete="off" maxlength="160"><small></small></label>
+          <div class="fields-stack">
+            <label>Fornecedor<input name="supplier" data-field autocomplete="off" maxlength="160"><small></small></label>
+            <label>Centro de custo
+              <select name="cost-center" data-field autocomplete="off" aria-describedby="cost-center-source">
+                <option value="">Selecione o centro de custo</option>
+                <option>RH</option>
+                <option>Comercial</option>
+                <option>Controladoria</option>
+                <option>Financeiro</option>
+                <option>ADM Maringá</option>
+                <option>ADM Porto Velho</option>
+              </select>
+              <small id="cost-center-source"></small>
+            </label>
+          </div>
           <label>CNPJ<input name="cnpj" data-field autocomplete="off" spellcheck="false" maxlength="20" aria-describedby="cnpj-source"><small id="cnpj-source"></small></label>
           <label>Emissão<input name="issued" data-field autocomplete="off" type="date"><small></small></label>
           <label>Valor total (R$)<input name="total" data-field autocomplete="off" type="number" min="0" step="0.01" inputmode="decimal"><small></small></label>

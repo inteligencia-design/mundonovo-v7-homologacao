@@ -6,7 +6,7 @@ const endpoint='https://hdsjwbgnlfqgnlidthrc.supabase.co/functions/v1/portal-v7'
 const key='mundonovo.v7.homologacao.session';
 const base='https://inteligencia-design.github.io/Mundonovo-global-oils/';
 const paths={'calculadora.html':'calculator','teste-bolsas.html':'stocks','logistica.html':'shipping','refinarias.html':'refineries','contratos.html':'contracts','outros-produtos.html':'products','curva-mensal.html':'curve'};
-const sections=['home','quotes','supply','news','intelligence','comex','portfolio'];
+const sections=['home','quotes','supply','news','intelligence','comex','portfolio','expenses'];
 const all=[...sections,...Object.values(paths)];
 const q=new URLSearchParams(location.search), screen=q.get('page')||'home';
 const token=localStorage.getItem(key), notice=document.querySelector('#notice');
@@ -20,6 +20,7 @@ document.querySelector('#logout').onclick=async()=>{try{const r=await api('logou
  if(screen==='home'&&!q.has('cadastro')&&!q.has('recuperar')){
   location.replace('inicio-homologacao.html'+location.search+location.hash);return;
  }
+ if(screen==='expenses'){location.replace('./despesas-adm.html');return}
  if(screen==='portfolio'){
   const validation=await api('validate');
   if(validation.status===401){if(localStorage.getItem(key)===token)localStorage.removeItem(key);login();return}

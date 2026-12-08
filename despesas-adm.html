@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="pt-BR" class="mn-earth-page">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080808">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' blob:; connect-src https://hdsjwbgnlfqgnlidthrc.supabase.co https://brasilapi.com.br; worker-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Despesas ADM | Mundo Novo Trade</title>
+  <link rel="stylesheet" href="./assets/css/mn-earth-background.css">
+  <link rel="stylesheet" href="./assets/despesas-adm/scan.css">
+  <script type="module" src="./assets/despesas-adm/scan.mjs"></script>
+</head>
+<body>
+  <p id="session-status" role="status">Validando sessão do portal…</p>
+  <div id="workspace" hidden>
+    <a class="skip" href="#smart-scan">Ir para Smart Scan</a>
+    <header>
+      <img src="./assets/mundonovo-trade-logo-oficial.svg" alt="Mundo Novo Trade" width="146" height="68">
+      <div><h1>Despesas ADM</h1><p>Inteligência Financeira e Controladoria</p></div>
+      <a href="./portal-v7.html">← Voltar ao portal</a>
+    </header>
+    <main id="smart-scan">
+      <section aria-labelledby="scan-title">
+        <h2 id="scan-title">Smart Scan</h2>
+        <div class="actions">
+          <button class="primary" id="start" type="button">ESCANEAR NOTA FISCAL</button>
+          <button id="stop" type="button" hidden>Encerrar câmera</button>
+          <button id="photo" type="button">Fotografar comprovante</button>
+          <button id="image" type="button">Importar imagem</button>
+          <button id="pdf" type="button">Importar PDF</button>
+          <button id="xml" type="button">Importar XML</button>
+        </div>
+        <input id="photo-file" type="file" accept="image/*" capture="environment" hidden>
+        <input id="image-file" type="file" accept="image/*" hidden>
+        <input id="pdf-file" type="file" accept="application/pdf,.pdf" hidden>
+        <input id="xml-file" type="file" accept=".xml,application/xml,text/xml" hidden>
+        <video id="preview" aria-label="Visualização da câmera para leitura de código fiscal" autoplay playsinline muted hidden></video>
+        <p id="scan-status" role="status">Aponte para o QR Code ou código de barras, importe um arquivo ou informe a chave.</p>
+      </section>
+      <section aria-labelledby="review-title">
+        <h2 id="review-title">Conferir dados</h2>
+        <label for="access-key">Chave de acesso</label>
+        <div class="actions key-row">
+          <input id="access-key" name="access-key" autocomplete="off" spellcheck="false" maxlength="64" aria-describedby="key-help">
+          <button id="check" type="button">Validar chave</button>
+        </div>
+        <p id="key-help" class="muted">A chave identifica o documento. Importe XML ou PDF para preencher os dados disponíveis.</p>
+        <p id="key-status" role="status"></p>
+        <p class="muted">Dados em conferência nesta sessão. Gravação financeira indisponível.</p>
+        <div class="fields">
+          <label>Fornecedor<input name="supplier" data-field autocomplete="off" maxlength="160"><small></small></label>
+          <label>CNPJ<input name="cnpj" data-field autocomplete="off" spellcheck="false" maxlength="20" aria-describedby="cnpj-source"><small id="cnpj-source"></small></label>
+          <label>Emissão<input name="issued" data-field autocomplete="off" type="date"><small></small></label>
+          <label>Valor total (R$)<input name="total" data-field autocomplete="off" type="number" min="0" step="0.01" inputmode="decimal"><small></small></label>
+          <label>Finalidade<input name="purpose" data-field autocomplete="off" maxlength="240"><small></small></label>
+        </div>
+        <details id="supplier">
+          <summary>Smart Supplier</summary>
+          <p class="muted">A consulta cadastral envia apenas o CNPJ à BrasilAPI.</p>
+          <button id="supplier-check" type="button">Consultar CNPJ</button>
+          <p id="supplier-status" role="status"></p>
+          <dl id="supplier-data" hidden></dl>
+        </details>
+        <div id="items" hidden>
+          <h3>Itens do XML</h3>
+          <div class="table-scroll" tabindex="0" role="region" aria-label="Itens extraídos do XML">
+            <table><thead><tr><th scope="col">Descrição</th><th scope="col">Quantidade</th><th scope="col">Valor unitário (R$)</th></tr></thead><tbody></tbody></table>
+          </div>
+        </div>
+        <p><button id="reset" type="button">Limpar conferência</button></p>
+        <details id="conflicts" hidden><summary>Divergências para conferência</summary><ul></ul></details>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

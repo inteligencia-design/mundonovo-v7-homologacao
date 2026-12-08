@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T21:14:20.436952-03:00",
+  "updated_at": "2026-12-08T01:38:14.955220-03:00",
   "rows": [
     {
       "ship": "HOEGH GIANT",
@@ -793,7 +793,7 @@
       "quantity": 600.0,
       "unit": "t",
       "bulk_liquid": true,
-      "needs_review": false
+      "needs_review": true
     },
     {
       "ship": "FLUMAR MACEIO (REB)",
@@ -821,7 +821,7 @@
       "quantity": 5160.0,
       "unit": "t",
       "bulk_liquid": true,
-      "needs_review": false
+      "needs_review": true
     },
     {
       "ship": "SOUTHERN XANTIS",
@@ -883,7 +883,7 @@
       "quantity": 36699.0,
       "unit": "t",
       "bulk_liquid": true,
-      "needs_review": false
+      "needs_review": true
     },
     {
       "ship": "PROTEUS INGRID",
@@ -1119,8 +1119,8 @@
   "minimum_methanol_tonnes": null,
   "last_schedule_date": "2026-11-05",
   "source_counts": {
-    "esperados": 413,
-    "fundeados": 111,
+    "esperados": 411,
+    "fundeados": 109,
     "programados": 62,
     "atracados": 3
   }

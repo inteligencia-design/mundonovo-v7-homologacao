@@ -40,7 +40,7 @@ function exactMatch(text, expression) {
   return found.length === 1 ? found[0] : '';
 }
 
-export async function readFiscalPdf(file) {
+export async function readFiscalPdf(file, recognizeScannedPage) {
   const pdfjs = await import('./pdf-6.5.438.min.mjs');
   pdfjs.GlobalWorkerOptions.workerSrc = new URL('./pdf.worker-6.5.438.min.mjs', import.meta.url).href;
   const task = pdfjs.getDocument({
@@ -52,6 +52,7 @@ export async function readFiscalPdf(file) {
     useWasm: false,
   });
   let text = '';
+  let confidence;
   try {
     const pdf = await task.promise;
     if (pdf.numPages > 30) throw new Error('Selecione um PDF com até 30 páginas.');
@@ -62,19 +63,42 @@ export async function readFiscalPdf(file) {
       if (text.length > 250000) throw new Error('PDF com texto acima do limite de leitura.');
       page.cleanup();
     }
+    if (!text.trim()) {
+      const scanPages = Math.min(pdf.numPages, 3);
+      const confidenceByPage = [];
+      for (let number = 1; number <= scanPages; number++) {
+        const page = await pdf.getPage(number);
+        const original = page.getViewport({scale: 1});
+        const viewport = page.getViewport({scale: Math.min(3, 2100 / Math.max(original.width, original.height))});
+        const canvas = document.createElement('canvas');
+        canvas.width = Math.ceil(viewport.width);
+        canvas.height = Math.ceil(viewport.height);
+        await page.render({canvas, viewport}).promise;
+        const result = await recognizeScannedPage(canvas, number, scanPages);
+        confidenceByPage.push(result.confidence);
+        if (result.confidence >= 65) text += '\\n' + result.text;
+        page.cleanup();
+      }
+      confidence = Math.min(...confidenceByPage);
+    }
   } finally {
     await task.destroy();
   }
-  if (!text.trim()) throw new Error('PDF sem texto selecionável. Use o XML ou digite os dados.');
+  return {...readFiscalText(text), confidence};
+}
+
+export function readFiscalText(text) {
   const keys = [...new Set(
     [...text.matchAll(/(?<![A-Z0-9])(?:[A-Z0-9]{4}[ \t]*){11}(?![A-Z0-9])/gi)]
       .map(match => readKey(match[0])?.key).filter(Boolean),
   )];
-  if (keys.length > 1) throw new Error('O PDF contém mais de uma chave. Importe um documento por vez.');
-  const value = exactMatch(text, /VALOR\s+TOTAL\s+(?:DA\s+NOTA|DO\s+DOCUMENTO)\s*(?:R\$\s*)?[:\-]?\s*([0-9.]+,[0-9]{2})(?![0-9])/gi);
+  if (keys.length > 1) throw new Error('O documento contém mais de uma chave. Importe um documento por vez.');
+  const value = exactMatch(text, /VALOR\s+TOTAL\s+(?:DA\s+NOTA|DO\s+DOCUMENTO|A\s+PAGAR)\s*[:\-]?\s*(?:R\$\s*)?([0-9.]+,[0-9]{2})(?![0-9])/gi);
   const date = exactMatch(text, /(?:DATA\s+DE\s+EMISS[ÃA]O|EMISS[ÃA]O)\s*[:\-]?\s*(\d{2}\/\d{2}\/\d{4})/gi);
   const dateParts = date.split('/');
   const issued = date ? dateParts.reverse().join('-') : '';
   const total = value.replace(/\./g, '').replace(',', '.');
-  return {fiscal: keys.length ? readKey(keys[0]) : null, fields: {total, issued}};
+  const candidate = exactMatch(text, /CNPJ(?:\s+DO\s+EMITENTE)?\s*[:\-]?\s*([A-Z0-9]{2}\.[A-Z0-9]{3}\.[A-Z0-9]{3}\/[A-Z0-9]{4}-\d{2}|[A-Z0-9]{12}\d{2})(?![A-Z0-9])/gi);
+  const cnpj = candidate && isCnpj(candidate) ? candidate.replace(/[.\/-]/g, '').toUpperCase() : '';
+  return {fiscal: keys.length ? readKey(keys[0]) : null, fields: {total, issued, cnpj}};
 }

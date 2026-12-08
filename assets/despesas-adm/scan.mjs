@@ -1,5 +1,6 @@
 import {decodeFiscalText, isCnpj, parseFiscalXml, readKey} from './fiscal.mjs';
-import {getSupplier, readFiscalPdf} from './documents.mjs';
+import {getSupplier, readFiscalPdf, readFiscalText} from './documents.mjs';
+import {preparePhoto, recognize} from './ocr.mjs';
 
 const endpoint = 'https://hdsjwbgnlfqgnlidthrc.supabase.co/functions/v1/portal-v7';
 const sessionKey = 'mundonovo.v7.homologacao.session';
@@ -203,27 +204,61 @@ stop.addEventListener('click', () => {
   say('scan-status', 'Câmera encerrada.');
 });
 
+function offerDocument(data, source) {
+  if (data.fiscal && !offerKey(data.fiscal, source)) return false;
+  const previousCnpj = cnpjInput.value;
+  for (const [name, value] of Object.entries(data.fields)) offerField(name, value, source);
+  if (!data.fiscal && !previousCnpj && cnpjInput.value) lookupSupplier();
+  return true;
+}
+
 async function readImage(file) {
-  const reader = await newReader();
   const url = URL.createObjectURL(file);
+  let fiscal;
   try {
+    const reader = await newReader();
     const result = await reader.decodeFromImageUrl(url);
-    const fiscal = decodeFiscalText(result.getText());
-    if (!fiscal) throw new Error('Código lido sem chave fiscal reconhecida.');
-    return offerKey(fiscal, 'Imagem') ? 'Chave fiscal extraída da imagem.' : 'Chave divergente. Confira antes de usar.';
+    fiscal = decodeFiscalText(result.getText());
+  } catch {
+    // OCR also covers images without a readable barcode.
   } finally {
     URL.revokeObjectURL(url);
   }
+  if (fiscal) {
+    return offerKey(fiscal, 'Imagem') ? 'Chave fiscal extraída da imagem.' : 'Chave divergente. Confira antes de usar.';
+  }
+
+  say('scan-status', 'Preparando OCR em português…');
+  const canvas = await preparePhoto(file);
+  const {confidence, text} = await recognize(canvas, progress => say('scan-status', 'Lendo imagem · ' + progress + '%…'));
+  if (confidence < 65) {
+    return 'Não foi possível obter dados confiáveis da imagem. Use outra foto, o XML ou o preenchimento manual.';
+  }
+  const data = readFiscalText(text);
+  const source = 'OCR · ' + confidence + '% · Confira este campo';
+  if (!offerDocument(data, source)) return 'Imagem com chave divergente. Confira o documento.';
+  if (!data.fiscal && !Object.values(data.fields).some(Boolean)) {
+    return 'Nenhum campo fiscal identificado na imagem. Preencha os dados manualmente.';
+  }
+  return 'Dados extraídos por OCR · confiança geral ' + confidence + '%. Confira os campos.';
 }
 
 async function readPdf(file) {
-  const data = await readFiscalPdf(file);
-  if (data.fiscal && !offerKey(data.fiscal, 'PDF')) return 'PDF com chave divergente. Confira o documento.';
-  for (const [name, value] of Object.entries(data.fields)) offerField(name, value, 'PDF');
+  const data = await readFiscalPdf(file, (canvas, page, count) => {
+    say('scan-status', 'Preparando OCR do PDF…');
+    return recognize(canvas, progress => say('scan-status', 'Lendo página ' + page + '/' + count + ' · ' + progress + '%…'));
+  });
+  const scanned = data.confidence !== undefined;
+  const source = scanned ? 'OCR do PDF · Confira este campo' : 'PDF';
+  if (!offerDocument(data, source)) return 'PDF com chave divergente. Confira o documento.';
   if (!data.fiscal && !Object.values(data.fields).some(Boolean)) {
-    return 'PDF lido. Confira o documento e informe os campos à mão ou importe o XML.';
+    return scanned
+      ? 'O OCR não encontrou campos fiscais confiáveis nas três primeiras páginas. Use o XML ou digite os dados.'
+      : 'PDF lido. Confira o documento e informe os campos à mão ou importe o XML.';
   }
-  return 'Dados extraídos do PDF. Confira a chave, a data e o valor.';
+  return scanned
+    ? 'Dados extraídos por OCR do PDF. Confira os campos antes de usar.'
+    : 'Dados extraídos do PDF. Confira a chave, a data e o valor.';
 }
 
 async function readXml(file) {

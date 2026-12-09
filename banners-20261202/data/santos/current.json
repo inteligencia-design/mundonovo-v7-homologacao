@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T19:10:21.684972-03:00",
+  "updated_at": "2026-12-08T22:27:13.807777-03:00",
   "rows": [
     {
       "ship": "HOEGH GIANT",
@@ -636,6 +636,33 @@
       "quantity": 39261.0,
       "unit": "t",
       "bulk_liquid": true
+    },
+    {
+      "ship": "SANDPIPER",
+      "product": "GRAN.LIQUIDO NAO ESPECIF",
+      "category": "Produto a confirmar",
+      "terminal": "ALA.-I.B.",
+      "operator": "",
+      "status": "Fundeado",
+      "sources": [
+        {
+          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-fundeados/",
+          "status": "Fundeado",
+          "terminal": "ALA.-I.B.",
+          "product": "GRAN.LIQUIDO NAO ESPECIF",
+          "arrival": "2026-12-05T10:24"
+        }
+      ],
+      "imo": "",
+      "duv": "",
+      "voyage": "5510-- 2026",
+      "agency": "ROCHAMAR AGENCIA MARITIMA S/A",
+      "eta": "",
+      "arrival": "2026-12-05T10:24",
+      "operation": "Descarga",
+      "quantity": 2208.0,
+      "unit": "t",
+      "bulk_liquid": false
     },
     {
       "ship": "ORANGE OCEAN",
@@ -1536,7 +1563,7 @@
   "last_schedule_date": "2026-11-05",
   "source_counts": {
     "esperados": 476,
-    "fundeados": 124,
+    "fundeados": 125,
     "programados": 62,
     "atracados": 3
   }

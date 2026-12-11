@@ -93,7 +93,59 @@ export function mountGraphPanel(host, request) {
     }),
     status, link
   );
+  mountOfferSaveForm(panel, request);
   host.append(panel);
   show('Consulte o estado da integração para começar.');
   return panel;
+}
+
+function mountOfferSaveForm(host, request) {
+  const months=['Jan','Fev','Mar','Abr','Mai','Jun','Jul','Ago','Set','Out','Nov','Dez'];
+  const box=document.createElement('section');box.id='mn-offer-save';
+  const heading=document.createElement('h2');heading.textContent='Sugestão de Oferta de Preços — Homologação';
+  const note=document.createElement('p');note.textContent='Informe o ano de entrega e os preços de teste. O salvamento registra os valores no Supabase e atualiza uma aba HOM exclusiva na cópia do Excel. Nenhuma aba comercial é alterada.';
+  const form=document.createElement('form');form.style.cssText='border:0;padding:0;margin:0;background:transparent';
+  const make=(tag,label)=>{const wrap=document.createElement('label');wrap.textContent=label;const node=document.createElement(tag);node.style.cssText='display:block;width:100%;max-width:100%;box-sizing:border-box;margin-top:4px;padding:8px;background:#24211b;color:#f5f1e8;border:1px solid #b99544;border-radius:6px;font:inherit';wrap.append(node);form.append(wrap);return node;};
+  const date=make('input','Data do lançamento');date.type='date';date.required=true;
+  const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'America/Sao_Paulo'}).format(new Date());date.value=today;date.min='2026-06-01';date.max=today;
+  const product=make('select','Produto');
+  for(const [value,label] of [['RBDPO','RBDPOIL'],['RBDPS','RBDPS'],['RBDPKS','RBDPKS']])product.add(new Option(label,value));
+  const year=make('select','Ano da entrega');year.required=true;
+  function years(){year.replaceChildren(new Option('Selecione o ano',''));const y=Number(date.value.slice(0,4));if(Number.isInteger(y)&&y>=2026)for(let i=y;i<=y+2;i++)year.add(new Option(String(i),String(i)));}
+  years();
+  const help=document.createElement('p');help.textContent='RBDOKI permanece bloqueado até confirmação comercial da equivalência com RBDPKO. Use apenas valores de teste.';
+  const load=document.createElement('button');load.type='button';load.textContent='Carregar lançamento';
+  const grid=document.createElement('div');grid.style.cssText='overflow-x:auto;margin:12px 0';
+  const table=document.createElement('table');table.style.cssText='width:100%;border-collapse:collapse;min-width:300px';
+  const head=table.createTHead().insertRow();for(const label of ['Entrega','ICOF','Golden Agri']){const th=document.createElement('th');th.scope='col';th.textContent=label;th.style.cssText='text-align:left;padding:6px';head.append(th);}
+  const tbody=table.createTBody(),inputs=[];
+  months.forEach(m=>{const tr=tbody.insertRow();const h=document.createElement('th');h.scope='row';h.textContent=m;h.style.cssText='text-align:left;padding:6px';tr.append(h);const row=[];for(const supplier of ['ICOF','Golden Agri']){const td=tr.insertCell();td.style.padding='3px';const input=document.createElement('input');input.type='text';input.inputMode='decimal';input.maxLength=18;input.placeholder='—';input.setAttribute('aria-label',supplier+' '+m);input.style.cssText='width:100%;min-width:70px;box-sizing:border-box;margin:0';input.disabled=true;td.append(input);row.push(input);}inputs.push(row);});
+  grid.append(table);
+  const save=document.createElement('button');save.type='submit';save.textContent='Salvar preços do dia — homologação';save.disabled=true;
+  const status=document.createElement('p');status.setAttribute('role','status');status.setAttribute('aria-live','polite');status.style.overflowWrap='anywhere';
+  form.append(help,load,grid,save,status);box.append(heading,note,form);host.append(box);
+  let context=null,revision=0,busy=false;
+  const report=msg=>{status.textContent=msg;};
+  const key=()=>({date:date.value,product:product.value,delivery_year:Number(year.value)});
+  const selected=()=>JSON.stringify(key());
+  const enable=()=>{date.disabled=product.disabled=year.disabled=load.disabled=busy;save.disabled=busy||context===null||context!==selected();for(const i of inputs.flat())i.disabled=save.disabled;};
+  const invalidate=()=>{context=null;revision=0;for(const i of inputs.flat())i.value='';report('Selecione a data, o produto e o ano de entrega. Depois carregue o lançamento.');enable();};
+  date.addEventListener('change',()=>{years();invalidate();});product.addEventListener('change',invalidate);year.addEventListener('change',invalidate);
+  const describe=e=>({offer_invalid:'Confira a data, o ano e os valores informados.',offer_revision_conflict:'Outro salvamento alterou o lançamento. Carregue novamente antes de editar.',sync_job_busy:'Este lançamento está em processamento. Carregue novamente para consultar.',admin_mfa_required:'Acesso restrito a administrador com MFA.'}[e?.code]||'Não foi possível confirmar a operação. Carregue o lançamento antes de tentar novamente.');
+  load.onclick=async()=>{if(busy||!form.reportValidity())return;busy=true;context=null;enable();report('Carregando dados no Supabase…');try{
+    const k=key();const r=await request('offer-load',k);
+    if(!r.ok||!Array.isArray(r.prices)||r.prices.length!==12)throw Error('Dados inválidos');
+    inputs.forEach((row,i)=>row.forEach((input,j)=>{const n=r.prices[i]?.[j];input.value=typeof n==='number'?String(n).replace('.',','):'';}));
+    revision=r.revision;context=JSON.stringify(k);
+    report(r.status==='verified'?'Lançamento carregado e sincronizado: '+r.worksheet:r.status==='failed'?'Lançamento salvo; sincronização pendente. Salve novamente para reprocessar.':r.status==='processing'?'Lançamento em processamento. Consulte novamente se necessário.':'Lançamento carregado. Informe os preços de teste e salve.');
+  }catch(e){report(describe(e));}finally{busy=false;enable();}};
+  form.onsubmit=async event=>{event.preventDefault();if(busy||context!==selected()||!form.reportValidity())return;
+    const prices=[];let any=false;
+    for(const row of inputs){const p=[];for(const input of row){const raw=input.value.trim();if(!raw){p.push(null);continue;}const n=Number(raw.replace(',','.'));if(!/^\d+(?:[,.]\d{1,4})?$/.test(raw)||!Number.isFinite(n)||n<=0||n>1e9){report('Informe preços positivos com até quatro casas decimais.');input.focus();return;}p.push(n);any=true;}prices.push(p);}
+    if(!any){report('Informe pelo menos um preço de teste.');return;}
+    busy=true;enable();report('Salvando no Supabase e sincronizando com o Excel…');
+    try{const r=await request('offer-save',{...key(),prices,revision});if(!r.saved)throw Error('Gravação não confirmada');revision=r.revision;report(r.synced?(r.duplicate_prevented?'Lançamento já sincronizado. Nenhuma duplicidade criada: ':'Preços salvos e confirmados no Excel: ')+r.worksheet:'Preços salvos no Supabase. Excel pendente ('+String(r.sync_error||'não confirmado')+'). Salve novamente para reprocessar.');}
+    catch(e){context=null;report(describe(e));}finally{busy=false;enable();}
+  };
+  invalidate();
 }

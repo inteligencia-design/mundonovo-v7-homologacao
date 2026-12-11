@@ -42,6 +42,7 @@
   </footer>
 </main>
 <script type="module">
+import { mountGraphPanel } from './assets/microsoft-graph-admin.js';
 import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/+esm';
 const url = 'https://egemeguxeotigugdovgo.supabase.co';
 const recoveryParams = new URLSearchParams(location.hash.slice(1));
@@ -72,6 +73,19 @@ async function request(action, payload = {}) {
   return data;
 }
 window.mnStagingAdminRequest = request;
+async function graphRequest(action) {
+  if (!['status','start','test'].includes(action)) throw new Error('Operação inválida.');
+  const { data: { session } } = await client.auth.getSession();
+  if (!session) throw new Error('Entre novamente.');
+  const response = await fetch(url + '/functions/v1/microsoft-graph-callback', {
+    method: 'POST', cache: 'no-store',
+    headers: { Authorization: 'Bearer ' + session.access_token, 'Content-Type': 'application/json' },
+    body: JSON.stringify({action})
+  });
+  const data = await response.json();
+  if (!response.ok) { const error = new Error('Serviço indisponível.'); error.code = data.error; throw error; }
+  return data;
+}
 
 async function start() {
   const turn = ++generation;
@@ -82,6 +96,7 @@ async function start() {
   $('reset').hidden = !recovery;
   $('mfa').hidden = $('central').hidden = $('user-settings').hidden = true;
   document.querySelector('iframe')?.remove();
+  $('mn-graph-panel')?.remove();
   if (recovery || !session) return;
   const assurance = await client.auth.mfa.getAuthenticatorAssuranceLevel();
   if (assurance.error) throw assurance.error;
@@ -122,6 +137,7 @@ async function start() {
   const labels = new Map((access.moduleCatalog ?? []).map(module => [module.id, module.label]));
   const entries = access.modules.map(id => [id, labels.get(id) ?? id]);
   $('user-settings').hidden = !access.admin;
+  if (access.admin && !screen) mountGraphPanel($('user-settings'), graphRequest);
   $('modules').replaceChildren();
   for (const [id, label] of entries) {
     const li = document.createElement('li');

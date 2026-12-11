@@ -58,6 +58,16 @@ export function mountGraphPanel(host, request) {
         daily_readback_failed: 'O Excel não confirmou o modelo e as fórmulas.',
         sync_persistence_pending: 'A persistência no OneDrive ainda não foi confirmada.',
         sync_workbook_busy: 'Outra gravação está em andamento. Consulte novamente.',
+        template_saved_test_missing: 'O lançamento de homologação ainda não está confirmado.',
+        template_duplicate_failed: 'Não foi possível confirmar a proteção contra duplicidades.',
+        template_read_failed: 'Não foi possível ler o modelo original da cópia.',
+        template_address_mismatch: 'As células não coincidem com o modelo esperado.',
+        template_value_mismatch: 'Os preços ou os cálculos não coincidem com o teste aprovado.',
+        quote_date_mismatch: 'A data da aba não corresponde ao teste.',
+        prior_date_unconfirmed: 'A data de referência anterior não foi reconhecida.',
+        prior_price_month_mismatch: 'O mês do preço anterior não coincide com a entrega.',
+        delivery_not_unique: 'O mês/ano de entrega não foi localizado de forma única.',
+        prior_price_row_mismatch: 'As posições do mês anterior e atual não coincidem.',
         connection_changed_retry: 'A conexão mudou. Consulte o estado e tente novamente.'
       };
       show(messages[e?.code] || 'Não foi possível concluir. Consulte os registros de homologação.');
@@ -101,6 +111,10 @@ export function mountGraphPanel(host, request) {
     button('Testar modelo diário do Excel', async () => {
       const r = await request('daily-model-test');
       show(r.ok && r.verified ? (r.duplicate_prevented ? 'Modelo diário já confirmado. Nenhuma aba duplicada. ' : 'Modelo diário confirmado. ') + r.worksheet + ' • ' + r.prices_verified + ' preços e ' + r.formulas_verified + ' fórmulas verificados.' : 'Modelo diário não confirmado.');
+    }),
+    button('Validar modelo original e duplicidades', async () => {
+      const r = await request('original-template-test');
+      show(r.ok && r.verified && r.duplicate_prevented ? 'Modelo de teste e duplicidades validados • '+r.cells.join(', ')+' • '+r.formulas_verified+' fórmulas • Aba comercial da cópia: '+(r.original_block ? 'gravação bloqueada ('+r.original_block+')' : 'mapeamento confirmado '+r.original_cells.join(', '))+'. Nenhum preço comercial alterado.' : 'Validação não confirmada.');
     }),
     status, link
   );

@@ -51,6 +51,13 @@ export function mountGraphPanel(host, request) {
         sync_formula_mismatch: 'Foi detectada divergência nas fórmulas. Não libere a produção.',
         sync_session_close_failed: 'Não foi possível confirmar o fechamento da sessão de edição.',
         sync_graph_unavailable: 'Comunicação de teste indisponível.',
+        daily_source_missing: 'O lançamento de teste anterior não está confirmado.',
+        daily_source_changed: 'Os dados de teste mudaram. Nenhuma aba existente foi sobrescrita.',
+        daily_source_invalid: 'Dados de teste incompatíveis com o modelo.',
+        daily_existing_conflict: 'A aba diária existente difere do modelo esperado. Nenhuma sobrescrita realizada.',
+        daily_readback_failed: 'O Excel não confirmou o modelo e as fórmulas.',
+        sync_persistence_pending: 'A persistência no OneDrive ainda não foi confirmada.',
+        sync_workbook_busy: 'Outra gravação está em andamento. Consulte novamente.',
         connection_changed_retry: 'A conexão mudou. Consulte o estado e tente novamente.'
       };
       show(messages[e?.code] || 'Não foi possível concluir. Consulte os registros de homologação.');
@@ -90,6 +97,10 @@ export function mountGraphPanel(host, request) {
     button('Simular salvamento dos preços', async () => {
       const r = await request('test-offer-sync');
       show(r.ok && r.verified && r.formulas_preserved ? (r.duplicate_prevented ? 'Teste já confirmado. Duplicidade impedida. ' : 'Sincronização de teste confirmada. ') + r.worksheet + ' • ' + r.cells.join(', ') + ' • Fórmulas preservadas.' : 'Sincronização não confirmada.');
+    }),
+    button('Testar modelo diário do Excel', async () => {
+      const r = await request('daily-model-test');
+      show(r.ok && r.verified ? (r.duplicate_prevented ? 'Modelo diário já confirmado. Nenhuma aba duplicada. ' : 'Modelo diário confirmado. ') + r.worksheet + ' • ' + r.prices_verified + ' preços e ' + r.formulas_verified + ' fórmulas verificados.' : 'Modelo diário não confirmado.');
     }),
     status, link
   );

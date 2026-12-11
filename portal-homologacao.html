@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Central de homologação | Mundo Novo Trade</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px system-ui;background:#10100e;color:#f5f1e8}main{max-width:46rem;margin:2rem auto;padding:1rem}form,section{padding:1.25rem;border:1px solid #b99544;border-radius:12px;margin-bottom:1rem;background:#181715}label{display:block;margin:.75rem 0}input,button,a{font:inherit}input,button{padding:.65rem;border-radius:6px;border:1px solid #b99544}input{display:block;margin-top:.25rem;background:#24211b;color:inherit;width:100%}button{background:#e2be60;color:#16120b;cursor:pointer;margin:.3rem .25rem .3rem 0}a{color:#f1d07e}iframe{width:100%;min-height:88vh;border:0}img{width:180px;background:white}#setup{overflow-wrap:anywhere}li{margin:.5rem 0}
+#user-settings{margin-top:2rem;padding-top:1rem;border-top:1px solid #776235}
+#user-settings h2{margin:0 0 .75rem;font-size:1rem;color:#f5f1e8}
+.settings-card{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem 1.25rem;border:1px solid #d4af37;border-radius:12px;background:linear-gradient(135deg,#312716,#181715 75%);color:#f5f1e8;text-decoration:none;transition:border-color .2s,box-shadow .2s}
+.settings-card:hover,.settings-card:focus-visible{border-color:#f1d07e;box-shadow:0 0 18px #d4af3744}
+.settings-card:focus-visible{outline:2px solid #f1d07e;outline-offset:3px}
+.settings-card span{color:#f1d07e;font-weight:700}
+</style>
+<main>
+  <h1>Central de homologação</h1>
+  <p role="status" id="status"></p>
+  <form id="login" hidden>
+    <label>E-mail<input name="email" type="email" autocomplete="username" required></label>
+    <label>Senha<input name="password" type="password" autocomplete="current-password" required></label>
+    <button>Entrar</button><button type="button" id="recover">Recuperar senha</button>
+  </form>
+  <form id="reset" hidden>
+    <label>Nova senha<input name="password" type="password" autocomplete="new-password" minlength="8" required></label>
+    <button>Salvar nova senha</button>
+  </form>
+  <form id="mfa" hidden>
+    <h2>Google Authenticator</h2>
+    <div id="setup" hidden>
+      <p>Escaneie o QR code ou adicione a chave manualmente no aplicativo.</p>
+      <img id="qr" alt="QR code para configurar o autenticador">
+      <p><code id="secret"></code></p>
+    </div>
+    <label>Código de 6 dígitos<input name="code" inputmode="numeric" pattern="[0-9]{6}" autocomplete="one-time-code" required></label>
+    <button>Validar código</button>
+  </form>
+  <button type="button" id="logout" hidden>Sair</button>
+  <section id="central" hidden><h2>Módulos</h2><ul id="modules"></ul></section>
+  <footer id="user-settings" hidden>
+    <h2>Configuração de Usuários</h2>
+    <a class="settings-card" href="?page=user-admin">
+      <strong>Gestão de Usuários</strong><span aria-hidden="true">Acessar →</span>
+    </a>
+  </footer>
+</main>
+<script type="module">
+import { mountGraphPanel } from './assets/microsoft-graph-admin.js';
+import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/+esm';
+const url = 'https://egemeguxeotigugdovgo.supabase.co';
+const recoveryParams = new URLSearchParams(location.hash.slice(1));
+const recoveryError = recoveryParams.get('error_code') ??
+  new URLSearchParams(location.search).get('error_code');
+const client = createClient(url, "sb_publishable_2taWbyadMyzv9oNSKs0W4A_WwoQyaWn", {
+  auth: { storageKey: 'mn.homologacao.egemeguxeotigugdovgo' },
+});
+const $ = id => document.getElementById(id);
+const notice = message => { $('status').textContent = message; };
+const current = new URL(location.href);
+const base = new URL(current.pathname, current.origin);
+const screen = current.searchParams.get('page');
+let factorId;
+let recovery = false;
+let generation = 0;
+
+async function request(action, payload = {}) {
+  const { data: { session } } = await client.auth.getSession();
+  if (!session) throw new Error('Entre novamente.');
+  const response = await fetch(url + '/functions/v1/portal-user-admin', {
+    method: 'POST', cache: 'no-store',
+    headers: { Authorization: 'Bearer ' + session.access_token, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ ...payload, action }),
+  });
+  const data = await response.json();
+  if (!response.ok) throw new Error(data.message || 'Serviço indisponível.');
+  return data;
+}
+window.mnStagingAdminRequest = request;
+async function graphRequest(action) {
+  if (!['status','start','test'].includes(action)) throw new Error('Operação inválida.');
+  const { data: { session } } = await client.auth.getSession();
+  if (!session) throw new Error('Entre novamente.');
+  const response = await fetch(url + '/functions/v1/microsoft-graph-callback', {
+    method: 'POST', cache: 'no-store',
+    headers: { Authorization: 'Bearer ' + session.access_token, 'Content-Type': 'application/json' },
+    body: JSON.stringify({action})
+  });
+  const data = await response.json();
+  if (!response.ok) { const error = new Error('Serviço indisponível.'); error.code = data.error; throw error; }
+  return data;
+}
+
+async function start() {
+  const turn = ++generation;
+  const { data: { session } } = await client.auth.getSession();
+  if (turn !== generation) return;
+  $('login').hidden = !!session || recovery;
+  $('logout').hidden = !session;
+  $('reset').hidden = !recovery;
+  $('mfa').hidden = $('central').hidden = $('user-settings').hidden = true;
+  document.querySelector('iframe')?.remove();
+  $('mn-graph-panel')?.remove();
+  if (recovery || !session) return;
+  const assurance = await client.auth.mfa.getAuthenticatorAssuranceLevel();
+  if (assurance.error) throw assurance.error;
+  if (assurance.data.currentLevel !== 'aal2') {
+    const { data, error } = await client.auth.mfa.listFactors();
+    if (error) throw error;
+    if (data.totp.length) {
+      factorId = data.totp[0].id;
+      $('setup').hidden = true;
+    } else if (!factorId) {
+      const result = await client.auth.mfa.enroll({ factorType: 'totp' });
+      if (result.error) throw result.error;
+      factorId = result.data.id;
+      $('qr').src = result.data.totp.qr_code;
+      $('secret').textContent = result.data.totp.secret;
+      $('setup').hidden = false;
+    }
+    $('mfa').hidden = false;
+    return;
+  }
+  const access = await request('portal-access');
+  if (screen === 'user-admin') {
+    if (!access.admin) throw new Error('Acesso restrito a administradores.');
+    const response = await fetch('./gestao-usuarios-mundo-novo.html', { cache: 'no-store' });
+    if (!response.ok) throw new Error('Não foi possível abrir a Gestão de Usuários.');
+    const source = await response.text();
+    const frame = document.createElement('iframe');
+    frame.title = 'Gestão de Usuários';
+    frame.srcdoc = source.replace('<script>', '<script>window.mnUserAdminRequest = parent.mnStagingAdminRequest;<\/script><script>')
+      .replace('href="portal-v7.html"', 'href="portal-homologacao.html"');
+    document.body.append(frame);
+    return;
+  }
+  if (screen) {
+    await request('module-access', { module: screen });
+    notice('Acesso autorizado. O conteúdo deste módulo ainda não foi migrado para homologação.');
+  }
+  const labels = new Map((access.moduleCatalog ?? []).map(module => [module.id, module.label]));
+  const entries = access.modules.map(id => [id, labels.get(id) ?? id]);
+  $('user-settings').hidden = !access.admin;
+  if (access.admin && !screen) mountGraphPanel($('user-settings'), graphRequest);
+  $('modules').replaceChildren();
+  for (const [id, label] of entries) {
+    const li = document.createElement('li');
+    const link = document.createElement('a');
+    link.href = '?page=' + encodeURIComponent(id);
+    link.textContent = label;
+    li.append(link);
+    $('modules').append(li);
+  }
+  if (!entries.length) $('modules').textContent = 'Nenhum módulo autorizado.';
+  $('central').hidden = false;
+}
+const run = operation => async event => {
+  event?.preventDefault();
+  const button = event?.submitter ?? event?.currentTarget;
+  if (button?.tagName === 'BUTTON') button.disabled = true;
+  notice('');
+  try { await operation(event); }
+  catch (error) { notice(error.message || 'Não foi possível concluir.'); }
+  finally { if (button?.tagName === 'BUTTON') button.disabled = false; }
+};
+$('login').onsubmit = run(async event => {
+  const loginForm = event.currentTarget;
+  const form = new FormData(loginForm);
+  const { error } = await client.auth.signInWithPassword({ email: form.get('email'), password: form.get('password') });
+  if (error) throw error;
+  loginForm.reset();
+  await start();
+});
+$('recover').onclick = run(async () => {
+  const email = $('login').elements.email;
+  if (!email.reportValidity()) return;
+  const { error } = await client.auth.resetPasswordForEmail(email.value, { redirectTo: base.href });
+  if (error) throw error;
+  notice('Se a conta existir, você receberá um link de recuperação.');
+});
+$('reset').onsubmit = run(async event => {
+  const { error } = await client.auth.updateUser({ password: new FormData(event.currentTarget).get('password') });
+  if (error) throw error;
+  recovery = false;
+  await client.auth.signOut();
+  location.replace(base.href);
+});
+$('mfa').onsubmit = run(async event => {
+  const code = new FormData(event.currentTarget).get('code');
+  const { error } = await client.auth.mfa.challengeAndVerify({ factorId, code });
+  if (error) throw error;
+  $('secret').textContent = '';
+  $('qr').removeAttribute('src');
+  await start();
+});
+$('logout').onclick = run(async () => {
+  const { error } = await client.auth.signOut();
+  if (error) throw error;
+  location.replace(base.href);
+});
+client.auth.onAuthStateChange(event => {
+  if (event === 'PASSWORD_RECOVERY') {
+    recovery = true;
+    setTimeout(() => run(start)(), 0);
+  }
+});
+await run(start)();
+if (recoveryError === 'otp_expired' && !$('login').hidden) {
+  notice('Este link de recuperação expirou ou já foi usado. Digite seu e-mail e clique em Recuperar senha para solicitar um novo link.');
+}
+</script></html>

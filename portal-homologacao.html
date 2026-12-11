@@ -42,7 +42,7 @@
   </footer>
 </main>
 <script type="module">
-import { mountGraphPanel } from './assets/microsoft-graph-admin.js?v=daily-model-v9-20261211';
+import { mountGraphPanel } from './assets/microsoft-graph-admin.js?v=original-model-v11-20261211';
 import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/+esm';
 const url = 'https://egemeguxeotigugdovgo.supabase.co';
 const recoveryParams = new URLSearchParams(location.hash.slice(1));
@@ -74,7 +74,7 @@ async function request(action, payload = {}) {
 }
 window.mnStagingAdminRequest = request;
 async function graphRequest(action, payload = {}) {
-  if (!['status','start','test','test-write','test-offer-sync','offer-load','offer-save','daily-model-test'].includes(action)) throw new Error('Operação inválida.');
+  if (!['status','start','test','test-write','test-offer-sync','offer-load','offer-save','daily-model-test','original-template-test'].includes(action)) throw new Error('Operação inválida.');
   const { data: { session } } = await client.auth.getSession();
   if (!session) throw new Error('Entre novamente.');
   const response = await fetch(url + '/functions/v1/microsoft-graph-callback', {

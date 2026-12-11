@@ -33,6 +33,11 @@ export function mountGraphPanel(host, request) {
         authentication_required: 'Entre novamente na central.',
         invalid_session: 'Entre novamente na central.',
         workbook_access_failed: 'A Microsoft não autorizou a leitura da cópia.',
+        test_sheet_conflict: 'A aba de teste está em conflito. Nenhuma aba existente foi sobrescrita.',
+        write_verification_failed: 'O conteúdo de teste não foi confirmado. A aba existente não foi sobrescrita.',
+        test_sheet_lookup_failed: 'Não foi possível consultar a aba de teste.',
+        test_sheet_create_failed: 'Não foi possível criar a aba de teste.',
+        test_write_failed: 'A Microsoft recusou a gravação de teste.',
         connection_changed_retry: 'A conexão mudou. Consulte o estado e tente novamente.'
       };
       show(messages[e?.code] || 'Não foi possível concluir. Consulte os registros de homologação.');
@@ -64,6 +69,10 @@ export function mountGraphPanel(host, request) {
     button('Testar leitura do Excel', async () => {
       const r = await request('test');
       show(r.ok === true ? 'Leitura confirmada. Abas nesta página: ' + String(r.worksheets_in_page ?? 'não informado') : 'Leitura não confirmada.');
+    }),
+    button('Testar escrita no Excel', async () => {
+      const r = await request('test-write');
+      show(r.ok === true && r.write_verified === true ? 'Escrita e releitura confirmadas: ' + r.worksheet + ' • ' + r.range : 'Escrita não confirmada.');
     }),
     status, link
   );

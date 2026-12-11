@@ -6,7 +6,7 @@ export function mountGraphPanel(host, request) {
   const h = document.createElement('h2');
   h.textContent = 'Integração Microsoft OneDrive';
   const note = document.createElement('p');
-  note.textContent = 'Homologação • Autorize a conta Microsoft e teste exclusivamente a planilha de cópia.';
+  note.textContent = 'Homologação • Testes somente na planilha de cópia. A simulação usa preços fictícios na aba TESTE-INTEGRACAO.';
   const status = document.createElement('p');
   status.setAttribute('role','status');
   status.setAttribute('aria-live','polite');
@@ -38,6 +38,19 @@ export function mountGraphPanel(host, request) {
         test_sheet_lookup_failed: 'Não foi possível consultar a aba de teste.',
         test_sheet_create_failed: 'Não foi possível criar a aba de teste.',
         test_write_failed: 'A Microsoft recusou a gravação de teste.',
+        sync_job_unavailable: 'Não foi possível registrar o teste no Supabase.',
+        sync_job_busy: 'Já existe um teste em processamento.',
+        sync_session_failed: 'Não foi possível abrir a sessão de edição do Excel.',
+        sync_test_sheet_missing: 'A aba exclusiva TESTE-INTEGRACAO não foi localizada. Nenhuma aba comercial foi alterada.',
+        sync_layout_unavailable: 'Não foi possível conferir a estrutura e as fórmulas da aba de teste.',
+        sync_layout_conflict: 'A estrutura ou a data da aba de teste não corresponde ao modelo esperado.',
+        sync_delivery_ambiguous: 'O mês de entrega não foi localizado de forma única.',
+        sync_test_cell_conflict: 'O preço de teste ou a fórmula existente não corresponde ao esperado. Gravação bloqueada.',
+        sync_write_failed: 'A Microsoft não confirmou todas as gravações. Consulte o registro de teste.',
+        sync_readback_failed: 'A confirmação dos preços de teste ficou pendente.',
+        sync_formula_mismatch: 'Foi detectada divergência nas fórmulas. Não libere a produção.',
+        sync_session_close_failed: 'Não foi possível confirmar o fechamento da sessão de edição.',
+        sync_graph_unavailable: 'Comunicação de teste indisponível.',
         connection_changed_retry: 'A conexão mudou. Consulte o estado e tente novamente.'
       };
       show(messages[e?.code] || 'Não foi possível concluir. Consulte os registros de homologação.');
@@ -73,6 +86,10 @@ export function mountGraphPanel(host, request) {
     button('Testar escrita no Excel', async () => {
       const r = await request('test-write');
       show(r.ok === true && r.write_verified === true ? 'Escrita e releitura confirmadas: ' + r.worksheet + ' • ' + r.range : 'Escrita não confirmada.');
+    }),
+    button('Simular salvamento dos preços', async () => {
+      const r = await request('test-offer-sync');
+      show(r.ok && r.verified && r.formulas_preserved ? (r.duplicate_prevented ? 'Teste já confirmado. Duplicidade impedida. ' : 'Sincronização de teste confirmada. ') + r.worksheet + ' • ' + r.cells.join(', ') + ' • Fórmulas preservadas.' : 'Sincronização não confirmada.');
     }),
     status, link
   );

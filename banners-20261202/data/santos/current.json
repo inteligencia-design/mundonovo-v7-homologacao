@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T23:17:38.136967-03:00",
+  "updated_at": "2026-12-14T02:54:37.176772-03:00",
   "rows": [
     {
       "ship": "HOEGH GIANT",
@@ -567,15 +567,6 @@
           "eta": "2026-12-03T17:30"
         },
         {
-          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/atracacoes-programadas/",
-          "status": "Atracação programada",
-          "terminal": "ALAMOA 1/2",
-          "product": "OLEO COMBUSTIVEL",
-          "eta": "2026-12-02",
-          "etb": "2026-12-13 07:00/13:00",
-          "event": "ATRACACAO"
-        },
-        {
           "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-fundeados/",
           "status": "Fundeado",
           "terminal": "ALAMOA",
@@ -592,8 +583,7 @@
       "operation": "Embarque",
       "quantity": 55000.0,
       "unit": "t",
-      "bulk_liquid": true,
-      "etb": "2026-12-13 07:00/13:00"
+      "bulk_liquid": true
     },
     {
       "ship": "KLARA",
@@ -1005,7 +995,7 @@
       "quantity": 30000.0,
       "unit": "t",
       "bulk_liquid": true,
-      "needs_review": false
+      "needs_review": true
     },
     {
       "ship": "CASTILLO DE HERRERA (REB)",
@@ -1473,8 +1463,8 @@
   "minimum_methanol_tonnes": null,
   "last_schedule_date": "2026-12-14",
   "source_counts": {
-    "esperados": 398,
-    "fundeados": 100,
+    "esperados": 397,
+    "fundeados": 99,
     "programados": 103,
     "atracados": 21
   }

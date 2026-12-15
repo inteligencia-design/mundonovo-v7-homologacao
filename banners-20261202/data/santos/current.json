@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T05:09:14.551982-03:00",
+  "updated_at": "2026-12-15T09:13:15.893945-03:00",
   "rows": [
     {
       "ship": "HOEGH GIANT",
@@ -1096,7 +1096,7 @@
           "status": "Atracação programada",
           "terminal": "IBBC/IBOE/AGEO",
           "product": "PRODUTOS QUIMICOS",
-          "eta": "2026-11-13",
+          "eta": "2026-12-13",
           "etb": "2026-12-15 01:00/07:00",
           "event": "ATRACACAO"
         },
@@ -1594,9 +1594,9 @@
   "minimum_methanol_tonnes": null,
   "last_schedule_date": "2026-12-15",
   "source_counts": {
-    "esperados": 408,
-    "fundeados": 101,
+    "esperados": 404,
+    "fundeados": 110,
     "programados": 67,
-    "atracados": 13
+    "atracados": 11
   }
 }

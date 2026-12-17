@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T14:00:36.576396-03:00",
+  "updated_at": "2026-12-17T16:58:11.959285-03:00",
   "rows": [
     {
       "ship": "HOEGH GIANT",
@@ -1382,6 +1382,34 @@
       "needs_review": false
     },
     {
+      "ship": "WITHAM",
+      "product": "OLEO COMBUSTIVEL",
+      "category": "Outros granéis líquidos",
+      "terminal": "ALAMOA",
+      "operator": "",
+      "status": "Esperado",
+      "sources": [
+        {
+          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
+          "status": "Esperado",
+          "terminal": "ALAMOA",
+          "product": "OLEO COMBUSTIVEL",
+          "eta": "2026-12-19"
+        }
+      ],
+      "imo": "9865764",
+      "duv": "605852026",
+      "voyage": "5898-9 2026",
+      "agency": "CONE SUL AGENCIA DE NAVEGAÇÃO S/C LTDA.",
+      "eta": "2026-12-19",
+      "arrival": "",
+      "operation": "Embarque",
+      "quantity": 35000.0,
+      "unit": "t",
+      "bulk_liquid": true,
+      "needs_review": false
+    },
+    {
       "ship": "BOW AGATHE",
       "product": "GRAN.LIQUIDO NAO ESPECIF",
       "category": "Produto a confirmar",
@@ -1609,9 +1637,9 @@
   "minimum_methanol_tonnes": null,
   "last_schedule_date": "2026-12-18",
   "source_counts": {
-    "esperados": 480,
-    "fundeados": 153,
+    "esperados": 500,
+    "fundeados": 157,
     "programados": 60,
-    "atracados": 11
+    "atracados": 9
   }
 }

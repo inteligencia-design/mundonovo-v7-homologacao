@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-17T23:02:00.810725+00:00",
+  "updated_at_utc": "2026-12-18T02:20:54.268976+00:00",
   "feed": "Editores e fontes oficiais com links diretos; descoberta via Google News RSS",
   "collection_metrics": {
-    "fetch_wall_seconds": 3.7,
-    "request_seconds_total": 15.91,
+    "fetch_wall_seconds": 3.74,
+    "request_seconds_total": 17.11,
     "official_items": {
       "Banco Central do Brasil": 1,
       "Federal Reserve": 0,
@@ -15,12 +15,204 @@
     "Aviação: HTTPError",
     "Conflitos Internacionais: HTTPError",
     "Economia Brasileira: HTTPError",
+    "Óleo de palma: HTTPError",
     "Biodiesel: HTTPError",
-    "Biodiesel: HTTPError",
-    "Câmbio: HTTPError",
+    "Logística: HTTPError",
     "Comércio exterior: HTTPError"
   ],
   "news": [
+    {
+      "id": "0dbeee1415a2346140",
+      "title_original": "Rumo à Fazenda, Trabuco exalta educação nos 70 anos da Fundação Bradesco",
+      "title_pt": "Rumo à Fazenda, Trabuco exalta educação nos 70 anos da Fundação Bradesco",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/educacao/rumo-a-fazenda-trabuco-exalta-educacao-nos-70-anos-da-fundacao-bradesco/",
+      "link_kind": "article",
+      "published_at": "2026-12-18T00:41:36+00:00",
+      "collected_at": "2026-12-18T02:20:54.268976+00:00",
+      "regions": [
+        "Brasil"
+      ],
+      "category": "Economia Brasileira",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
+    {
+      "id": "80f5cbd9c47c507c65",
+      "title_original": "Investimentos e ações preventivas reforçam o sistema elétrico de Alagoas para a alta temporada",
+      "title_pt": "Investimentos e ações preventivas reforçam o sistema elétrico de Alagoas para a alta temporada",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "Repórter Maceió",
+      "url": "https://reportermaceio.com.br/investimentos-e-acoes-preventivas-reforcam-o-sistema-eletrico-de-alagoas-para-a-alta-temporada/",
+      "link_kind": "article",
+      "published_at": "2026-12-18T00:33:51+00:00",
+      "collected_at": "2026-12-18T02:20:54.268976+00:00",
+      "regions": [
+        "Global"
+      ],
+      "category": "Mercado Financeiro Global",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
+    {
+      "id": "45645db6f7202f82b2",
+      "title_original": "Concorrência com importados reduz em 15% área de alho no Brasil, diz setor",
+      "title_pt": "Concorrência com importados reduz em 15% área de alho no Brasil, diz setor",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/agro/concorrencia-com-importados-reduz-em-15-area-de-alho-no-brasil-diz-setor/",
+      "link_kind": "article",
+      "published_at": "2026-12-18T00:08:27+00:00",
+      "collected_at": "2026-12-18T02:20:54.268976+00:00",
+      "regions": [
+        "Global"
+      ],
+      "category": "Comércio exterior",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
+    {
+      "id": "d3b5b210f95ebc24c5",
+      "title_original": "Congresso derruba veto e mantém Bolsa Família para safristas",
+      "title_pt": "Congresso derruba veto e mantém Bolsa Família para safristas",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/agro/congresso-derruba-veto-e-mantem-bolsa-familia-para-safristas/",
+      "link_kind": "article",
+      "published_at": "2026-12-17T23:56:22+00:00",
+      "collected_at": "2026-12-18T02:20:54.268976+00:00",
+      "regions": [
+        "Global"
+      ],
+      "category": "Mercado Financeiro Global",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
+    {
+      "id": "1952940e1743297b07",
+      "title_original": "Lula se prepara para reunião com Republicanos para definir ministérios, enquanto resistência de Marcos Pereira complica articulações no governo e na câmara.",
+      "title_pt": "Lula se prepara para reunião com Republicanos para definir ministérios, enquanto resistência de Marcos Pereira complica articulações no governo e na câmara.",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "Repórter Maceió",
+      "url": "https://reportermaceio.com.br/lula-se-prepara-para-reuniao-com-republicanos-para-definir-ministerios-enquanto-resistencia-de-marcos-pereira-complica-articulacoes-no-governo-e-na-camara/",
+      "link_kind": "article",
+      "published_at": "2026-12-17T23:55:19+00:00",
+      "collected_at": "2026-12-18T02:20:54.268976+00:00",
+      "regions": [
+        "Global"
+      ],
+      "category": "Mercado Financeiro Global",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
+    {
+      "id": "66629a220098ce8d70",
+      "title_original": "Maioria no STF vota para manter cronograma da reforma tributária",
+      "title_pt": "Maioria no STF vota para manter cronograma da reforma tributária",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "Valor Econômico",
+      "url": "https://valor.globo.com/legislacao/noticia/2026/12/17/maioria-no-stf-vota-para-manter-cronograma-da-reforma-tributria.ghtml",
+      "link_kind": "article",
+      "published_at": "2026-12-17T23:37:32+00:00",
+      "collected_at": "2026-12-18T02:20:54.268976+00:00",
+      "regions": [
+        "Brasil"
+      ],
+      "category": "Economia Brasileira",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
+    {
+      "id": "6c9973e7ebc9aaf1d6",
+      "title_original": "Congresso mantém regra de concessão do Bolsa Família a trabalhadores safristas",
+      "title_pt": "Congresso mantém regra de concessão do Bolsa Família a trabalhadores safristas",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "Valor Econômico",
+      "url": "https://valor.globo.com/politica/noticia/2026/12/17/congresso-mantem-regra-de-concessao-do-bolsa-familia-a-trabalhadores-safristas.ghtml",
+      "link_kind": "article",
+      "published_at": "2026-12-17T23:26:01+00:00",
+      "collected_at": "2026-12-18T02:20:54.268976+00:00",
+      "regions": [
+        "Global"
+      ],
+      "category": "Mercado Financeiro Global",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
+    {
+      "id": "c70c8d411ad944bf3e",
+      "title_original": "Dino pede explicações ao TRE do Paraná sobre diplomação de Dallagnol",
+      "title_pt": "Dino pede explicações ao TRE do Paraná sobre diplomação de Dallagnol",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-explicacoes-ao-tre-do-parana-sobre-diplomacao-de-dallagnol",
+      "link_kind": "article",
+      "published_at": "2026-12-17T22:59:00+00:00",
+      "collected_at": "2026-12-18T02:20:54.268976+00:00",
+      "regions": [
+        "Global"
+      ],
+      "category": "Mercado Financeiro Global",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
     {
       "id": "6bf4bfa4938e500ccb",
       "title_original": "Justiça determina que B3 transfira 10,7 milhões de ações ao BRB",
@@ -340,30 +532,30 @@
       "source_type": "RSS do veículo"
     },
     {
-      "id": "69680bd2d2fb69789d",
-      "title_original": "Petróleo sobe 4% com tensões no Oriente Médio",
-      "title_pt": "Petróleo sobe 4% com tensões no Oriente Médio",
+      "id": "4a8bba65dad0e55fa5",
+      "title_original": "Petróleo sobe 4% com tensões no Oriente Médio - Valor Econômico",
+      "title_pt": "Petróleo sobe 4% com tensões no Oriente Médio - Valor Econômico",
       "summary_pt": null,
       "summary_original": null,
       "source": "Valor Econômico",
       "url": "https://valor.globo.com/financas/noticia/2026/12/17/petroleo-sobe-4percent-com-tensoes-no-oriente-medio.ghtml",
-      "link_kind": "article",
       "published_at": "2026-12-17T20:29:40+00:00",
-      "collected_at": "2026-12-17T23:02:00.810725+00:00",
+      "collected_at": "2026-12-18T02:20:54.268976+00:00",
       "regions": [
         "Global"
       ],
-      "category": "Petróleo",
-      "commodities": [
-        "Petróleo"
-      ],
+      "category": "Conflitos Internacionais",
+      "commodities": [],
       "impact": "Baixo",
       "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
       "context_confirmed": null,
       "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
+      "verification": "Link direto conferido na fonte. Texto integral não verificado pelo portal.",
       "language": "pt",
-      "source_type": "RSS do veículo"
+      "source_type": "Google News RSS (agregador)",
+      "discovery_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZUpyNVpybURzZUNsT3hwV2Y0bVVhTHdwekNXaTRIQ0tJSktva00zaktjc0xkUjhWMXM0b1BtbEs5SVpKLVFWNXpvc3pMQlNCU0x1eFVMYTVjcWdmMUlPanhTU1hkUWJYSlJmVXJTdzJ1a1gtWVRCdVVaaHZHSTlad2hUb0xON0FXd2NuQmotdzlHVTVLYThvel9zaXh3ZFpfV3pOdFpzQ3VoUjVNRVHSAbwBQVVfeXFMTnU4LUFpZW5jY2FqVzVJbjh5anBHYmFQRTVKZDg2bUVVQXVvcGk0dkstbnc2d2h1eVZRYlJoT052YXJfb2ZuUndaQmhhbW1hY3N3THgweTJnRUZKbEdPd09OaVZCRXNBZjJXSnA0UnV2dGF1RXRFaDRBd2k3RVNrZTRJX2hRTjVzb2VJQ1M1bG1tQkc4YU1iQlZSNDNkSEJIT1lxM25QQ3Zya3dpUmVkb3dvUFhrMzNhY2JBTE8?oc=5",
+      "publisher_url": "https://valor.globo.com",
+      "link_kind": "article"
     },
     {
       "id": "345e12d8b36e2ce2ee",
@@ -4560,202 +4752,6 @@
       "source_type": "RSS do veículo"
     },
     {
-      "id": "01314c0b404e609a37",
-      "title_original": "Caminhos do Brasil: Ajuste fiscal é condição básica para retomar crescimento, apontam especialistas",
-      "title_pt": "Caminhos do Brasil: Ajuste fiscal é condição básica para retomar crescimento, apontam especialistas",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Valor Econômico",
-      "url": "https://valor.globo.com/brasil/noticia/2026/12/15/caminhos-do-brasil-ajuste-fiscal-e-condicao-basica-para-retomar-crescimento-apontam-especialistas.ghtml",
-      "link_kind": "article",
-      "published_at": "2026-12-15T15:06:47+00:00",
-      "collected_at": "2026-12-15T17:00:52.568150+00:00",
-      "regions": [
-        "Brasil"
-      ],
-      "category": "Economia Brasileira",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
-      "id": "e076cfcc4217cd0f97",
-      "title_original": "Ex-Governador Ibaneis Rocha é alvo de operação da PF por supostas fraudes envolvendo o Banco Master e negociações no BRB durante seu mandato",
-      "title_pt": "Ex-Governador Ibaneis Rocha é alvo de operação da PF por supostas fraudes envolvendo o Banco Master e negociações no BRB durante seu mandato",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Repórter Maceió",
-      "url": "https://reportermaceio.com.br/ex-governador-ibaneis-rocha-e-alvo-de-operacao-da-pf-por-supostas-fraudes-envolvendo-o-banco-master-e-negociacoes-no-brb-durante-seu-mandato/",
-      "link_kind": "article",
-      "published_at": "2026-12-15T15:03:34+00:00",
-      "collected_at": "2026-12-15T17:00:52.568150+00:00",
-      "regions": [
-        "Global"
-      ],
-      "category": "Mercado Financeiro Global",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
-      "id": "945da8112b2c95d973",
-      "title_original": "Bolsas de NY perdem força com Nvidia e inflação acima do esperado",
-      "title_pt": "Bolsas de NY perdem força com Nvidia e inflação acima do esperado",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Valor Econômico",
-      "url": "https://valor.globo.com/financas/noticia/2026/12/15/bolsas-em-ny-sobem-com-impulso-de-techs-apos-resultados-financeiros-da-oracle.ghtml",
-      "link_kind": "article",
-      "published_at": "2026-12-15T14:47:56+00:00",
-      "collected_at": "2026-12-15T17:00:52.568150+00:00",
-      "regions": [
-        "Brasil"
-      ],
-      "category": "Economia Brasileira",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
-      "id": "dc33812eb238a0a772",
-      "title_original": "Fintechs brasileiras em Nova York enfrentam queda e desanimam investidores após dia de volatilidade nas bolsas americanas",
-      "title_pt": "Fintechs brasileiras em Nova York enfrentam queda e desanimam investidores após dia de volatilidade nas bolsas americanas",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Repórter Maceió",
-      "url": "https://reportermaceio.com.br/fintechs-brasileiras-em-nova-york-enfrentam-queda-e-desanimam-investidores-apos-dia-de-volatilidade-nas-bolsas-americanas/",
-      "link_kind": "article",
-      "published_at": "2026-12-15T14:41:20+00:00",
-      "collected_at": "2026-12-15T17:00:52.568150+00:00",
-      "regions": [
-        "Global"
-      ],
-      "category": "Mercado Financeiro Global",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
-      "id": "32986ec653113c5460",
-      "title_original": "Em meio a debate sobre salário, Fachin defende responsabilidade fiscal",
-      "title_pt": "Em meio a debate sobre salário, Fachin defende responsabilidade fiscal",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/em-meio-debate-sobre-salario-fachin-defende-responsabilidade-fiscal",
-      "link_kind": "article",
-      "published_at": "2026-12-15T14:34:00+00:00",
-      "collected_at": "2026-12-15T17:00:52.568150+00:00",
-      "regions": [
-        "Brasil"
-      ],
-      "category": "Economia Brasileira",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
-      "id": "81a235ebc0131649cb",
-      "title_original": "Circle busca licença do Banco Central para atuar no Brasil e destaca influência da tributação sobre operações com stablecoins no mercado local.",
-      "title_pt": "Circle busca licença do Banco Central para atuar no Brasil e destaca influência da tributação sobre operações com stablecoins no mercado local.",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Repórter Maceió",
-      "url": "https://reportermaceio.com.br/circle-busca-licenca-do-banco-central-para-atuar-no-brasil-e-destaca-influencia-da-tributacao-sobre-operacoes-com-stablecoins-no-mercado-local/",
-      "link_kind": "article",
-      "published_at": "2026-12-15T14:30:09+00:00",
-      "collected_at": "2026-12-15T17:00:52.568150+00:00",
-      "regions": [
-        "Global"
-      ],
-      "category": "Câmbio",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
-      "id": "86b5cdca63d4238c5f",
-      "title_original": "Fachin fala em responsabilidade fiscal e pede diálogo institucional em meio à discussão sobre supersalários - Valor Econômico",
-      "title_pt": "Fachin fala em responsabilidade fiscal e pede diálogo institucional em meio à discussão sobre supersalários - Valor Econômico",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Valor Econômico",
-      "url": "https://valor.globo.com/politica/noticia/2026/12/15/fachin-fala-em-responsabilidade-fiscal-e-pede-dialogo-institucional-em-meio-a-discussao-sobre-supersalarios.ghtml",
-      "published_at": "2026-12-15T14:27:51+00:00",
-      "collected_at": "2026-12-15T17:00:52.568150+00:00",
-      "regions": [
-        "Brasil"
-      ],
-      "category": "Economia Brasileira",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link direto conferido na fonte. Texto integral não verificado pelo portal.",
-      "language": "pt",
-      "source_type": "Google News RSS (agregador)",
-      "discovery_url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPeHl0TTRJdzFlUkEyTkpPbGpWbnBOWnRHMWFaelZPc011eUxKU1pqWmoxSkVORGUwUlAzTWlXbnVRWktDZzZVNHBCaUtvWkNvU1VobDhRdzViNk1TdGoxTEJEeElaYlBEM2FuQ0RTb3ktV2h0OU1OVzRBZmUwM1BxT1ItOHA2b0FyNWd6Ml9GODFDc2xfM3NrU29CVzcwSDVGMkNVaENCRVJOTTBvYzRnLVdiQUxFaTF5Vl9kZkh3a2M2Q0ZvNkYwbFVfLXlBLXAzbUdEaXItSW0xT3RscEdNaGZNeVExQ0N5WVB0OVpTWVotYmRHbjVpVNIBhwJBVV95cUxPOXNiV2VBUW9zR1lOallfaHNHcnBNQlZKa1owQjlMTFkweVBnaEZYRGw0ODBKVmE3SVZwUklpOXhGNE9mM1JpcG56N0llNXRac0RwZTZQYWJERUNpdU8tWlcxbjM2eVBUUEJ0T3FQSjJ6SVlQTTZCYm9YY003cGFKZG84ZDFieEltSmo5UW8tRW00eGtnUGhCRGY5R0d0ZnAtdDhhdlVraTNHLWZPT1JyRlV5WXFBRDJ1X0hldmZYRjhKdlRSY3dneFdxLThjUFBrcjFoeXBMZUNCakJlRGNwRTZ0Mm5lSHRXdkxJdEIwbEVuM2RXeGN4TWxsdEI5Y3NRb0JUaVB4VQ?oc=5",
-      "publisher_url": "https://valor.globo.com",
-      "link_kind": "article"
-    },
-    {
-      "id": "33209152b33cf71f3a",
-      "title_original": "Crise no Estreito de Ormuz Revela Vulnerabilidades Energéticas do Paquistão e Urge Reserva Estratégica de Petróleo, Afirma Especialista Local",
-      "title_pt": "Crise no Estreito de Ormuz Revela Vulnerabilidades Energéticas do Paquistão e Urge Reserva Estratégica de Petróleo, Afirma Especialista Local",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Repórter Maceió",
-      "url": "https://reportermaceio.com.br/crise-no-estreito-de-ormuz-revela-vulnerabilidades-energeticas-do-paquistao-e-urge-reserva-estrategica-de-petroleo-afirma-especialista-local/",
-      "link_kind": "article",
-      "published_at": "2026-12-15T14:06:12+00:00",
-      "collected_at": "2026-12-15T17:00:52.568150+00:00",
-      "regions": [
-        "Global"
-      ],
-      "category": "Petróleo",
-      "commodities": [
-        "Petróleo"
-      ],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
       "id": "fa8824cb114ee86bdb",
       "title_original": "Brasil registra queda no abate de bovinos no 3º trimestre e recorde no de suínos e frangos",
       "title_pt": "Brasil registra queda no abate de bovinos no 3º trimestre e recorde no de suínos e frangos",
@@ -4764,7 +4760,7 @@
       "source": "IBGE",
       "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49058-brasil-registra-queda-no-abate-de-bovinos-no-3-trimestre-e-recorde-no-de-suinos-e-frangos.html",
       "published_at": "2026-12-15T12:00:00+00:00",
-      "collected_at": "2026-12-17T23:02:00.810725+00:00",
+      "collected_at": "2026-12-18T02:20:54.268976+00:00",
       "regions": [
         "Brasil"
       ],
@@ -4787,7 +4783,7 @@
       "source": "IBGE",
       "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49060-ibge-preve-safra-de-348-9-milhoes-de-toneladas-para-2027-queda-de-2-0-frente-a-2026.html",
       "published_at": "2026-12-15T12:00:00+00:00",
-      "collected_at": "2026-12-17T23:02:00.810725+00:00",
+      "collected_at": "2026-12-18T02:20:54.268976+00:00",
       "regions": [
         "Brasil"
       ],
@@ -4810,7 +4806,7 @@
       "source": "Banco Central do Brasil",
       "url": "https://www.bcb.gov.br//publicacoes/atascopom/09122026",
       "published_at": "2026-12-15T11:00:00+00:00",
-      "collected_at": "2026-12-17T23:02:00.810725+00:00",
+      "collected_at": "2026-12-18T02:20:54.268976+00:00",
       "regions": [
         "Brasil"
       ],
@@ -4833,7 +4829,7 @@
       "source": "IBGE",
       "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49019-ipca-fica-em-0-36-em-novembro.html",
       "published_at": "2026-12-11T12:00:00+00:00",
-      "collected_at": "2026-12-17T23:02:00.810725+00:00",
+      "collected_at": "2026-12-18T02:20:54.268976+00:00",
       "regions": [
         "Brasil"
       ],
@@ -4856,7 +4852,7 @@
       "source": "IBGE",
       "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49007-indice-nacional-da-construcao-civil-varia-0-23-em-novembro-menor-taxa-do-ano.html",
       "published_at": "2026-12-11T12:00:00+00:00",
-      "collected_at": "2026-12-17T23:02:00.810725+00:00",
+      "collected_at": "2026-12-18T02:20:54.268976+00:00",
       "regions": [
         "Brasil"
       ],

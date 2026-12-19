@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-18T23:44:29.716827+00:00",
+  "updated_at_utc": "2026-12-19T02:47:29.411706+00:00",
   "feed": "Editores e fontes oficiais com links diretos; descoberta via Google News RSS",
   "collection_metrics": {
-    "fetch_wall_seconds": 3.19,
-    "request_seconds_total": 13.05,
+    "fetch_wall_seconds": 3.69,
+    "request_seconds_total": 14.06,
     "official_items": {
       "Banco Central do Brasil": 1,
       "Federal Reserve": 0,
@@ -13,6 +13,174 @@
   "limitations": "Manchetes traduzidas automaticamente quando disponível; original preservado; resumo e análise não gerados sem acesso ao texto. Classificação heurística, não avaliação factual do impacto.",
   "errors": [],
   "news": [
+    {
+      "id": "b5601718d4f34c87b2",
+      "title_original": "Lula Nomeia Diplomata Audo Faleiro como Novo Chanceler, Substituindo Mauro Vieira e Focando em Relações com EUA e América Latina",
+      "title_pt": "Lula Nomeia Diplomata Audo Faleiro como Novo Chanceler, Substituindo Mauro Vieira e Focando em Relações com EUA e América Latina",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "Repórter Maceió",
+      "url": "https://reportermaceio.com.br/lula-nomeia-diplomata-audo-faleiro-como-novo-chanceler-substituindo-mauro-vieira-e-focando-em-relacoes-com-eua-e-america-latina/",
+      "link_kind": "article",
+      "published_at": "2026-12-19T02:26:12+00:00",
+      "collected_at": "2026-12-19T02:47:29.411706+00:00",
+      "regions": [
+        "Global"
+      ],
+      "category": "Mercado Financeiro Global",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
+    {
+      "id": "3d9c9b43b08af241fb",
+      "title_original": "Operação Lei Seca Lança Ações de Fiscalização e Conscientização para Garantir Segurança nas Estradas Durante o Verão",
+      "title_pt": "Operação Lei Seca Lança Ações de Fiscalização e Conscientização para Garantir Segurança nas Estradas Durante o Verão",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "Repórter Maceió",
+      "url": "https://reportermaceio.com.br/operacao-lei-seca-lanca-acoes-de-fiscalizacao-e-conscientizacao-para-garantir-seguranca-nas-estradas-durante-o-verao/",
+      "link_kind": "article",
+      "published_at": "2026-12-19T01:39:32+00:00",
+      "collected_at": "2026-12-19T02:47:29.411706+00:00",
+      "regions": [
+        "Brasil"
+      ],
+      "category": "Economia Brasileira",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
+    {
+      "id": "0c11cc718b96ab370f",
+      "title_original": "Banco Central Estabelece Limites para Movimentação de Dinheiro em Fins de Semana e Feriados para Combater Fraudes Financieras",
+      "title_pt": "Banco Central Estabelece Limites para Movimentação de Dinheiro em Fins de Semana e Feriados para Combater Fraudes Financieras",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "Repórter Maceió",
+      "url": "https://reportermaceio.com.br/banco-central-estabelece-limites-para-movimentacao-de-dinheiro-em-fins-de-semana-e-feriados-para-combater-fraudes-financieras/",
+      "link_kind": "article",
+      "published_at": "2026-12-19T01:00:18+00:00",
+      "collected_at": "2026-12-19T02:47:29.411706+00:00",
+      "regions": [
+        "Global"
+      ],
+      "category": "Câmbio",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
+    {
+      "id": "88f8eb67fe220aa2dc",
+      "title_original": "Lula critica fundo partidário, emendas e diz que PSOL “tem dado uma lição em nós” durante filiações ao PT",
+      "title_pt": "Lula critica fundo partidário, emendas e diz que PSOL “tem dado uma lição em nós” durante filiações ao PT",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/politica/lula-critica-fundo-partidario-emendas-e-diz-que-psol-tem-dado-uma-licao-em-nos-durante-filiacoes-ao-pt/",
+      "link_kind": "article",
+      "published_at": "2026-12-19T00:49:25+00:00",
+      "collected_at": "2026-12-19T02:47:29.411706+00:00",
+      "regions": [
+        "Global"
+      ],
+      "category": "Mercado Financeiro Global",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
+    {
+      "id": "4fdf9e3792607c38aa",
+      "title_original": "Show de Shakira em Cariacica corre risco de cancelamento após saída de produtoras. Ingressos para apresentações no Brasil já estão suspensos.",
+      "title_pt": "Show de Shakira em Cariacica corre risco de cancelamento após saída de produtoras. Ingressos para apresentações no Brasil já estão suspensos.",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "Repórter Maceió",
+      "url": "https://reportermaceio.com.br/show-de-shakira-em-cariacica-corre-risco-de-cancelamento-apos-saida-de-produtoras-ingressos-para-apresentacoes-no-brasil-ja-estao-suspensos/",
+      "link_kind": "article",
+      "published_at": "2026-12-18T23:57:30+00:00",
+      "collected_at": "2026-12-19T02:47:29.411706+00:00",
+      "regions": [
+        "Global"
+      ],
+      "category": "Mercado Financeiro Global",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
+    {
+      "id": "f22af0cbbb717f1323",
+      "title_original": "Ceará e Fortaleza são punidos com transfer bans por dívidas; Atlético-MG, Grêmio e São Paulo regularizam situações financeiras e podem registrar novos atletas.",
+      "title_pt": "Ceará e Fortaleza são punidos com transfer bans por dívidas; Atlético-MG, Grêmio e São Paulo regularizam situações financeiras e podem registrar novos atletas.",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "Repórter Maceió",
+      "url": "https://reportermaceio.com.br/ceara-e-fortaleza-sao-punidos-com-transfer-bans-por-dividas-atletico-mg-gremio-e-sao-paulo-regularizam-situacoes-financeiras-e-podem-registrar-novos-atletas/",
+      "link_kind": "article",
+      "published_at": "2026-12-18T23:46:12+00:00",
+      "collected_at": "2026-12-19T02:47:29.411706+00:00",
+      "regions": [
+        "Global"
+      ],
+      "category": "Mercado Financeiro Global",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
+    {
+      "id": "62605a5962f3a349ba",
+      "title_original": "Zelensky diz que negociações de paz com a Rússia podem ser retomadas após os feriados",
+      "title_pt": "Zelensky diz que negociações de paz com a Rússia podem ser retomadas após os feriados",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/internacional/zelensky-diz-que-negociacoes-de-paz-com-a-russia-podem-ser-retomadas-apos-os-feriados/",
+      "link_kind": "article",
+      "published_at": "2026-12-18T23:42:56+00:00",
+      "collected_at": "2026-12-19T02:47:29.411706+00:00",
+      "regions": [
+        "Global"
+      ],
+      "category": "Mercado Financeiro Global",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
     {
       "id": "1b29631ef61d4f0dea",
       "title_original": "Avanço da soja no Brasil reduzirá ritmo em 10 anos, mas área ainda crescerá 24%, projeta governo",
@@ -144,7 +312,7 @@
       "source": "Agência Brasil",
       "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-031-e-fecha-semana-cotado-r-565",
       "published_at": "2026-12-18T22:20:00+00:00",
-      "collected_at": "2026-12-18T23:44:29.716827+00:00",
+      "collected_at": "2026-12-19T02:47:29.411706+00:00",
       "regions": [
         "Brasil"
       ],
@@ -964,16 +1132,15 @@
       "source_type": "RSS do veículo"
     },
     {
-      "id": "03941a6aa2d887cc14",
-      "title_original": "STF mantém início da reforma tributária em janeiro",
-      "title_pt": "STF mantém início da reforma tributária em janeiro",
+      "id": "202db0cbfa521d2f2d",
+      "title_original": "STF mantém início da reforma tributária em janeiro - Valor Econômico",
+      "title_pt": "STF mantém início da reforma tributária em janeiro - Valor Econômico",
       "summary_pt": null,
       "summary_original": null,
       "source": "Valor Econômico",
       "url": "https://valor.globo.com/legislacao/noticia/2026/12/18/stf-mantem-inicio-da-reforma-tributaria-em-janeiro.ghtml",
-      "link_kind": "article",
       "published_at": "2026-12-18T16:49:02+00:00",
-      "collected_at": "2026-12-18T20:01:31.430517+00:00",
+      "collected_at": "2026-12-19T02:47:29.411706+00:00",
       "regions": [
         "Brasil"
       ],
@@ -983,9 +1150,12 @@
       "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
       "context_confirmed": null,
       "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
+      "verification": "Link direto conferido na fonte. Texto integral não verificado pelo portal.",
       "language": "pt",
-      "source_type": "RSS do veículo"
+      "source_type": "Google News RSS (agregador)",
+      "discovery_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeU1kaW80ZVFsUmtfZEdpalVWQS1DcnFDYXZyYjJrWUdIMFk1ZUk4djlBVThKVUVnTWl4Qi1yaVF5b05RV3BrOUNGZ2tIVkh5eEFQaWlnLXRlcGpfeTdDU0h4R3c5Qkg5dzZvQVVHeGI1Zi1fRTY1c3U0d0xUWFNydGt3OG5oUnpYSUFsc2c0UERxYmxnQzl4SlIwbVQzc0pWU3JKNWNidGp4SDZFOXow0gG-AUFVX3lxTE5zUWJ3R2c4NmNsOFZqSjZlc3h2aHdmTER2ZUdPMm5TSGttMG55V1FJZ19kTkhkVTlfWkttdV9OdzY3TVBGWEhRU3NXaDJGRDlDN3RhdzZrYmJfMEpXRjNXX0YxclJRVTlETEI5OHMzVERWOHYzQjZ0WHA1THBobVRhaFFtUjBDVExrQkxJaXd0Ym4wR29vUWNUYzYxSTlseG5QOGhGMlo5dFpTQWt2ZXBnQ1BjMEpiTEtFRVpaTFE?oc=5",
+      "publisher_url": "https://valor.globo.com",
+      "link_kind": "article"
     },
     {
       "id": "de8171aa02bb31b205",
@@ -4610,174 +4780,6 @@
       "source_type": "RSS do veículo"
     },
     {
-      "id": "cb0df5b29e612e691d",
-      "title_original": "BC da Noruega mantém juros em 4,5% ao ano, mas deixa porta aberta a altas",
-      "title_pt": "BC da Noruega mantém juros em 4,5% ao ano, mas deixa porta aberta a altas",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Valor Econômico",
-      "url": "https://valor.globo.com/financas/noticia/2026/12/17/bc-da-noruega-mantm-juros-em-45-pontos-percentuais-ao-ano-mas-deixa-porta-aberta-a-altas.ghtml",
-      "link_kind": "article",
-      "published_at": "2026-12-17T09:59:33+00:00",
-      "collected_at": "2026-12-17T14:35:39.765122+00:00",
-      "regions": [
-        "Brasil"
-      ],
-      "category": "Economia Brasileira",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
-      "id": "d6b02997ae3978f866",
-      "title_original": "Câmara dos Representantes dos EUA ainda não aprova orçamento de defesa, gerando preocupações sobre apoio militar a Ucrânia e paralisando negociações no Congresso.",
-      "title_pt": "Câmara dos Representantes dos EUA ainda não aprova orçamento de defesa, gerando preocupações sobre apoio militar a Ucrânia e paralisando negociações no Congresso.",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Repórter Maceió",
-      "url": "https://reportermaceio.com.br/camara-dos-representantes-dos-eua-ainda-nao-aprova-orcamento-de-defesa-gerando-preocupacoes-sobre-apoio-militar-a-ucrania-e-paralisando-negociacoes-no-congresso/",
-      "link_kind": "article",
-      "published_at": "2026-12-17T09:08:50+00:00",
-      "collected_at": "2026-12-17T14:35:39.765122+00:00",
-      "regions": [
-        "Global"
-      ],
-      "category": "Mercado Financeiro Global",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
-      "id": "f8ee6817145e6755f0",
-      "title_original": "Israel atinge posto da ONU na Síria em ataque acidental, resultando na morte de quatro soldados nepaleses e provocando condenações internacionais.",
-      "title_pt": "Israel atinge posto da ONU na Síria em ataque acidental, resultando na morte de quatro soldados nepaleses e provocando condenações internacionais.",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Repórter Maceió",
-      "url": "https://reportermaceio.com.br/israel-atinge-posto-da-onu-na-siria-em-ataque-acidental-resultando-na-morte-de-quatro-soldados-nepaleses-e-provocando-condenacoes-internacionais/",
-      "link_kind": "article",
-      "published_at": "2026-12-17T08:12:24+00:00",
-      "collected_at": "2026-12-17T14:35:39.765122+00:00",
-      "regions": [
-        "Global"
-      ],
-      "category": "Mercado Financeiro Global",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
-      "id": "0af61546cebf92165a",
-      "title_original": "Reino Unido Implementa Operações Secretas para Desestabilizar Rússia e Evitar Escalada Militar, Revela Mídia Britânica",
-      "title_pt": "Reino Unido Implementa Operações Secretas para Desestabilizar Rússia e Evitar Escalada Militar, Revela Mídia Britânica",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Repórter Maceió",
-      "url": "https://reportermaceio.com.br/reino-unido-implementa-operacoes-secretas-para-desestabilizar-russia-e-evitar-escalada-militar-revela-midia-britanica/",
-      "link_kind": "article",
-      "published_at": "2026-12-17T07:59:56+00:00",
-      "collected_at": "2026-12-17T14:35:39.765122+00:00",
-      "regions": [
-        "Global"
-      ],
-      "category": "Mercado Financeiro Global",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
-      "id": "a5fa1256ff8dbaf4a3",
-      "title_original": "Retaliações aos EUA são “estratégias de pressão”, diz ex-secretário",
-      "title_pt": "Retaliações aos EUA são “estratégias de pressão”, diz ex-secretário",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/retaliacoes-aos-eua-sao-estrategias-de-pressao-diz-ex-secretario/",
-      "link_kind": "article",
-      "published_at": "2026-12-17T06:43:00+00:00",
-      "collected_at": "2026-12-17T07:19:48.731801+00:00",
-      "regions": [
-        "Global"
-      ],
-      "category": "Mercado Financeiro Global",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
-      "id": "f28c689975c19507a8",
-      "title_original": "Câmara aprova projeto que permite acesso emergencial a dados de provedores em investigações criminais; medida agora segue para análise do Senado.",
-      "title_pt": "Câmara aprova projeto que permite acesso emergencial a dados de provedores em investigações criminais; medida agora segue para análise do Senado.",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Repórter Maceió",
-      "url": "https://reportermaceio.com.br/camara-aprova-projeto-que-permite-acesso-emergencial-a-dados-de-provedores-em-investigacoes-criminais-medida-agora-segue-para-analise-do-senado/",
-      "link_kind": "article",
-      "published_at": "2026-12-17T05:00:17+00:00",
-      "collected_at": "2026-12-17T07:19:48.731801+00:00",
-      "regions": [
-        "Global"
-      ],
-      "category": "Mercado Financeiro Global",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
-      "id": "1dc194b5aaf9060148",
-      "title_original": "Flexeiras sanciona lei que reformula plano de cargos e salários na educação municipal, garantindo novas oportunidades de progressão para servidores da rede pública.",
-      "title_pt": "Flexeiras sanciona lei que reformula plano de cargos e salários na educação municipal, garantindo novas oportunidades de progressão para servidores da rede pública.",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Repórter Maceió",
-      "url": "https://reportermaceio.com.br/flexeiras-sanciona-lei-que-reformula-plano-de-cargos-e-salarios-na-educacao-municipal-garantindo-novas-oportunidades-de-progressao-para-servidores-da-rede-publica/",
-      "link_kind": "article",
-      "published_at": "2026-12-17T04:33:27+00:00",
-      "collected_at": "2026-12-17T07:19:48.731801+00:00",
-      "regions": [
-        "Global"
-      ],
-      "category": "Logística",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
       "id": "19d3deaabf0891430f",
       "title_original": "ANP aprova regras para certificação de biocombustível para aviação",
       "title_pt": "ANP aprova regras para certificação de biocombustível para aviação",
@@ -4810,7 +4812,7 @@
       "source": "IBGE",
       "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49058-brasil-registra-queda-no-abate-de-bovinos-no-3-trimestre-e-recorde-no-de-suinos-e-frangos.html",
       "published_at": "2026-12-15T12:00:00+00:00",
-      "collected_at": "2026-12-18T23:44:29.716827+00:00",
+      "collected_at": "2026-12-19T02:47:29.411706+00:00",
       "regions": [
         "Brasil"
       ],
@@ -4833,7 +4835,7 @@
       "source": "IBGE",
       "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49060-ibge-preve-safra-de-348-9-milhoes-de-toneladas-para-2027-queda-de-2-0-frente-a-2026.html",
       "published_at": "2026-12-15T12:00:00+00:00",
-      "collected_at": "2026-12-18T23:44:29.716827+00:00",
+      "collected_at": "2026-12-19T02:47:29.411706+00:00",
       "regions": [
         "Brasil"
       ],
@@ -4856,7 +4858,7 @@
       "source": "Banco Central do Brasil",
       "url": "https://www.bcb.gov.br//publicacoes/atascopom/09122026",
       "published_at": "2026-12-15T11:00:00+00:00",
-      "collected_at": "2026-12-18T23:44:29.716827+00:00",
+      "collected_at": "2026-12-19T02:47:29.411706+00:00",
       "regions": [
         "Brasil"
       ],

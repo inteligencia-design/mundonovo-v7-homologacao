@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T12:39:47.040036-03:00",
+  "updated_at": "2026-12-19T16:18:10.055597-03:00",
   "rows": [
     {
       "ship": "HOEGH GIANT",
@@ -1842,7 +1842,7 @@
   "last_schedule_date": "2026-12-21",
   "source_counts": {
     "esperados": 494,
-    "fundeados": 140,
+    "fundeados": 153,
     "programados": 97,
     "atracados": 3
   }

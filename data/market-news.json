@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-19T14:47:34.828999+00:00",
+  "updated_at_utc": "2026-12-19T18:57:51.383186+00:00",
   "feed": "Editores e fontes oficiais com links diretos; descoberta via Google News RSS",
   "collection_metrics": {
-    "fetch_wall_seconds": 3.18,
-    "request_seconds_total": 13.92,
+    "fetch_wall_seconds": 3.07,
+    "request_seconds_total": 13.11,
     "official_items": {
       "Banco Central do Brasil": 1,
       "Federal Reserve": 0,
@@ -13,6 +13,128 @@
   "limitations": "Manchetes traduzidas automaticamente quando disponível; original preservado; resumo e análise não gerados sem acesso ao texto. Classificação heurística, não avaliação factual do impacto.",
   "errors": [],
   "news": [
+    {
+      "id": "70a8736d0acd440cba",
+      "title_original": "Congresso da Colômbia aprova lei fiscal insuficiente para equilibrar contas públicas - Valor Econômico",
+      "title_pt": "Congresso da Colômbia aprova lei fiscal insuficiente para equilibrar contas públicas - Valor Econômico",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "Valor Econômico",
+      "url": "https://valor.globo.com/mundo/noticia/2026/12/19/congresso-da-colmbia-aprova-lei-fiscal-insuficiente-para-equilibrar-contas-pblicas.ghtml",
+      "published_at": "2026-12-19T17:41:45+00:00",
+      "collected_at": "2026-12-19T18:57:51.383186+00:00",
+      "regions": [
+        "Brasil"
+      ],
+      "category": "Economia Brasileira",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link direto conferido na fonte. Texto integral não verificado pelo portal.",
+      "language": "pt",
+      "source_type": "Google News RSS (agregador)",
+      "discovery_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRDhsLTNnYmxIUGYxQkx0WFRtOEZUMTFEai1HRzBDR09EZnctQlVtVElSd1Z3bmNmSTdxLXlzVW9vUGd6c0l0dVptWW9hQUllNm9lV0k1bG9GbnFkRi1PVGdhdElXai03c3lRSTBhWGNHYWwzWHlpeUpUV05qRWw1RERLTEN6SDE3T2hOR3prOTgtZUFaeHlnSjlXZU10RDdNblB6R2VyaVY5S3BsRkYtOFo3Umo4S3hXUzVwRmRKZEZzU2IzSHRNUDBHTWotV2d2R2o00gHiAUFVX3lxTE5sRzIwbm9Ndzk4enVzdndIa0pWV2hUdm16S05QMHQycHZURHBxTFNwMUNoeXB5NXRZRnJ1bUJVT0xsNUxha0w5NEtCdTN0aldhR0pybFIzQnFCdzlPOVk2c2ExbHZiNnpDVVFhd3M4VGd4YUtXM2tMNHlXRldObFo0OHdZdEhhVnhiLUxDQ3Bpdk1NeldhNWtyVWhzLVQwXzNKY2pSWlhYMVJ0VDFxZEhPUXRYOVpVT2xwMlg0SnVRZzF6TmFtUm9RV21XLVBCcEp0Wm1fdWdUNTdVQTY5aGRwNmc?oc=5",
+      "publisher_url": "https://valor.globo.com",
+      "link_kind": "article"
+    },
+    {
+      "id": "7a57623a11f87fb42a",
+      "title_original": "Primeira Turma do STF condena ex-assessor de Moraes a mais de 11 anos de prisão por vazar informações sigilosas",
+      "title_pt": "Primeira Turma do STF condena ex-assessor de Moraes a mais de 11 anos de prisão por vazar informações sigilosas",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/politica/primeira-turma-do-stf-condena-ex-assessor-de-moraes-a-mais-de-11-anos-de-prisao-por-vazar-informacoes-sigilosas/",
+      "link_kind": "article",
+      "published_at": "2026-12-19T16:27:00+00:00",
+      "collected_at": "2026-12-19T18:57:51.383186+00:00",
+      "regions": [
+        "Global"
+      ],
+      "category": "Mercado Financeiro Global",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
+    {
+      "id": "cb407b734fe63e0202",
+      "title_original": "Banco Central fixa limite de R$ 7 mil para transferências feitas à noite e em feriados",
+      "title_pt": "Banco Central fixa limite de R$ 7 mil para transferências feitas à noite e em feriados",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/economia/banco-central-fixa-limite-de-r-7-mil-para-transferencias-feitas-a-noite-e-em-feriados/",
+      "link_kind": "article",
+      "published_at": "2026-12-19T15:10:12+00:00",
+      "collected_at": "2026-12-19T18:57:51.383186+00:00",
+      "regions": [
+        "Global"
+      ],
+      "category": "Câmbio",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
+    {
+      "id": "22227d342d26f16712",
+      "title_original": "Choques pressionam inflação e tiram espaço para corte dos juros pelo BC, diz Porto",
+      "title_pt": "Choques pressionam inflação e tiram espaço para corte dos juros pelo BC, diz Porto",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/choques-pressionam-inflacao-e-tiram-espaco-para-corte-dos-juros-pelo-bc-diz-porto/",
+      "link_kind": "article",
+      "published_at": "2026-12-19T15:10:03+00:00",
+      "collected_at": "2026-12-19T18:57:51.383186+00:00",
+      "regions": [
+        "Brasil"
+      ],
+      "category": "Economia Brasileira",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
+    {
+      "id": "0871e149042cc64d99",
+      "title_original": "Preocupado com IA, segundo engenheiro do Google deixa cargo em menos de um mês",
+      "title_pt": "Preocupado com IA, segundo engenheiro do Google deixa cargo em menos de um mês",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/preocupado-com-a-ia-2o-engenheiro-do-google-deixa-cargo-em-menos-de-um-mes/",
+      "link_kind": "article",
+      "published_at": "2026-12-19T14:48:10+00:00",
+      "collected_at": "2026-12-19T18:57:51.383186+00:00",
+      "regions": [
+        "Global"
+      ],
+      "category": "Logística",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
     {
       "id": "a08f505fbbedbddb3b",
       "title_original": "Juíza proíbe uso da base de Guantánamo para detenção de imigrantes, alegando ilegalidade na política do governo Trump sobre deportações.",
@@ -4652,128 +4774,6 @@
       "source_type": "RSS do veículo"
     },
     {
-      "id": "b708933896f5e48461",
-      "title_original": "Skatistas se preparam para a final do Circuito Alagoano de Skate em Maceió com apresentações musicais e premiações neste sábado, 19 de dezembro de 2026.",
-      "title_pt": "Skatistas se preparam para a final do Circuito Alagoano de Skate em Maceió com apresentações musicais e premiações neste sábado, 19 de dezembro de 2026.",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Repórter Maceió",
-      "url": "https://reportermaceio.com.br/skatistas-se-preparam-para-a-final-do-circuito-alagoano-de-skate-em-maceio-com-apresentacoes-musicais-e-premiacoes-neste-sabado-19-de-dezembro-de-2026/",
-      "link_kind": "article",
-      "published_at": "2026-12-17T13:10:42+00:00",
-      "collected_at": "2026-12-17T14:35:39.765122+00:00",
-      "regions": [
-        "Global"
-      ],
-      "category": "Mercado Financeiro Global",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
-      "id": "8f5cced25da5855ff0",
-      "title_original": "Cemig firma acordo com MG sobre encargos em valores aportados pelo Estado e pagará R$ 329,49 milhões",
-      "title_pt": "Cemig firma acordo com MG sobre encargos em valores aportados pelo Estado e pagará R$ 329,49 milhões",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Valor Econômico",
-      "url": "https://valor.globo.com/empresas/noticia/2026/12/17/cemig-firma-acordo-com-mg-sobre-encargos-em-valores-aportados-pelo-estado-e-pagar-r-32949-milhes.ghtml",
-      "link_kind": "article",
-      "published_at": "2026-12-17T13:02:49+00:00",
-      "collected_at": "2026-12-17T14:35:39.765122+00:00",
-      "regions": [
-        "Global"
-      ],
-      "category": "Logística",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
-      "id": "d825df7de7a5fffc87",
-      "title_original": "Ibovespa sobe 1% com política monetária mundial no radar; dólar cai",
-      "title_pt": "Ibovespa sobe 1% com política monetária mundial no radar; dólar cai",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-17-dezembro-2026/",
-      "link_kind": "article",
-      "published_at": "2026-12-17T12:48:20+00:00",
-      "collected_at": "2026-12-17T14:35:39.765122+00:00",
-      "regions": [
-        "Global"
-      ],
-      "category": "Câmbio",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
-      "id": "d14108c26d686bb423",
-      "title_original": "Juros futuros operam em queda em dia de entrevista de Galípolo - Valor Econômico",
-      "title_pt": "Juros futuros operam em queda em dia de entrevista de Galípolo - Valor Econômico",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Valor Econômico",
-      "url": "https://valor.globo.com/financas/noticia/2026/12/17/juros-futuros-operam-em-queda-em-dia-de-entrevista-de-galipolo.ghtml",
-      "published_at": "2026-12-17T12:43:31+00:00",
-      "collected_at": "2026-12-17T14:35:39.765122+00:00",
-      "regions": [
-        "Brasil"
-      ],
-      "category": "Economia Brasileira",
-      "commodities": [],
-      "impact": "Médio",
-      "impact_reason": "A manchete menciona fatores de mercado: juros",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link direto conferido na fonte. Texto integral não verificado pelo portal.",
-      "language": "pt",
-      "source_type": "Google News RSS (agregador)",
-      "discovery_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOT0h1SGNBSVZVT0Zac0J6ZkZMSERSN19aUU5mT3RPRGlWX1RHd1ZqQzdUcDZrcU16S3NueTIwc0NURURtTi1Kbk4yTmNQcXppX0ZIWENyUnZDVi1femx3bDBhdm82UTJad2hiREd3VVdqOTVWdHdHaFF3ZURxcnpnWFp2dVZiT2RGYWlRbTNOMS1aNWpJUmdvLWw0bXR3MkllWnZqYzBmTTNJRXBfY2tFUjl1UlVDRkVVeV9pZdIBywFBVV95cUxPay12N3NJdFBORHpCRFRwc1BRcmZjZ2pKX09hTkYwTXp0Q2RvUWJzcl9NMU0xeEJGZjR2LW9ZYVFiTGdMMW9vTGl1RGp3SERJLXp1LXdPX2dsS0tmdDNvai1ub0dCai0wUmtBYkRQR19NNk1YU2c4M3dzNWc1dVliYUk5cjBDZ3NuNUlKYjRyenBrMDVDejBsQ0tmWTBpLWo2MHYxSVN4S0dfTUltOXpYUDZBVWlhMTBlNjZuZ1JJR0hSVThvcFpSaS1yYw?oc=5",
-      "publisher_url": "https://valor.globo.com",
-      "link_kind": "article"
-    },
-    {
-      "id": "8579bdcd30545e5459",
-      "title_original": "Bolsas da Europa aceleram ganhos com ações de tecnologia e libra recua após BoE manter juros",
-      "title_pt": "Bolsas da Europa aceleram ganhos com ações de tecnologia e libra recua após BoE manter juros",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Valor Econômico",
-      "url": "https://valor.globo.com/financas/noticia/2026/12/17/bolsas-da-europa-aceleram-ganhos-com-acoes-de-tecnologia-e-libra-recua-apos-boe-manter-juros.ghtml",
-      "link_kind": "article",
-      "published_at": "2026-12-17T12:41:01+00:00",
-      "collected_at": "2026-12-17T14:35:39.765122+00:00",
-      "regions": [
-        "Brasil"
-      ],
-      "category": "Economia Brasileira",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
       "id": "19d3deaabf0891430f",
       "title_original": "ANP aprova regras para certificação de biocombustível para aviação",
       "title_pt": "ANP aprova regras para certificação de biocombustível para aviação",
@@ -4806,7 +4806,7 @@
       "source": "IBGE",
       "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49058-brasil-registra-queda-no-abate-de-bovinos-no-3-trimestre-e-recorde-no-de-suinos-e-frangos.html",
       "published_at": "2026-12-15T12:00:00+00:00",
-      "collected_at": "2026-12-19T14:47:34.828999+00:00",
+      "collected_at": "2026-12-19T18:57:51.383186+00:00",
       "regions": [
         "Brasil"
       ],
@@ -4829,7 +4829,7 @@
       "source": "IBGE",
       "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49060-ibge-preve-safra-de-348-9-milhoes-de-toneladas-para-2027-queda-de-2-0-frente-a-2026.html",
       "published_at": "2026-12-15T12:00:00+00:00",
-      "collected_at": "2026-12-19T14:47:34.828999+00:00",
+      "collected_at": "2026-12-19T18:57:51.383186+00:00",
       "regions": [
         "Brasil"
       ],
@@ -4852,7 +4852,7 @@
       "source": "Banco Central do Brasil",
       "url": "https://www.bcb.gov.br//publicacoes/atascopom/09122026",
       "published_at": "2026-12-15T11:00:00+00:00",
-      "collected_at": "2026-12-19T14:47:34.828999+00:00",
+      "collected_at": "2026-12-19T18:57:51.383186+00:00",
       "regions": [
         "Brasil"
       ],

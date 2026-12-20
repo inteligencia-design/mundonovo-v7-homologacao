@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T12:54:56.268475-03:00",
+  "updated_at": "2026-12-20T16:35:25.393654-03:00",
   "rows": [
     {
       "ship": "HOEGH GIANT",
@@ -66,74 +66,6 @@
       "arrival": "2026-11-04T00:24",
       "operation": "Embarque",
       "quantity": 25000.0,
-      "unit": "t",
-      "bulk_liquid": true
-    },
-    {
-      "ship": "ARENDAL",
-      "product": "GASOLINA COMUM",
-      "category": "Outros granéis líquidos",
-      "terminal": "ALAMOA",
-      "operator": "",
-      "status": "Fundeado",
-      "sources": [
-        {
-          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
-          "status": "Esperado",
-          "terminal": "ALAMOA",
-          "product": "GASOLINA COMUM",
-          "eta": "2026-11-21T04:28"
-        },
-        {
-          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-fundeados/",
-          "status": "Fundeado",
-          "terminal": "ALAMOA",
-          "product": "GASOLINA COMUM",
-          "arrival": "2026-11-21T04:28"
-        }
-      ],
-      "imo": "9516222",
-      "duv": "562272026",
-      "voyage": "5785-0 2026",
-      "agency": "CONE SUL AGENCIA DE NAVEGAÇÃO S/C LTDA.",
-      "eta": "2026-11-21T04:28",
-      "arrival": "2026-11-21T04:28",
-      "operation": "Embarque",
-      "quantity": 25000.0,
-      "unit": "t",
-      "bulk_liquid": true
-    },
-    {
-      "ship": "MAERSK MALAGA",
-      "product": "OLEO COMBUSTIVEL",
-      "category": "Outros granéis líquidos",
-      "terminal": "ALAMOA",
-      "operator": "",
-      "status": "Fundeado",
-      "sources": [
-        {
-          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
-          "status": "Esperado",
-          "terminal": "ALAMOA",
-          "product": "OLEO COMBUSTIVEL",
-          "eta": "2026-11-29T19:18"
-        },
-        {
-          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-fundeados/",
-          "status": "Fundeado",
-          "terminal": "ALAMOA",
-          "product": "OLEO COMBUSTIVEL",
-          "arrival": "2026-11-29T19:18"
-        }
-      ],
-      "imo": "9447768",
-      "duv": "558172026",
-      "voyage": "5669-0 2026",
-      "agency": "CONE SUL AGENCIA DE NAVEGAÇÃO S/C LTDA.",
-      "eta": "2026-11-29T19:18",
-      "arrival": "2026-11-29T19:18",
-      "operation": "Embarque",
-      "quantity": 20000.0,
       "unit": "t",
       "bulk_liquid": true
     },
@@ -892,8 +824,8 @@
         }
       ],
       "imo": "9697222",
-      "duv": "459792026",
-      "voyage": "4518-8 2026",
+      "duv": "561132026",
+      "voyage": "5670-8 2026",
       "agency": "CONE SUL AGENCIA DE NAVEGAÇÃO S/C LTDA.",
       "eta": "2026-12-20",
       "arrival": "",
@@ -920,8 +852,8 @@
         }
       ],
       "imo": "9697222",
-      "duv": "561132026",
-      "voyage": "5670-8 2026",
+      "duv": "459792026",
+      "voyage": "4518-8 2026",
       "agency": "CONE SUL AGENCIA DE NAVEGAÇÃO S/C LTDA.",
       "eta": "2026-12-20",
       "arrival": "",
@@ -929,44 +861,6 @@
       "quantity": 30000.0,
       "unit": "t",
       "bulk_liquid": true,
-      "needs_review": false
-    },
-    {
-      "ship": "ESSAYRA",
-      "product": "SUCOS CITRICOS A GRANEL",
-      "category": "Outros granéis líquidos",
-      "terminal": "30",
-      "operator": "",
-      "status": "Atracação programada",
-      "sources": [
-        {
-          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
-          "status": "Esperado",
-          "terminal": "CODESP-RUA",
-          "product": "SUCOS CITRICOS A GRANEL",
-          "eta": "2026-12-20"
-        },
-        {
-          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/atracacoes-programadas/",
-          "status": "Atracação programada",
-          "terminal": "30",
-          "product": "SUCOS CITRICOS A GRANEL",
-          "eta": "2026-12-20",
-          "etb": "2026-12-20 19:00/01:00",
-          "event": "ATRACACAO"
-        }
-      ],
-      "imo": "9735452",
-      "duv": "587282026",
-      "voyage": "5660-2 2026",
-      "agency": "WILSON SONS S/A - COMERCIO, INDUSTRIA E AGENCIA DE NAVEGACAO",
-      "eta": "2026-12-20",
-      "arrival": "",
-      "operation": "Embarque",
-      "quantity": 22000.0,
-      "unit": "t",
-      "bulk_liquid": true,
-      "etb": "2026-12-20 19:00/01:00",
       "needs_review": false
     },
     {
@@ -1154,8 +1048,8 @@
         }
       ],
       "imo": "9788552",
-      "duv": "593912026",
-      "voyage": "5787-2 2026",
+      "duv": "462612026",
+      "voyage": "4542-6 2026",
       "agency": "CONE SUL AGENCIA DE NAVEGAÇÃO S/C LTDA.",
       "eta": "2026-12-20",
       "arrival": "",
@@ -1182,8 +1076,8 @@
         }
       ],
       "imo": "9788552",
-      "duv": "462612026",
-      "voyage": "4542-6 2026",
+      "duv": "593912026",
+      "voyage": "5787-2 2026",
       "agency": "CONE SUL AGENCIA DE NAVEGAÇÃO S/C LTDA.",
       "eta": "2026-12-20",
       "arrival": "",
@@ -1326,6 +1220,50 @@
       "quantity": 10505.0,
       "unit": "t",
       "bulk_liquid": true
+    },
+    {
+      "ship": "ESSAYRA",
+      "product": "SUCOS CITRICOS A GRANEL",
+      "category": "Outros granéis líquidos",
+      "terminal": "CODESP-RUA",
+      "operator": "",
+      "status": "Fundeado",
+      "sources": [
+        {
+          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
+          "status": "Esperado",
+          "terminal": "CODESP-RUA",
+          "product": "SUCOS CITRICOS A GRANEL",
+          "eta": "2026-12-20T17:00"
+        },
+        {
+          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/atracacoes-programadas/",
+          "status": "Atracação programada",
+          "terminal": "30",
+          "product": "SUCOS CITRICOS A GRANEL",
+          "eta": "2026-12-20",
+          "etb": "2026-12-20 19:00/01:00",
+          "event": "ATRACACAO"
+        },
+        {
+          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-fundeados/",
+          "status": "Fundeado",
+          "terminal": "CODESP-RUA",
+          "product": "SUCOS CITRICOS A GRANEL",
+          "arrival": "2026-12-20T17:00"
+        }
+      ],
+      "imo": "9735452",
+      "duv": "587282026",
+      "voyage": "5660-2 2026",
+      "agency": "WILSON SONS S/A - COMERCIO, INDUSTRIA E AGENCIA DE NAVEGACAO",
+      "eta": "2026-12-20T17:00",
+      "arrival": "2026-12-20T17:00",
+      "operation": "Embarque",
+      "quantity": 22000.0,
+      "unit": "t",
+      "bulk_liquid": true,
+      "etb": "2026-12-20 19:00/01:00"
     },
     {
       "ship": "BARON I",
@@ -1715,9 +1653,9 @@
   "minimum_methanol_tonnes": null,
   "last_schedule_date": "2026-12-21",
   "source_counts": {
-    "esperados": 474,
-    "fundeados": 161,
+    "esperados": 463,
+    "fundeados": 154,
     "programados": 97,
-    "atracados": 5
+    "atracados": 3
   }
 }

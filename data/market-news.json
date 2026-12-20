@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-20T00:59:29.178708+00:00",
+  "updated_at_utc": "2026-12-20T06:21:05.986168+00:00",
   "feed": "Editores e fontes oficiais com links diretos; descoberta via Google News RSS",
   "collection_metrics": {
-    "fetch_wall_seconds": 3.78,
-    "request_seconds_total": 15.98,
+    "fetch_wall_seconds": 2.78,
+    "request_seconds_total": 12.11,
     "official_items": {
       "Banco Central do Brasil": 1,
       "Federal Reserve": 0,
@@ -11,7 +11,11 @@
     }
   },
   "limitations": "Manchetes traduzidas automaticamente quando disponível; original preservado; resumo e análise não gerados sem acesso ao texto. Classificação heurística, não avaliação factual do impacto.",
-  "errors": [],
+  "errors": [
+    "Conflitos Internacionais: HTTPError",
+    "Soja: HTTPError",
+    "Comércio exterior: HTTPError"
+  ],
   "news": [
     {
       "id": "00e8683a03500ddc69",
@@ -570,32 +574,6 @@
       "verification": "Link publicado diretamente no RSS do veículo.",
       "language": "pt",
       "source_type": "RSS do veículo"
-    },
-    {
-      "id": "aca1a1a661330456cf",
-      "title_original": "Irã critica Europa por \"cumplicidade\" em guerra dos EUA e Israel, exigindo responsabilidade por ações que afetaram a estabilidade do Oriente Médio. - Repórter Maceió",
-      "title_pt": "Irã critica Europa por \"cumplicidade\" em guerra dos EUA e Israel, exigindo responsabilidade por ações que afetaram a estabilidade do Oriente Médio. - Repórter Maceió",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Repórter Maceió",
-      "url": "https://reportermaceio.com.br/ira-critica-europa-por-cumplicidade-em-guerra-dos-eua-e-israel-exigindo-responsabilidade-por-acoes-que-afetaram-a-estabilidade-do-oriente-medio/",
-      "published_at": "2026-12-19T18:23:00+00:00",
-      "collected_at": "2026-12-20T00:59:29.178708+00:00",
-      "regions": [
-        "Global"
-      ],
-      "category": "Conflitos Internacionais",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link direto conferido na fonte. Texto integral não verificado pelo portal.",
-      "language": "pt",
-      "source_type": "Google News RSS (agregador)",
-      "discovery_url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPdTRmcGNsV19IeV9UWkpRTGFqUVB2ZXhxcWV5MERQdHMyS2M3aWpVcU9lcjYwRzRCM18xdEljbk9UT1F2akgwdEFRNTd6MFlwYU0wazF2MTRkWXFURnRvSWI0VVpwcXVZa21BaVlFN0dYam05d2cwOVk4d0ozWkJtR1loZnFac1hnQXVnUFo3SkdUblFBVDRIbE90YmtSc3FmQzZ6WVp5MkRNalFGQzdWYkpScXA5aEdTYkRrNHNJSGNQeU9QdmZYbU5Lb0RyTUtYQWptbFdRUFFoV0Z6RkN1ai1jOVVVVlVVZTJmSzg5U1IyY2RfZnpic09TUjg2ZG53NW1Hbg?oc=5",
-      "publisher_url": "https://reportermaceio.com.br",
-      "link_kind": "article"
     },
     {
       "id": "ad2c41d346534ef66a",
@@ -4805,7 +4783,7 @@
       "source": "IBGE",
       "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49058-brasil-registra-queda-no-abate-de-bovinos-no-3-trimestre-e-recorde-no-de-suinos-e-frangos.html",
       "published_at": "2026-12-15T12:00:00+00:00",
-      "collected_at": "2026-12-20T00:59:29.178708+00:00",
+      "collected_at": "2026-12-20T06:21:05.986168+00:00",
       "regions": [
         "Brasil"
       ],
@@ -4828,7 +4806,7 @@
       "source": "IBGE",
       "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49060-ibge-preve-safra-de-348-9-milhoes-de-toneladas-para-2027-queda-de-2-0-frente-a-2026.html",
       "published_at": "2026-12-15T12:00:00+00:00",
-      "collected_at": "2026-12-20T00:59:29.178708+00:00",
+      "collected_at": "2026-12-20T06:21:05.986168+00:00",
       "regions": [
         "Brasil"
       ],
@@ -4851,7 +4829,7 @@
       "source": "Banco Central do Brasil",
       "url": "https://www.bcb.gov.br//publicacoes/atascopom/09122026",
       "published_at": "2026-12-15T11:00:00+00:00",
-      "collected_at": "2026-12-20T00:59:29.178708+00:00",
+      "collected_at": "2026-12-20T06:21:05.986168+00:00",
       "regions": [
         "Brasil"
       ],

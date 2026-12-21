@@ -1,19 +1,68 @@
 {
-  "updated_at_utc": "2026-12-21T00:00:11.641224+00:00",
+  "updated_at_utc": "2026-12-21T05:41:44.942185+00:00",
   "feed": "Editores e fontes oficiais com links diretos; descoberta via Google News RSS",
   "collection_metrics": {
-    "fetch_wall_seconds": 2.15,
-    "request_seconds_total": 12.19,
+    "fetch_wall_seconds": 3.67,
+    "request_seconds_total": 14.55,
     "official_items": {
       "Banco Central do Brasil": 1,
-      "Federal Reserve": 0
+      "Federal Reserve": 0,
+      "IBGE": 2
     }
   },
   "limitations": "Manchetes traduzidas automaticamente quando disponível; original preservado; resumo e análise não gerados sem acesso ao texto. Classificação heurística, não avaliação factual do impacto.",
   "errors": [
-    "IBGE: HTTPError"
+    "Economia Brasileira: HTTPError"
   ],
   "news": [
+    {
+      "id": "8017a565429effb0ac",
+      "title_original": "Descoberta de dentes humanos antigos na China pode revelar novas informações sobre a evolução e diversidade das populações humanas primitivas",
+      "title_pt": "Descoberta de dentes humanos antigos na China pode revelar novas informações sobre a evolução e diversidade das populações humanas primitivas",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "Repórter Maceió",
+      "url": "https://reportermaceio.com.br/descoberta-de-dentes-humanos-antigos-na-china-pode-revelar-novas-informacoes-sobre-a-evolucao-e-diversidade-das-populacoes-humanas-primitivas/",
+      "link_kind": "article",
+      "published_at": "2026-12-21T02:30:01+00:00",
+      "collected_at": "2026-12-21T05:41:44.942185+00:00",
+      "regions": [
+        "Global"
+      ],
+      "category": "Mercado Financeiro Global",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
+    {
+      "id": "590c4907481a7fa17a",
+      "title_original": "Coordenadoras do MLB são soltas após protesto por doações de alimentos, mas enfrentam violência policial durante mobilização em Botafogo, Rio de Janeiro.",
+      "title_pt": "Coordenadoras do MLB são soltas após protesto por doações de alimentos, mas enfrentam violência policial durante mobilização em Botafogo, Rio de Janeiro.",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "Repórter Maceió",
+      "url": "https://reportermaceio.com.br/coordenadoras-do-mlb-sao-soltas-apos-protesto-por-doacoes-de-alimentos-mas-enfrentam-violencia-policial-durante-mobilizacao-em-botafogo-rio-de-janeiro/",
+      "link_kind": "article",
+      "published_at": "2026-12-21T00:59:07+00:00",
+      "collected_at": "2026-12-21T05:41:44.942185+00:00",
+      "regions": [
+        "Global"
+      ],
+      "category": "Mercado Financeiro Global",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
     {
       "id": "54d1a211eecfcccfe6",
       "title_original": "Israel impõe prazo de três meses para o desarmamento do Hamas e alerta sobre possíveis ações militares em caso de falha nas negociações.",
@@ -4692,54 +4741,6 @@
       "source_type": "RSS do veículo"
     },
     {
-      "id": "8d4c25c9bd970a58a8",
-      "title_original": "Falta de currículos qualificados afetou contratações em 2026",
-      "title_pt": "Falta de currículos qualificados afetou contratações em 2026",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Valor Econômico",
-      "url": "https://valor.globo.com/carreira/noticia/2026/12/18/falta-de-curriculos-qualificados-afetou-contratacoes-em-2026.ghtml",
-      "link_kind": "article",
-      "published_at": "2026-12-18T09:00:01+00:00",
-      "collected_at": "2026-12-18T15:29:00.290989+00:00",
-      "regions": [
-        "Global"
-      ],
-      "category": "Mercado Financeiro Global",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
-      "id": "8823cd373901963d27",
-      "title_original": "Banco Central piora projeções e espera cumprir meta apenas em 2028",
-      "title_pt": "Banco Central piora projeções e espera cumprir meta apenas em 2028",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Valor Econômico",
-      "url": "https://valor.globo.com/financas/noticia/2026/12/18/banco-central-piora-projecoes-e-espera-cumprir-meta-apenas-em-2028.ghtml",
-      "link_kind": "article",
-      "published_at": "2026-12-18T08:00:01+00:00",
-      "collected_at": "2026-12-18T08:43:33.401771+00:00",
-      "regions": [
-        "Global"
-      ],
-      "category": "Câmbio",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
       "id": "de5366e01bb40978f6",
       "title_original": "Petróleo fecha em alta de mais de 3% com novos ataques no Golfo Pérsico",
       "title_pt": "Petróleo fecha em alta de mais de 3% com novos ataques no Golfo Pérsico",
@@ -4798,7 +4799,7 @@
       "source": "IBGE",
       "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49058-brasil-registra-queda-no-abate-de-bovinos-no-3-trimestre-e-recorde-no-de-suinos-e-frangos.html",
       "published_at": "2026-12-15T12:00:00+00:00",
-      "collected_at": "2026-12-20T06:21:05.986168+00:00",
+      "collected_at": "2026-12-21T05:41:44.942185+00:00",
       "regions": [
         "Brasil"
       ],
@@ -4821,7 +4822,7 @@
       "source": "IBGE",
       "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49060-ibge-preve-safra-de-348-9-milhoes-de-toneladas-para-2027-queda-de-2-0-frente-a-2026.html",
       "published_at": "2026-12-15T12:00:00+00:00",
-      "collected_at": "2026-12-20T06:21:05.986168+00:00",
+      "collected_at": "2026-12-21T05:41:44.942185+00:00",
       "regions": [
         "Brasil"
       ],
@@ -4844,7 +4845,7 @@
       "source": "Banco Central do Brasil",
       "url": "https://www.bcb.gov.br//publicacoes/atascopom/09122026",
       "published_at": "2026-12-15T11:00:00+00:00",
-      "collected_at": "2026-12-21T00:00:11.641224+00:00",
+      "collected_at": "2026-12-21T05:41:44.942185+00:00",
       "regions": [
         "Brasil"
       ],

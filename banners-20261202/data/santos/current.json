@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T17:00:05.127457-03:00",
+  "updated_at": "2026-12-21T19:44:39.062857-03:00",
   "rows": [
     {
       "ship": "HOEGH GIANT",
@@ -248,40 +248,6 @@
       "unit": "t",
       "bulk_liquid": true,
       "etb": "2026-12-22 07:00/13:00"
-    },
-    {
-      "ship": "TP PROGRESS",
-      "product": "OLEO COMBUSTIVEL",
-      "category": "Outros granéis líquidos",
-      "terminal": "ALAMOA",
-      "operator": "",
-      "status": "Fundeado",
-      "sources": [
-        {
-          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
-          "status": "Esperado",
-          "terminal": "ALAMOA",
-          "product": "OLEO COMBUSTIVEL",
-          "eta": "2026-12-11T17:00"
-        },
-        {
-          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-fundeados/",
-          "status": "Fundeado",
-          "terminal": "ALAMOA",
-          "product": "OLEO COMBUSTIVEL",
-          "arrival": "2026-12-11T17:00"
-        }
-      ],
-      "imo": "1035777",
-      "duv": "587632026",
-      "voyage": "5654-2 2026",
-      "agency": "CONE SUL AGENCIA DE NAVEGAÇÃO S/C LTDA.",
-      "eta": "2026-12-11T17:00",
-      "arrival": "2026-12-11T17:00",
-      "operation": "Embarque",
-      "quantity": 60000.0,
-      "unit": "t",
-      "bulk_liquid": true
     },
     {
       "ship": "JAKARTA",
@@ -830,8 +796,8 @@
         }
       ],
       "imo": "9697222",
-      "duv": "561132026",
-      "voyage": "5670-8 2026",
+      "duv": "459792026",
+      "voyage": "4518-8 2026",
       "agency": "CONE SUL AGENCIA DE NAVEGAÇÃO S/C LTDA.",
       "eta": "2026-12-20",
       "arrival": "",
@@ -858,8 +824,8 @@
         }
       ],
       "imo": "9697222",
-      "duv": "459792026",
-      "voyage": "4518-8 2026",
+      "duv": "561132026",
+      "voyage": "5670-8 2026",
       "agency": "CONE SUL AGENCIA DE NAVEGAÇÃO S/C LTDA.",
       "eta": "2026-12-20",
       "arrival": "",
@@ -1587,9 +1553,9 @@
   "minimum_methanol_tonnes": null,
   "last_schedule_date": "2026-12-22",
   "source_counts": {
-    "esperados": 445,
-    "fundeados": 115,
+    "esperados": 435,
+    "fundeados": 105,
     "programados": 64,
-    "atracados": 29
+    "atracados": 34
   }
 }

@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-23T22:09:28.622597+00:00",
+  "updated_at_utc": "2026-12-24T02:40:18.007065+00:00",
   "feed": "Editores e fontes oficiais com links diretos; descoberta via Google News RSS",
   "collection_metrics": {
-    "fetch_wall_seconds": 3.54,
-    "request_seconds_total": 13.8,
+    "fetch_wall_seconds": 3.82,
+    "request_seconds_total": 15.69,
     "official_items": {
       "Banco Central do Brasil": 0,
       "Federal Reserve": 0,
@@ -13,6 +13,128 @@
   "limitations": "Manchetes traduzidas automaticamente quando disponível; original preservado; resumo e análise não gerados sem acesso ao texto. Classificação heurística, não avaliação factual do impacto.",
   "errors": [],
   "news": [
+    {
+      "id": "9a0f71124367657d9c",
+      "title_original": "Câmara do DF aprova em 2º turno criação de estatal para assumir obrigações do BRB",
+      "title_pt": "Câmara do DF aprova em 2º turno criação de estatal para assumir obrigações do BRB",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "Valor Econômico",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/23/cmara-do-df-aprova-em-2-turno-criao-de-estatal-para-assumir-obrigaes-do-brb.ghtml",
+      "link_kind": "article",
+      "published_at": "2026-12-24T02:30:43+00:00",
+      "collected_at": "2026-12-24T02:40:18.007065+00:00",
+      "regions": [
+        "Global"
+      ],
+      "category": "Mercado Financeiro Global",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
+    {
+      "id": "b5ae412ed1fdf07abd",
+      "title_original": "Jack Rocha agradece “convocação” de Lula para assumir Ministério da Igualdade Racial e promete fortalecer ações afirmativas",
+      "title_pt": "Jack Rocha agradece “convocação” de Lula para assumir Ministério da Igualdade Racial e promete fortalecer ações afirmativas",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/politica/jack-rocha-agradece-convocacao-de-lula-para-assumir-ministerio-da-igualdade-racial-e-promete-fortalecer-acoes-afirmativas/",
+      "link_kind": "article",
+      "published_at": "2026-12-24T01:19:48+00:00",
+      "collected_at": "2026-12-24T02:40:18.007065+00:00",
+      "regions": [
+        "Global"
+      ],
+      "category": "Mercado Financeiro Global",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
+    {
+      "id": "ab244011db11ea5502",
+      "title_original": "Dólar cai para R$ 5,64 após confirmação de equipe econômica - Agência Brasil",
+      "title_pt": "Dólar cai para R$ 5,64 após confirmação de equipe econômica - Agência Brasil",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-564-apos-confirmacao-de-equipe-economica",
+      "published_at": "2026-12-23T23:13:00+00:00",
+      "collected_at": "2026-12-24T02:40:18.007065+00:00",
+      "regions": [
+        "Brasil"
+      ],
+      "category": "Economia Brasileira",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link direto conferido na fonte. Texto integral não verificado pelo portal.",
+      "language": "pt",
+      "source_type": "Google News RSS (agregador)",
+      "discovery_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcU1yTTNVSmtUR0JMMnlybEN6OEZDNFZ0V3hoLXUwSE1UV2VZbUtZeU05cTFjVU5ycV8zU0hPQmZUd1BYMjRrcVRjTW5hLTFBZkFNVExmWVVDV3hOc0VqOGZzbWM3MjhQTHhkNDRqMU5RSWd3cVZxd1hBd1U2LXllRVE0cmx5RWdrZTJ3ZVg5QTIxdXZuWVpNdjRGRlhfRVN3ZmJReWhiV0Q4UUY3dWxaOFRSd3NSZw?oc=5",
+      "publisher_url": "https://agenciabrasil.ebc.com.br",
+      "link_kind": "article"
+    },
+    {
+      "id": "9d4f66a7301a73f809",
+      "title_original": "Inflação de 2026 teve “choques” nos setores alimentício e de serviços, diz economista",
+      "title_pt": "Inflação de 2026 teve “choques” nos setores alimentício e de serviços, diz economista",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/inflacao-de-2026-teve-choques-nos-setores-alimenticio-e-de-servicos-diz-economista/",
+      "link_kind": "article",
+      "published_at": "2026-12-23T22:32:29+00:00",
+      "collected_at": "2026-12-24T02:40:18.007065+00:00",
+      "regions": [
+        "Brasil"
+      ],
+      "category": "Economia Brasileira",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
+    {
+      "id": "39a3716461e014669e",
+      "title_original": "Comemorações de fim de ano devem trazer alto fluxo de veículos em rodovias e terminais de São Paulo",
+      "title_pt": "Comemorações de fim de ano devem trazer alto fluxo de veículos em rodovias e terminais de São Paulo",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/comemoracoes-de-fim-de-ano-devem-trazer-alto-fluxo-de-veiculos-em-rodovias-e-terminais-de-sao-paulo/",
+      "link_kind": "article",
+      "published_at": "2026-12-23T22:25:55+00:00",
+      "collected_at": "2026-12-24T02:40:18.007065+00:00",
+      "regions": [
+        "Global"
+      ],
+      "category": "Mercado Financeiro Global",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
     {
       "id": "ed139c5a3f99241cf8",
       "title_original": "Receita e Comitê Gestor ampliam prazo para empresas se adaptarem à reforma tributária",
@@ -103,6 +225,32 @@
       ],
       "category": "Economia Brasileira",
       "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
+    {
+      "id": "acc175cf6fc724c05f",
+      "title_original": "Soja sobe com demanda por exportação e preocupações com clima no Brasil",
+      "title_pt": "Soja sobe com demanda por exportação e preocupações com clima no Brasil",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/agro/soja-sobe-com-demanda-2/",
+      "link_kind": "article",
+      "published_at": "2026-12-23T20:37:00+00:00",
+      "collected_at": "2026-12-24T02:40:18.007065+00:00",
+      "regions": [
+        "Global"
+      ],
+      "category": "Soja",
+      "commodities": [
+        "Soja"
+      ],
       "impact": "Baixo",
       "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
       "context_confirmed": null,
@@ -1212,7 +1360,7 @@
       "source": "IBGE",
       "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49166-o-ipca-15-e-de-0-67-em-dezembro.html",
       "published_at": "2026-12-23T12:00:00+00:00",
-      "collected_at": "2026-12-23T22:09:28.622597+00:00",
+      "collected_at": "2026-12-24T02:40:18.007065+00:00",
       "regions": [
         "Brasil"
       ],
@@ -4685,128 +4833,6 @@
       "source_type": "RSS do veículo"
     },
     {
-      "id": "32d5b81c1f32c388d4",
-      "title_original": "MACEIÓ – Procon Maceió Destaca Diferenças de Preços da Cesta Básica e Ressalta Importância da Comparação nas Compras de Fim de Ano",
-      "title_pt": "MACEIÓ – Procon Maceió Destaca Diferenças de Preços da Cesta Básica e Ressalta Importância da Comparação nas Compras de Fim de Ano",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Repórter Maceió",
-      "url": "https://reportermaceio.com.br/maceio-procon-maceio-destaca-diferencas-de-precos-da-cesta-basica-e-ressalta-importancia-da-comparacao-nas-compras-de-fim-de-ano/",
-      "link_kind": "article",
-      "published_at": "2026-12-21T23:04:10+00:00",
-      "collected_at": "2026-12-22T03:22:29.613473+00:00",
-      "regions": [
-        "Global"
-      ],
-      "category": "Comércio exterior",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
-      "id": "2fa7eae51752486206",
-      "title_original": "Fux acompanha Toffoli, e STF tem 2 votos para adiar reforma tributária - Agência Brasil",
-      "title_pt": "Fux acompanha Toffoli, e STF tem 2 votos para adiar reforma tributária - Agência Brasil",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-acompanha-toffoli-e-stf-tem-2-votos-para-adiar-reforma-tributaria",
-      "published_at": "2026-12-21T23:02:00+00:00",
-      "collected_at": "2026-12-22T10:44:03.449251+00:00",
-      "regions": [
-        "Brasil"
-      ],
-      "category": "Economia Brasileira",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link direto conferido na fonte. Texto integral não verificado pelo portal.",
-      "language": "pt",
-      "source_type": "Google News RSS (agregador)",
-      "discovery_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbDhObmNiRGtrSmMteGZwSkZHYjlWRlhvclZxeHBydHEwQUhKQmRTc0k3ZVFSN1RBMWJnMDhQYnBTdU9mUWdNcVoxSDlKT2JWUGdIN3puZFVUclRNN3BxRFA5Z2dWR0VrbFY0R2Yxc3ZEOE8xTFZHTUd1RVRCZFBCbjZ3MGV1aW1CWWZaaGtUZVBYWElYTWJhaHIyUV9kRnJEbFVEV1IwajU3OTJFem1LYmwtMGVZUGlXbE8zb3BybjF1LXFQ?oc=5",
-      "publisher_url": "https://agenciabrasil.ebc.com.br",
-      "link_kind": "article"
-    },
-    {
-      "id": "879fa27fc7497fb631",
-      "title_original": "Ações da GM sobem mais de 7% em estreia no Nasdaq 100",
-      "title_pt": "Ações da GM sobem mais de 7% em estreia no Nasdaq 100",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Valor Econômico",
-      "url": "https://valor.globo.com/empresas/noticia/2026/12/21/aes-da-gm-sobem-mais-de-7-pontos-percentuais-em-estreia-no-nasdaq-100.ghtml",
-      "link_kind": "article",
-      "published_at": "2026-12-21T23:00:19+00:00",
-      "collected_at": "2026-12-22T03:22:29.613473+00:00",
-      "regions": [
-        "Global"
-      ],
-      "category": "Mercado Financeiro Global",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
-      "id": "689fb4213772d8dfaf",
-      "title_original": "Praça Jornalista Denis Agra se transforma em palco comunitário em celebração vibrante e espontânea do ‘Som na Praça’, unindo gerações em torno da música.",
-      "title_pt": "Praça Jornalista Denis Agra se transforma em palco comunitário em celebração vibrante e espontânea do ‘Som na Praça’, unindo gerações em torno da música.",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Repórter Maceió",
-      "url": "https://reportermaceio.com.br/praca-jornalista-denis-agra-se-transforma-em-palco-comunitario-em-celebracao-vibrante-e-espontanea-do-som-na-praca-unindo-geracoes-em-torno-da-musica/",
-      "link_kind": "article",
-      "published_at": "2026-12-21T22:28:40+00:00",
-      "collected_at": "2026-12-22T03:22:29.613473+00:00",
-      "regions": [
-        "Global"
-      ],
-      "category": "Mercado Financeiro Global",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
-      "id": "c086126d70cd7b751c",
-      "title_original": "Senado Aprova Projeto de Lei para Fortalecer Negociações Coletivas e Representação Sindical de Servidores Públicos no Brasil",
-      "title_pt": "Senado Aprova Projeto de Lei para Fortalecer Negociações Coletivas e Representação Sindical de Servidores Públicos no Brasil",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Repórter Maceió",
-      "url": "https://reportermaceio.com.br/senado-aprova-projeto-de-lei-para-fortalecer-negociacoes-coletivas-e-representacao-sindical-de-servidores-publicos-no-brasil/",
-      "link_kind": "article",
-      "published_at": "2026-12-21T22:17:57+00:00",
-      "collected_at": "2026-12-22T03:22:29.613473+00:00",
-      "regions": [
-        "Global"
-      ],
-      "category": "Mercado Financeiro Global",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
       "id": "df0a7b1fe41828b037",
       "title_original": "Soja avança 1,99% em Chicago com preocupações sobre clima no Brasil",
       "title_pt": "Soja avança 1,99% em Chicago com preocupações sobre clima no Brasil",
@@ -4843,32 +4869,6 @@
       "link_kind": "article",
       "published_at": "2026-12-21T18:13:27+00:00",
       "collected_at": "2026-12-21T21:54:41.372355+00:00",
-      "regions": [
-        "Global"
-      ],
-      "category": "Soja",
-      "commodities": [
-        "Soja"
-      ],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
-      "id": "52801673808b41a6f4",
-      "title_original": "Importações chinesas de soja do Brasil caíram em novembro em meio à fraca demanda",
-      "title_pt": "Importações chinesas de soja do Brasil caíram em novembro em meio à fraca demanda",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/agro/importacoes-chinesas-de-soja-3/",
-      "link_kind": "article",
-      "published_at": "2026-12-20T23:33:33+00:00",
-      "collected_at": "2026-12-21T00:00:11.641224+00:00",
       "regions": [
         "Global"
       ],

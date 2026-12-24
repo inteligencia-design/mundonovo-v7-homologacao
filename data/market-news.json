@@ -1,18 +1,115 @@
 {
-  "updated_at_utc": "2026-12-24T02:40:18.007065+00:00",
+  "updated_at_utc": "2026-12-24T09:34:36.165932+00:00",
   "feed": "Editores e fontes oficiais com links diretos; descoberta via Google News RSS",
   "collection_metrics": {
-    "fetch_wall_seconds": 3.82,
-    "request_seconds_total": 15.69,
+    "fetch_wall_seconds": 2.46,
+    "request_seconds_total": 11.81,
     "official_items": {
       "Banco Central do Brasil": 0,
-      "Federal Reserve": 0,
-      "IBGE": 1
+      "Federal Reserve": 0
     }
   },
   "limitations": "Manchetes traduzidas automaticamente quando disponível; original preservado; resumo e análise não gerados sem acesso ao texto. Classificação heurística, não avaliação factual do impacto.",
-  "errors": [],
+  "errors": [
+    "IBGE: HTTPError"
+  ],
   "news": [
+    {
+      "id": "b7e8f02e1727b38e03",
+      "title_original": "Festas de fim de ano reduzem doações de sangue e pressionam estoques nos hemocentros; veja requisitos para doar",
+      "title_pt": "Festas de fim de ano reduzem doações de sangue e pressionam estoques nos hemocentros; veja requisitos para doar",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/saude/festas-de-fim-de-ano-reduzem-doacoes-de-sangue-e-pressionam-estoques-nos-hemocentros-veja-requisitos-para-doar/",
+      "link_kind": "article",
+      "published_at": "2026-12-24T08:00:16+00:00",
+      "collected_at": "2026-12-24T09:34:36.165932+00:00",
+      "regions": [
+        "Global"
+      ],
+      "category": "Mercado Financeiro Global",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
+    {
+      "id": "d02e05ff185b22e91b",
+      "title_original": "Orçamento do Japão para ano fiscal 2027 deve saltar 25%, ao recorde de US$ 938 bilhões",
+      "title_pt": "Orçamento do Japão para ano fiscal 2027 deve saltar 25%, ao recorde de US$ 938 bilhões",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "Valor Econômico",
+      "url": "https://valor.globo.com/mundo/noticia/2026/12/24/oramento-do-japo-para-ano-fiscal-2027-deve-saltar-25-pontos-percentuais-ao-recorde-de-us-938-bilhes.ghtml",
+      "link_kind": "article",
+      "published_at": "2026-12-24T05:31:24+00:00",
+      "collected_at": "2026-12-24T09:34:36.165932+00:00",
+      "regions": [
+        "Brasil"
+      ],
+      "category": "Economia Brasileira",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
+    {
+      "id": "d25d17211799fd9254",
+      "title_original": "Governo sul-coreano anuncia transferência do banco central para fora de Seul",
+      "title_pt": "Governo sul-coreano anuncia transferência do banco central para fora de Seul",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "Valor Econômico",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/24/governo-sul-coreano-anuncia-transferncia-do-banco-central-para-fora-de-seul.ghtml",
+      "link_kind": "article",
+      "published_at": "2026-12-24T05:29:59+00:00",
+      "collected_at": "2026-12-24T09:34:36.165932+00:00",
+      "regions": [
+        "Global"
+      ],
+      "category": "Câmbio",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
+    {
+      "id": "aa0f87894e0711f628",
+      "title_original": "Investidores estrangeiros compram ações japonesas no maior valor em 13 anos",
+      "title_pt": "Investidores estrangeiros compram ações japonesas no maior valor em 13 anos",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "Valor Econômico",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/24/investidores-estrangeiros-compram-aes-japonesas-no-maior-valor-em-13-anos.ghtml",
+      "link_kind": "article",
+      "published_at": "2026-12-24T03:54:47+00:00",
+      "collected_at": "2026-12-24T09:34:36.165932+00:00",
+      "regions": [
+        "Global"
+      ],
+      "category": "Mercado Financeiro Global",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
     {
       "id": "9a0f71124367657d9c",
       "title_original": "Câmara do DF aprova em 2º turno criação de estatal para assumir obrigações do BRB",
@@ -4728,102 +4825,6 @@
       "commodities": [
         "Petróleo"
       ],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
-      "id": "2dc0211f2c3d5bce52",
-      "title_original": "Bolsas dos EUA fecham em alta com expectativa de rali de fim de ano",
-      "title_pt": "Bolsas dos EUA fecham em alta com expectativa de rali de fim de ano",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/economia/money/mercado/bolsas-dos-eua-fecham-em-alta-com-expectativa-de-rali-de-fim-de-ano/",
-      "link_kind": "article",
-      "published_at": "2026-12-21T23:28:10+00:00",
-      "collected_at": "2026-12-22T03:22:29.613473+00:00",
-      "regions": [
-        "Global"
-      ],
-      "category": "Mercado Financeiro Global",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
-      "id": "a165bcd19cc7c352fc",
-      "title_original": "Rússia entrega dossiê à Alemanha com provas do neonazismo na Ucrânia em resposta a declarações do chanceler Friedrich Merz durante cúpula do G20.",
-      "title_pt": "Rússia entrega dossiê à Alemanha com provas do neonazismo na Ucrânia em resposta a declarações do chanceler Friedrich Merz durante cúpula do G20.",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Repórter Maceió",
-      "url": "https://reportermaceio.com.br/russia-entrega-dossie-a-alemanha-com-provas-do-neonazismo-na-ucrania-em-resposta-a-declaracoes-do-chanceler-friedrich-merz-durante-cupula-do-g20/",
-      "link_kind": "article",
-      "published_at": "2026-12-21T23:26:54+00:00",
-      "collected_at": "2026-12-22T03:22:29.613473+00:00",
-      "regions": [
-        "Global"
-      ],
-      "category": "Mercado Financeiro Global",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
-      "id": "1bbc7257011505ae16",
-      "title_original": "MACEIÓ – Secretaria de Saúde de Maceió alerta para a importância de vacinas atualizadas antes das viagens de fim de ano e férias",
-      "title_pt": "MACEIÓ – Secretaria de Saúde de Maceió alerta para a importância de vacinas atualizadas antes das viagens de fim de ano e férias",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Repórter Maceió",
-      "url": "https://reportermaceio.com.br/maceio-secretaria-de-saude-de-maceio-alerta-para-a-importancia-de-vacinas-atualizadas-antes-das-viagens-de-fim-de-ano-e-ferias/",
-      "link_kind": "article",
-      "published_at": "2026-12-21T23:26:47+00:00",
-      "collected_at": "2026-12-22T03:22:29.613473+00:00",
-      "regions": [
-        "Global"
-      ],
-      "category": "Comércio exterior",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
-      "id": "6286f9b9168052b9b4",
-      "title_original": "Senado aprova criação de 48 cargos de desembargador federal",
-      "title_pt": "Senado aprova criação de 48 cargos de desembargador federal",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Valor Econômico",
-      "url": "https://valor.globo.com/politica/noticia/2026/12/21/senado-aprova-criao-de-48-cargos-de-desembargador-federal.ghtml",
-      "link_kind": "article",
-      "published_at": "2026-12-21T23:24:45+00:00",
-      "collected_at": "2026-12-22T03:22:29.613473+00:00",
-      "regions": [
-        "Global"
-      ],
-      "category": "Logística",
-      "commodities": [],
       "impact": "Baixo",
       "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
       "context_confirmed": null,

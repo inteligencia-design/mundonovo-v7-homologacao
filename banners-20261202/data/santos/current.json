@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T14:29:48.613909-03:00",
+  "updated_at": "2026-12-24T17:51:36.452193-03:00",
   "rows": [
     {
       "ship": "HOEGH GIANT",
@@ -504,8 +504,8 @@
         }
       ],
       "imo": "9697222",
-      "duv": "459792026",
-      "voyage": "4518-8 2026",
+      "duv": "561132026",
+      "voyage": "5670-8 2026",
       "agency": "CONE SUL AGENCIA DE NAVEGAÇÃO S/C LTDA.",
       "eta": "2026-12-23",
       "arrival": "",
@@ -532,8 +532,8 @@
         }
       ],
       "imo": "9697222",
-      "duv": "561132026",
-      "voyage": "5670-8 2026",
+      "duv": "459792026",
+      "voyage": "4518-8 2026",
       "agency": "CONE SUL AGENCIA DE NAVEGAÇÃO S/C LTDA.",
       "eta": "2026-12-23",
       "arrival": "",
@@ -1384,9 +1384,9 @@
   "minimum_methanol_tonnes": null,
   "last_schedule_date": "2026-12-28",
   "source_counts": {
-    "esperados": 421,
-    "fundeados": 86,
+    "esperados": 414,
+    "fundeados": 79,
     "programados": 149,
-    "atracados": 48
+    "atracados": 53
   }
 }

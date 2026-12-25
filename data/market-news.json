@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-25T01:58:41.691708+00:00",
+  "updated_at_utc": "2026-12-25T09:01:28.156341+00:00",
   "feed": "Editores e fontes oficiais com links diretos; descoberta via Google News RSS",
   "collection_metrics": {
-    "fetch_wall_seconds": 3.25,
-    "request_seconds_total": 13.48,
+    "fetch_wall_seconds": 4.21,
+    "request_seconds_total": 17.39,
     "official_items": {
       "Banco Central do Brasil": 0,
       "Federal Reserve": 0,
@@ -11,8 +11,64 @@
     }
   },
   "limitations": "Manchetes traduzidas automaticamente quando disponível; original preservado; resumo e análise não gerados sem acesso ao texto. Classificação heurística, não avaliação factual do impacto.",
-  "errors": [],
+  "errors": [
+    "Mercado Financeiro Global: HTTPError",
+    "Aviação: HTTPError",
+    "Biodiesel: HTTPError",
+    "Biodiesel: HTTPError",
+    "Comércio exterior: HTTPError",
+    "Comércio exterior: HTTPError",
+    "Comércio exterior: HTTPError"
+  ],
   "news": [
+    {
+      "id": "2edd0bbbdd44596904",
+      "title_original": "Palmeiras vai na contramão de rivais brasileiros e investe pesado em contratações",
+      "title_pt": "Palmeiras vai na contramão de rivais brasileiros e investe pesado em contratações",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/palmeiras-vai-na-contramao-de-rivais-brasileiros-e-investe-pesado-em-contratacoes/",
+      "link_kind": "article",
+      "published_at": "2026-12-25T08:29:54+00:00",
+      "collected_at": "2026-12-25T09:01:28.156341+00:00",
+      "regions": [
+        "Global"
+      ],
+      "category": "Mercado Financeiro Global",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
+    {
+      "id": "65c0146f16a8880596",
+      "title_original": "Cuba critica Trinidad e Tobago após rompimento de relações diplomáticas",
+      "title_pt": "Cuba critica Trinidad e Tobago após rompimento de relações diplomáticas",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/internacional/cuba-critica-trinidad-e-tobago-apos-rompimento-de-relacoes-diplomaticas/",
+      "link_kind": "article",
+      "published_at": "2026-12-25T04:28:27+00:00",
+      "collected_at": "2026-12-25T09:01:28.156341+00:00",
+      "regions": [
+        "Global"
+      ],
+      "category": "Mercado Financeiro Global",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
     {
       "id": "3255d6d9ca045d95e9",
       "title_original": "Governadora do DF sanciona lei que cria de estatal para assumir obrigações do BRB",
@@ -2462,7 +2518,7 @@
       "source": "IBGE",
       "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49166-o-ipca-15-e-de-0-67-em-dezembro.html",
       "published_at": "2026-12-23T12:00:00+00:00",
-      "collected_at": "2026-12-25T01:58:41.691708+00:00",
+      "collected_at": "2026-12-25T09:01:28.156341+00:00",
       "regions": [
         "Brasil"
       ],
@@ -2703,6 +2759,32 @@
       "link_kind": "article"
     },
     {
+      "id": "c5a540a21a967f734f",
+      "title_original": "STF só retoma em fevereiro debate sobre reforma tributária - Valor Econômico",
+      "title_pt": "STF só retoma em fevereiro debate sobre reforma tributária - Valor Econômico",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "Valor Econômico",
+      "url": "https://valor.globo.com/brasil/noticia/2026/12/23/stf-so-retoma-em-fevereiro-debate-sobre-reforma-tributaria.ghtml",
+      "published_at": "2026-12-23T08:00:00+00:00",
+      "collected_at": "2026-12-23T09:59:52.870467+00:00",
+      "regions": [
+        "Brasil"
+      ],
+      "category": "Economia Brasileira",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link direto conferido na fonte. Texto integral não verificado pelo portal.",
+      "language": "pt",
+      "source_type": "Google News RSS (agregador)",
+      "discovery_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUkdNdGxvempYc0VuVHRvc1psYTBiVGxMV0NWZGhIUmw0alpsalVsLTRKWmpCNkdYekJ6UXA0X2diTHplcWJUUFc5SVFGbVh2bmoyY2RkbjQ4TmZESHFMNmJlM2Z4LUhqR2M4TTgwZnUxUllUT3RfWWh4NFh6WXVLSTFpRjFtU2V4NXRxMnQyeUlkaHFLZ0pYRGV1ZzBYelVadWJYZWk3UVRIU21OeXQ4dThKR1TSAcMBQVVfeXFMTzNzdGJlQ3k1N2owUUhaQ0RPYlQ2VzM1Zi1STmRZYm5CNWdOeDlIT3RwQnFwUk9fank5OElaTzJaMFdrZW15RlhKRjBfcmxSN2F4anZPeXRJNzk4WE5MdENRZ0lJRnV3S3ZYOFhZOGZqWEFrSUk5YU45Z1NvVGxTYmQxVXQxeTI3T3l6ZkhHNnZzUk03NnJDVk83OXFCbGZLLXlsbHk0c1lMTk1YYTl0OEhFNTVBbWwtS044UnlIN2l3MEg0?oc=5",
+      "publisher_url": "https://valor.globo.com",
+      "link_kind": "article"
+    },
+    {
       "id": "377b84747805c56b0a",
       "title_original": "Mesmo com economia fraca, Selic deve cair pouco em 2027 - Valor Econômico",
       "title_pt": "Mesmo com economia fraca, Selic deve cair pouco em 2027 - Valor Econômico",
@@ -2775,32 +2857,6 @@
       "verification": "Link publicado diretamente no RSS do veículo.",
       "language": "pt",
       "source_type": "RSS do veículo"
-    },
-    {
-      "id": "c5a540a21a967f734f",
-      "title_original": "STF só retoma em fevereiro debate sobre reforma tributária - Valor Econômico",
-      "title_pt": "STF só retoma em fevereiro debate sobre reforma tributária - Valor Econômico",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Valor Econômico",
-      "url": "https://valor.globo.com/brasil/noticia/2026/12/23/stf-so-retoma-em-fevereiro-debate-sobre-reforma-tributaria.ghtml",
-      "published_at": "2026-12-23T08:00:00+00:00",
-      "collected_at": "2026-12-23T09:59:52.870467+00:00",
-      "regions": [
-        "Brasil"
-      ],
-      "category": "Economia Brasileira",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link direto conferido na fonte. Texto integral não verificado pelo portal.",
-      "language": "pt",
-      "source_type": "Google News RSS (agregador)",
-      "discovery_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUkdNdGxvempYc0VuVHRvc1psYTBiVGxMV0NWZGhIUmw0alpsalVsLTRKWmpCNkdYekJ6UXA0X2diTHplcWJUUFc5SVFGbVh2bmoyY2RkbjQ4TmZESHFMNmJlM2Z4LUhqR2M4TTgwZnUxUllUT3RfWWh4NFh6WXVLSTFpRjFtU2V4NXRxMnQyeUlkaHFLZ0pYRGV1ZzBYelVadWJYZWk3UVRIU21OeXQ4dThKR1TSAcMBQVVfeXFMTzNzdGJlQ3k1N2owUUhaQ0RPYlQ2VzM1Zi1STmRZYm5CNWdOeDlIT3RwQnFwUk9fank5OElaTzJaMFdrZW15RlhKRjBfcmxSN2F4anZPeXRJNzk4WE5MdENRZ0lJRnV3S3ZYOFhZOGZqWEFrSUk5YU45Z1NvVGxTYmQxVXQxeTI3T3l6ZkhHNnZzUk03NnJDVk83OXFCbGZLLXlsbHk0c1lMTk1YYTl0OEhFNTVBbWwtS044UnlIN2l3MEg0?oc=5",
-      "publisher_url": "https://valor.globo.com",
-      "link_kind": "article"
     },
     {
       "id": "7eefa244251d005378",
@@ -4783,56 +4839,6 @@
       "verification": "Link publicado diretamente no RSS do veículo.",
       "language": "pt",
       "source_type": "RSS do veículo"
-    },
-    {
-      "id": "2bedbdbc46b5529512",
-      "title_original": "Bolsas europeias se aproximam da máxima de duas semanas com ganhos generalizados",
-      "title_pt": "Bolsas europeias se aproximam da máxima de duas semanas com ganhos generalizados",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Valor Econômico",
-      "url": "https://valor.globo.com/financas/noticia/2026/12/22/bolsas-europeias-se-aproximam-da-mxima-de-duas-semanas-com-ganhos-generalizados.ghtml",
-      "link_kind": "article",
-      "published_at": "2026-12-22T11:16:41+00:00",
-      "collected_at": "2026-12-22T17:46:07.188012+00:00",
-      "regions": [
-        "Global"
-      ],
-      "category": "Mercado Financeiro Global",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
-      "id": "66d3f6f459936d64d2",
-      "title_original": "Dólar no exterior opera estável antes do PCE nos EUA - Valor Econômico",
-      "title_pt": "Dólar no exterior opera estável antes do PCE nos EUA - Valor Econômico",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Valor Econômico",
-      "url": "https://valor.globo.com/financas/noticia/2026/12/22/dlar-no-exterior-opera-estvel-antes-do-pce-nos-eua.ghtml",
-      "published_at": "2026-12-22T11:15:31+00:00",
-      "collected_at": "2026-12-22T17:46:07.188012+00:00",
-      "regions": [
-        "Brasil"
-      ],
-      "category": "Economia Brasileira",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link direto conferido na fonte. Texto integral não verificado pelo portal.",
-      "language": "pt",
-      "source_type": "Google News RSS (agregador)",
-      "discovery_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQT0RxSEVId2dyVVZsSWtub08xZ1dlblBXZDdPMlktM1J4cDRSa1ZpT1M0Z1R5VmpPbGFaODh6S1daaThrSl9JZFJMR1psV0pIQ3A0TTBBZml4QVl5MTN1ZFVfVXJVMTNXWDVKc0w1a0lEQm94WklFeVJBVXZTeWVDWTBXeHdUMVREN0hFT3lteHhUWllKcENRR2g0YVZxVmZJSHQ0azRtVWRzU0pY0gG7AUFVX3lxTE5FOEdrZ05lcUtmUk5fYUV1dXRsX1pEcHJfWS1pYTlDZmZUT2U4WmtXTmc0WHVXWkNtXzk5MnBTZ01wYlk3Qm1VQmdYWEY4S3h5dExRWVZjOW92RHhJNzluOGl0aElMdFMyUkxCclBFbDU3bVR2Z25nY256VUVkSWNqamxsTXpPSWhTdTFFQXRwRjY0VDZnb0RGdmFBdHhhTXMxR2VYaFJyQ0t4OVE1Nlg2WG1GTUgtbnF1bHM?oc=5",
-      "publisher_url": "https://valor.globo.com",
-      "link_kind": "article"
     },
     {
       "id": "df0a7b1fe41828b037",

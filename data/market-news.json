@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-24T21:47:27.784328+00:00",
+  "updated_at_utc": "2026-12-25T01:58:41.691708+00:00",
   "feed": "Editores e fontes oficiais com links diretos; descoberta via Google News RSS",
   "collection_metrics": {
-    "fetch_wall_seconds": 2.8,
-    "request_seconds_total": 12.56,
+    "fetch_wall_seconds": 3.25,
+    "request_seconds_total": 13.48,
     "official_items": {
       "Banco Central do Brasil": 0,
       "Federal Reserve": 0,
@@ -13,6 +13,102 @@
   "limitations": "Manchetes traduzidas automaticamente quando disponível; original preservado; resumo e análise não gerados sem acesso ao texto. Classificação heurística, não avaliação factual do impacto.",
   "errors": [],
   "news": [
+    {
+      "id": "3255d6d9ca045d95e9",
+      "title_original": "Governadora do DF sanciona lei que cria de estatal para assumir obrigações do BRB",
+      "title_pt": "Governadora do DF sanciona lei que cria de estatal para assumir obrigações do BRB",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "Valor Econômico",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/24/governadora-do-df-sanciona-lei-que-cria-de-estatal-para-assumir-obrigaes-do-brb.ghtml",
+      "link_kind": "article",
+      "published_at": "2026-12-24T23:59:11+00:00",
+      "collected_at": "2026-12-25T01:58:41.691708+00:00",
+      "regions": [
+        "Global"
+      ],
+      "category": "Mercado Financeiro Global",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
+    {
+      "id": "6d83eed92515f76a64",
+      "title_original": "Em pronunciamento de Natal, Lula promete tarifa zero no transporte público e redução do preço dos alimentos",
+      "title_pt": "Em pronunciamento de Natal, Lula promete tarifa zero no transporte público e redução do preço dos alimentos",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "Valor Econômico",
+      "url": "https://valor.globo.com/politica/noticia/2026/12/24/em-pronunciamento-de-natal-lula-promete-tarifa-zero-no-transporte-publico-e-reducao-do-preco-dos-alimentos.ghtml",
+      "link_kind": "article",
+      "published_at": "2026-12-24T23:45:27+00:00",
+      "collected_at": "2026-12-25T01:58:41.691708+00:00",
+      "regions": [
+        "Global"
+      ],
+      "category": "Comércio exterior",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
+    {
+      "id": "b8f1250999f890da70",
+      "title_original": "Calor nível 5 no Rio: Concessionária pede uso consciente de energia e aponta ligações clandestinas como risco à rede",
+      "title_pt": "Calor nível 5 no Rio: Concessionária pede uso consciente de energia e aponta ligações clandestinas como risco à rede",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/calor-nivel-5-no-rio-concessionaria-pede-uso-consciente-de-energia-e-aponta-ligacoes-clandestinas-como-risco-a-rede/",
+      "link_kind": "article",
+      "published_at": "2026-12-24T23:38:07+00:00",
+      "collected_at": "2026-12-25T01:58:41.691708+00:00",
+      "regions": [
+        "Global"
+      ],
+      "category": "Mercado Financeiro Global",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
+    {
+      "id": "eab6769bf8f330b452",
+      "title_original": "Lula promete tarifa zero no transporte público aos fins de semana em 2027",
+      "title_pt": "Lula promete tarifa zero no transporte público aos fins de semana em 2027",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/politica/lula-promete-tarifa-zero-no-transporte-publico-aos-fins-de-semana-em-2027/",
+      "link_kind": "article",
+      "published_at": "2026-12-24T23:37:04+00:00",
+      "collected_at": "2026-12-25T01:58:41.691708+00:00",
+      "regions": [
+        "Global"
+      ],
+      "category": "Comércio exterior",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
     {
       "id": "03a4a7575e586bb961",
       "title_original": "Rússia e Ucrânia trocam acusações de violação do cessar-fogo de Natal",
@@ -356,16 +452,15 @@
       "source_type": "RSS do veículo"
     },
     {
-      "id": "a63c7fb2be7a9c985e",
-      "title_original": "Fiscalização eletrônica muda a gestão do seguro de carga",
-      "title_pt": "Fiscalização eletrônica muda a gestão do seguro de carga",
+      "id": "b4def5f97b6e052f47",
+      "title_original": "Fiscalização eletrônica muda a gestão do seguro de carga - Valor Econômico",
+      "title_pt": "Fiscalização eletrônica muda a gestão do seguro de carga - Valor Econômico",
       "summary_pt": null,
       "summary_original": null,
       "source": "Valor Econômico",
       "url": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/24/fiscalizacao-eletronica-muda-a-gestao-do-seguro-de-carga-1.ghtml",
-      "link_kind": "article",
       "published_at": "2026-12-24T15:26:01+00:00",
-      "collected_at": "2026-12-24T16:52:07.536699+00:00",
+      "collected_at": "2026-12-25T01:58:41.691708+00:00",
       "regions": [
         "Brasil"
       ],
@@ -375,9 +470,12 @@
       "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
       "context_confirmed": null,
       "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
+      "verification": "Link direto conferido na fonte. Texto integral não verificado pelo portal.",
       "language": "pt",
-      "source_type": "RSS do veículo"
+      "source_type": "Google News RSS (agregador)",
+      "discovery_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdzhobDBJVV9TbURKclJHaDFlY0JqMDhjSTNya1F1LWRxOEhDVnVtOXBqS3JNYXVxUGktaHRWbWVpTWFBX2lmZDJ0anl5VFpMc2ViS0JhNGdWa0k0UTlDUDY2aFQxdUw0eks1WkVFY2ZpOEh5TWhQc19NQnpJWWxud2VoRFowcUE5MjdmWHVqZngxbTFtR2hqSHUyUW9icF9lZ29vaGRHY1VDODhRTG1LZ1FIWjMyeVRXM0N5bWstNnBQd9IB0AFBVV95cUxObjVwUkNlV2lzbHhaN2lZcTJwX0tsMjFmdnNtNElLajBXOGZocm1ETFpMZzQwY0xXSzZPc0R4LVJJb2RhUndKNlg1UklqbkUyRVVzMURuOV9yU0hZOWdHUHlINU50em9wc3JESVpNYlFmZWlBQ0EzcUpOcTJWSDM3aGl3V3dNekVpRXYzSkxUSWdxVHp1dlkzcnJfZ0o4SU9wanFWaWllTHZhTDJUQjZOUUFUeGJHN1h2T2RIQjhqVl8yZ3d2Nkd0TDcyZzZySHcx?oc=5",
+      "publisher_url": "https://valor.globo.com",
+      "link_kind": "article"
     },
     {
       "id": "a1ecd1189166307161",
@@ -774,16 +872,15 @@
       "source_type": "RSS do veículo"
     },
     {
-      "id": "a5c95d5a4a0f685327",
-      "title_original": "IPCA-15 reacende temor do mercado sobre efeito inflacionário do fim da 6x1",
-      "title_pt": "IPCA-15 reacende temor do mercado sobre efeito inflacionário do fim da 6x1",
+      "id": "8c613bf8503a4e723f",
+      "title_original": "IPCA-15 reacende temor do mercado sobre efeito inflacionário do fim da 6x1 - Valor Econômico",
+      "title_pt": "IPCA-15 reacende temor do mercado sobre efeito inflacionário do fim da 6x1 - Valor Econômico",
       "summary_pt": null,
       "summary_original": null,
       "source": "Valor Econômico",
       "url": "https://valor.globo.com/financas/intraday/post/2026/12/ipca-15-reacende-temor-do-mercado-sobre-efeito-inflacionario-do-fim-da-6x1.ghtml",
-      "link_kind": "article",
       "published_at": "2026-12-24T11:01:00+00:00",
-      "collected_at": "2026-12-24T16:52:07.536699+00:00",
+      "collected_at": "2026-12-25T01:58:41.691708+00:00",
       "regions": [
         "Brasil"
       ],
@@ -793,9 +890,12 @@
       "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
       "context_confirmed": null,
       "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
+      "verification": "Link direto conferido na fonte. Texto integral não verificado pelo portal.",
       "language": "pt",
-      "source_type": "RSS do veículo"
+      "source_type": "Google News RSS (agregador)",
+      "discovery_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQks4RGdsNDM0S21aU1c2VFJsUnpkeFNHLWpWcmJOZXhFQW02dFo5UEJpYlVjY0N3VUR4R0Y4aDRXNjY0VUhKS0RPdndlVlVLUVJuN1ktQzhKRDlEV1lFakhLblhVcmx4X0ZlVU1RaUpBT1FMWlFCRW1TQVRrTXpEX1hCWHdoLTJQSGZfZU1lUXFFMXZUZlh1bHNsNWg1ZkRwNlhsdGJMeWF3SEVLMThVX3JGVFVJRTJFZkswbGd5NEgwMEFFYThVZGpRNjdZazFF0gHfAUFVX3lxTE1BTWplbTgyYlB1b28yT1ZCUGZTTDBzLVJFdXVYN0NRVWlKQkpKTGhKS21JMlFKcDN5WHo2dXhkWF9scGFjeXBLNkZDVmNmUlBlUkNkUDZkeFYtbHFsMGhDX1ZKRWRremhNVEZabVl2SnlqZTVmQ3FmQXdrVUVyMUxDLVB4NkxXei1nMTZyamlJLXhHcV9WWkgwY1JBajBDeURZSWZ5bjlYd3pkTnFmQ25DMS1kV1RMZGpVOE92ckZDWVdiS1M4X1RGWXZtek5TS09YUU1kbThMRGJIWnJLSXc?oc=5",
+      "publisher_url": "https://valor.globo.com",
+      "link_kind": "article"
     },
     {
       "id": "7e5e9f55d8beaca23c",
@@ -2362,7 +2462,7 @@
       "source": "IBGE",
       "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49166-o-ipca-15-e-de-0-67-em-dezembro.html",
       "published_at": "2026-12-23T12:00:00+00:00",
-      "collected_at": "2026-12-24T21:47:27.784328+00:00",
+      "collected_at": "2026-12-25T01:58:41.691708+00:00",
       "regions": [
         "Brasil"
       ],
@@ -2577,30 +2677,6 @@
       "source_type": "RSS do veículo"
     },
     {
-      "id": "8d3c51920b18fc7148",
-      "title_original": "China: exportações no lugar de imóveis",
-      "title_pt": "China: exportações no lugar de imóveis",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Valor Econômico",
-      "url": "https://valor.globo.com/opiniao/coluna/china-exportacoes-no-lugar-de-imoveis.ghtml",
-      "link_kind": "article",
-      "published_at": "2026-12-23T08:00:00+00:00",
-      "collected_at": "2026-12-23T09:59:52.870467+00:00",
-      "regions": [
-        "Global"
-      ],
-      "category": "Comércio exterior",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
       "id": "5a059e361447fc5727",
       "title_original": "Por que os juros são tão altos? - Valor Econômico",
       "title_pt": "Por que os juros são tão altos? - Valor Econômico",
@@ -2651,6 +2727,30 @@
       "discovery_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTzVQd01JWkhQQV9LdTAxTFVGNmZJS1l4Rnc3YVRqMjFtZ2Q4dDB4ajJqeVlEY2VEX3BEc2kyb0tYa0NBa0dsdzZwUkxCMzRaZUxvaFFjdU91QVdrR2hRT0pCT2R5cW1GbENFRFpMR2lLX0x6NkVDWlZzQWQ1c2RPVkJ5T3hrMWtWamZyQnR3RTRMdXR4SkotbWJoYWhaVzI4VHRfY2UxQXFmQ0hIMEt6Y0Rn0gHAAUFVX3lxTFBtNjN6Q2VjOVV5bzVzckpkWVFCUTNzRENaRWFhRXBKdkUtUDVGeTVaZWtaSElFWHlaVk9ydDI3bVc2ZzZhTUhJMWNFV2tvOW05MDEtMGRhQTZsUi1wVjRNY1RkVzVwcC1RVWNvQ04zNmZtUkZjNTllckpLMjBMR2xZaVRXSDBqenpPb3RRTDYtQ01KemY4OVppVVUyb0NLV1VudVRCUl9RUmE3NWNRNVJuSnA3YnViYTNjUU1uazVVbg?oc=5",
       "publisher_url": "https://valor.globo.com",
       "link_kind": "article"
+    },
+    {
+      "id": "8d3c51920b18fc7148",
+      "title_original": "China: exportações no lugar de imóveis",
+      "title_pt": "China: exportações no lugar de imóveis",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "Valor Econômico",
+      "url": "https://valor.globo.com/opiniao/coluna/china-exportacoes-no-lugar-de-imoveis.ghtml",
+      "link_kind": "article",
+      "published_at": "2026-12-23T08:00:00+00:00",
+      "collected_at": "2026-12-23T09:59:52.870467+00:00",
+      "regions": [
+        "Global"
+      ],
+      "category": "Comércio exterior",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
     },
     {
       "id": "df156df43135ec9087",
@@ -4733,102 +4833,6 @@
       "discovery_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQT0RxSEVId2dyVVZsSWtub08xZ1dlblBXZDdPMlktM1J4cDRSa1ZpT1M0Z1R5VmpPbGFaODh6S1daaThrSl9JZFJMR1psV0pIQ3A0TTBBZml4QVl5MTN1ZFVfVXJVMTNXWDVKc0w1a0lEQm94WklFeVJBVXZTeWVDWTBXeHdUMVREN0hFT3lteHhUWllKcENRR2g0YVZxVmZJSHQ0azRtVWRzU0pY0gG7AUFVX3lxTE5FOEdrZ05lcUtmUk5fYUV1dXRsX1pEcHJfWS1pYTlDZmZUT2U4WmtXTmc0WHVXWkNtXzk5MnBTZ01wYlk3Qm1VQmdYWEY4S3h5dExRWVZjOW92RHhJNzluOGl0aElMdFMyUkxCclBFbDU3bVR2Z25nY256VUVkSWNqamxsTXpPSWhTdTFFQXRwRjY0VDZnb0RGdmFBdHhhTXMxR2VYaFJyQ0t4OVE1Nlg2WG1GTUgtbnF1bHM?oc=5",
       "publisher_url": "https://valor.globo.com",
       "link_kind": "article"
-    },
-    {
-      "id": "3fc001d7eb24404e0a",
-      "title_original": "Kremlin Rebate Acusações de Envolvimento Russo em Explosão na Sérvia e Denuncia Falsas Alegações da Mídia Ocidental",
-      "title_pt": "Kremlin Rebate Acusações de Envolvimento Russo em Explosão na Sérvia e Denuncia Falsas Alegações da Mídia Ocidental",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Repórter Maceió",
-      "url": "https://reportermaceio.com.br/kremlin-rebate-acusacoes-de-envolvimento-russo-em-explosao-na-servia-e-denuncia-falsas-alegacoes-da-midia-ocidental/",
-      "link_kind": "article",
-      "published_at": "2026-12-22T10:26:19+00:00",
-      "collected_at": "2026-12-22T10:44:03.449251+00:00",
-      "regions": [
-        "Global"
-      ],
-      "category": "Mercado Financeiro Global",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
-      "id": "6202cdd043f5684aa1",
-      "title_original": "Corpo de Bombeiros alerta sobre perigos de afogamento nas praias após tragédia em Maceió; orientações incluem respeito à maré e cuidados ao nadar",
-      "title_pt": "Corpo de Bombeiros alerta sobre perigos de afogamento nas praias após tragédia em Maceió; orientações incluem respeito à maré e cuidados ao nadar",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Repórter Maceió",
-      "url": "https://reportermaceio.com.br/corpo-de-bombeiros-alerta-sobre-perigos-de-afogamento-nas-praias-apos-tragedia-em-maceio-orientacoes-incluem-respeito-a-mare-e-cuidados-ao-nadar/",
-      "link_kind": "article",
-      "published_at": "2026-12-22T10:15:41+00:00",
-      "collected_at": "2026-12-22T10:44:03.449251+00:00",
-      "regions": [
-        "Global"
-      ],
-      "category": "Mercado Financeiro Global",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
-      "id": "c99472a2c0d1b35a68",
-      "title_original": "‘Guerra dos chips’ entre EUA e China ameaça azedar o Natal de Wall Street",
-      "title_pt": "‘Guerra dos chips’ entre EUA e China ameaça azedar o Natal de Wall Street",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Valor Econômico",
-      "url": "https://valor.globo.com/financas/intraday/post/2026/12/guerra-dos-chips-entre-eua-e-china-ameaca-azedar-o-natal-de-wall-street.ghtml",
-      "link_kind": "article",
-      "published_at": "2026-12-22T10:04:00+00:00",
-      "collected_at": "2026-12-22T10:44:03.449251+00:00",
-      "regions": [
-        "Global"
-      ],
-      "category": "Mercado Financeiro Global",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
-      "id": "3d27155dcb997c9574",
-      "title_original": "Governo propõe ampliar participação no leilão do megaterminal de contêineres no Porto de Santos",
-      "title_pt": "Governo propõe ampliar participação no leilão do megaterminal de contêineres no Porto de Santos",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/infra/governo-propoe-ampliar-participacao-no-leilao-do-megaterminal-de-conteineres-no-porto-de-santos/",
-      "link_kind": "article",
-      "published_at": "2026-12-22T10:00:21+00:00",
-      "collected_at": "2026-12-22T10:44:03.449251+00:00",
-      "regions": [
-        "Global"
-      ],
-      "category": "Logística",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
     },
     {
       "id": "df0a7b1fe41828b037",

@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-26T14:57:36.775698+00:00",
+  "updated_at_utc": "2026-12-26T19:27:04.648923+00:00",
   "feed": "Editores e fontes oficiais com links diretos; descoberta via Google News RSS",
   "collection_metrics": {
-    "fetch_wall_seconds": 3.35,
-    "request_seconds_total": 12.88,
+    "fetch_wall_seconds": 3.41,
+    "request_seconds_total": 14.03,
     "official_items": {
       "Banco Central do Brasil": 0,
       "Federal Reserve": 0,
@@ -13,6 +13,78 @@
   "limitations": "Manchetes traduzidas automaticamente quando disponível; original preservado; resumo e análise não gerados sem acesso ao texto. Classificação heurística, não avaliação factual do impacto.",
   "errors": [],
   "news": [
+    {
+      "id": "e4b34d056693537cf9",
+      "title_original": "Lula lamenta incêndio em lar de idosos de SC e promete fiscalização",
+      "title_pt": "Lula lamenta incêndio em lar de idosos de SC e promete fiscalização",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/lula-lamenta-incendio-em-lar-de-idosos-de-sc-e-promete-fiscalizacao",
+      "link_kind": "article",
+      "published_at": "2026-12-26T15:44:00+00:00",
+      "collected_at": "2026-12-26T19:27:04.648923+00:00",
+      "regions": [
+        "Brasil"
+      ],
+      "category": "Economia Brasileira",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
+    {
+      "id": "3203b00c1ba8f6c978",
+      "title_original": "Casa de idosos em Porto Belo estava com alvará regular, diz prefeitura",
+      "title_pt": "Casa de idosos em Porto Belo estava com alvará regular, diz prefeitura",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/casa-de-idosos-em-porto-belo-estava-com-alvara-regular-diz-prefeitura",
+      "link_kind": "article",
+      "published_at": "2026-12-26T14:31:00+00:00",
+      "collected_at": "2026-12-26T19:27:04.648923+00:00",
+      "regions": [
+        "Global"
+      ],
+      "category": "Logística",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
+    {
+      "id": "f195592bfe74eaebe3",
+      "title_original": "Vizinho de casa de repouso salvou cinco idosos em Porto Belo",
+      "title_pt": "Vizinho de casa de repouso salvou cinco idosos em Porto Belo",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/vizinho-de-casa-de-repouso-conta-que-salvou-5-idosos-em-porto-belo",
+      "link_kind": "article",
+      "published_at": "2026-12-26T14:24:00+00:00",
+      "collected_at": "2026-12-26T19:27:04.648923+00:00",
+      "regions": [
+        "Global"
+      ],
+      "category": "Logística",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
     {
       "id": "0c14fd09110f3c812e",
       "title_original": "Marcas antecipam planejamento para o carnaval 2027, com a novidade de ações regionalizadas",
@@ -888,28 +960,30 @@
       "source_type": "RSS do veículo"
     },
     {
-      "id": "0cc83d8c0e8db46c39",
-      "title_original": "Ouro fecha em alta com dólar fraco, mas acumula queda na semana",
-      "title_pt": "Ouro fecha em alta com dólar fraco, mas acumula queda na semana",
+      "id": "f9d4df7179d3be8a85",
+      "title_original": "Ouro fecha em alta com dólar fraco, mas acumula queda na semana - Valor Econômico",
+      "title_pt": "Ouro fecha em alta com dólar fraco, mas acumula queda na semana - Valor Econômico",
       "summary_pt": null,
       "summary_original": null,
       "source": "Valor Econômico",
       "url": "https://valor.globo.com/financas/noticia/2026/12/24/ouro-fecha-em-alta-com-dolar-fraco-mas-acumula-queda-na-semana.ghtml",
-      "link_kind": "article",
       "published_at": "2026-12-24T18:14:05+00:00",
-      "collected_at": "2026-12-24T21:47:27.784328+00:00",
+      "collected_at": "2026-12-26T19:27:04.648923+00:00",
       "regions": [
-        "Global"
+        "Brasil"
       ],
-      "category": "Câmbio",
+      "category": "Economia Brasileira",
       "commodities": [],
       "impact": "Baixo",
       "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
       "context_confirmed": null,
       "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
+      "verification": "Link direto conferido na fonte. Texto integral não verificado pelo portal.",
       "language": "pt",
-      "source_type": "RSS do veículo"
+      "source_type": "Google News RSS (agregador)",
+      "discovery_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPc202Y0Z5QTBFd2RLWEJ6a2Y3T1JVeUZzMTZNWmhuYTFrOElLQWJlS29idFI0eVU4WE1EOTNXbEd1MlJQNzRnczRtMXpPWkZYU2lmU3dvS25IWm05dDhYTlg3eHhyVURMRGN2bUpGTnNpTzdNT2xKemZXQ24xaHZFbkJmUWp4Q2R3bThlcVJWTjZncVBGam5xN3dnM19jTlB3U0otcTlaV1lyVjVYM1RmT2g1cm5PSzRJTUtTR9IBywFBVV95cUxPTzVPSEloLUYtX1BzZXlQRlpYb1Bja0dXa3JBZ2hNZUtpUkdiNndzN1hsVUZRQ2ZxNGpqZ2IyaGppSkVzTmtXYmQ1dVFQbWctdGRfNEYzdnR5cUlKTmVhcDFTSDZ6elk2NkhIS09EZmJMVm42Y0U1MDhHQkdFUnhQSnZlZUlMN1Y4MF9UV3Z2N3hZMkRyQS1XNU4zVU9nR05wWnliNWhEajZoOU4tNzUyRFUyVGQxRm9zWEZGMUlNb0txNDhMVTdEYjFKQQ?oc=5",
+      "publisher_url": "https://valor.globo.com",
+      "link_kind": "article"
     },
     {
       "id": "65a0c5af2c3c0d318f",
@@ -3020,7 +3094,7 @@
       "source": "IBGE",
       "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49166-o-ipca-15-e-de-0-67-em-dezembro.html",
       "published_at": "2026-12-23T12:00:00+00:00",
-      "collected_at": "2026-12-26T14:57:36.775698+00:00",
+      "collected_at": "2026-12-26T19:27:04.648923+00:00",
       "regions": [
         "Brasil"
       ],
@@ -3159,32 +3233,6 @@
       "source_type": "RSS do veículo"
     },
     {
-      "id": "fdc7fded8f68b5bf8a",
-      "title_original": "Trabuco avança na escolha de equipe da Fazenda - Valor Econômico",
-      "title_pt": "Trabuco avança na escolha de equipe da Fazenda - Valor Econômico",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Valor Econômico",
-      "url": "https://valor.globo.com/brasil/noticia/2026/12/23/trabuco-avanca-na-escolha-de-equipe-da-fazenda.ghtml",
-      "published_at": "2026-12-23T08:00:01+00:00",
-      "collected_at": "2026-12-23T09:59:52.870467+00:00",
-      "regions": [
-        "Brasil"
-      ],
-      "category": "Economia Brasileira",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link direto conferido na fonte. Texto integral não verificado pelo portal.",
-      "language": "pt",
-      "source_type": "Google News RSS (agregador)",
-      "discovery_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObTJ0V0tMd19uYk1lUm5WV182TFlFZG42RVF5VXV2dXNvQXBnSTV5djhMOTNfeGVZZHU4QkJXOEhKazR5U1RCTDZwVnViV1gyQWV2RzFPQkhkVThZLXdmN3ZNelBRZ0czeVdRcjRUc3lIRS1uSzhLOVFpc2xTd0tXaDlHWm5zbUgyX2QxV2VGMF9td2hOT3NQOHVUUkxYemw3cmlLS9IBswFBVV95cUxQc0tFc2hETG0xZnNnb09ic3QwZ1dVZW0wSlMwNVVjR0dEdWE4MEEzNzJqbzVyekRxTEtQYmpKY1h6NVdOY2dZRExFam04clVNQUlYWkZLRG9RM25jelBlYVVieGh6UUR0V2QtWTA4Qm05bEpzSnlOVkszM1BfZW9pVEc1U0lNOUlZeHhsWnRpbGNrMUVUdV9tTzVkSnFaQjY5UmJ6QWpUUjlQYW12QjlzNERnZw?oc=5",
-      "publisher_url": "https://valor.globo.com",
-      "link_kind": "article"
-    },
-    {
       "id": "4f9869d46d00905dd4",
       "title_original": "Fazenda precisa voltar a defender o Orçamento - Valor Econômico",
       "title_pt": "Fazenda precisa voltar a defender o Orçamento - Valor Econômico",
@@ -3207,6 +3255,32 @@
       "language": "pt",
       "source_type": "Google News RSS (agregador)",
       "discovery_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbmloMXQ4OFFSM1BkbVdQQkxBYzlOOUVhVndnNjdhU0ZuQ3lRT0dKZFFUYjZHcXhsaTZ3elVxTE0yT3Jmcmw5Z1VoVjJsSlcyU3FnN3ItcElaQlZLbUpMTmhpUXBNVnVUeHZvT2J3VUg2YkkzQ00xeVgxcWNtQThUdml5Tk1keDQtUnExMGtiVC0zUHpP0gGjAUFVX3lxTE5GOGhLUVNDRjVnNEMxcEVjX0w1cFJXZlFPME5Kak51RElVeXlfZEw5SjlrMTY1UHM2aEgzaFEwdC1iRkJSb1A5Vl9hYVhEQnN0dTNXTWZ2WHJ2aEVxMmJJeE9CRUEybjMtMWVPeTU4VWFSZ0NuOFNWWlgxczFzTVduZDU1QzBCT2dBQ2l3WkJ5TmVpN3RwdzFqT3NtaHlLdFZaN2s?oc=5",
+      "publisher_url": "https://valor.globo.com",
+      "link_kind": "article"
+    },
+    {
+      "id": "fdc7fded8f68b5bf8a",
+      "title_original": "Trabuco avança na escolha de equipe da Fazenda - Valor Econômico",
+      "title_pt": "Trabuco avança na escolha de equipe da Fazenda - Valor Econômico",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "Valor Econômico",
+      "url": "https://valor.globo.com/brasil/noticia/2026/12/23/trabuco-avanca-na-escolha-de-equipe-da-fazenda.ghtml",
+      "published_at": "2026-12-23T08:00:01+00:00",
+      "collected_at": "2026-12-23T09:59:52.870467+00:00",
+      "regions": [
+        "Brasil"
+      ],
+      "category": "Economia Brasileira",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link direto conferido na fonte. Texto integral não verificado pelo portal.",
+      "language": "pt",
+      "source_type": "Google News RSS (agregador)",
+      "discovery_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObTJ0V0tMd19uYk1lUm5WV182TFlFZG42RVF5VXV2dXNvQXBnSTV5djhMOTNfeGVZZHU4QkJXOEhKazR5U1RCTDZwVnViV1gyQWV2RzFPQkhkVThZLXdmN3ZNelBRZ0czeVdRcjRUc3lIRS1uSzhLOVFpc2xTd0tXaDlHWm5zbUgyX2QxV2VGMF9td2hOT3NQOHVUUkxYemw3cmlLS9IBswFBVV95cUxQc0tFc2hETG0xZnNnb09ic3QwZ1dVZW0wSlMwNVVjR0dEdWE4MEEzNzJqbzVyekRxTEtQYmpKY1h6NVdOY2dZRExFam04clVNQUlYWkZLRG9RM25jelBlYVVieGh6UUR0V2QtWTA4Qm05bEpzSnlOVkszM1BfZW9pVEc1U0lNOUlZeHhsWnRpbGNrMUVUdV9tTzVkSnFaQjY5UmJ6QWpUUjlQYW12QjlzNERnZw?oc=5",
       "publisher_url": "https://valor.globo.com",
       "link_kind": "article"
     },
@@ -4727,78 +4801,6 @@
         "Brasil"
       ],
       "category": "Economia Brasileira",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
-      "id": "7e1e5ed524da58ecfd",
-      "title_original": "Deputado André Janones encerra ligação com Igreja Batista da Lagoinha em meio a investigações sobre escândalo financeiro envolvendo o Banco Master e vínculos suspeitos.",
-      "title_pt": "Deputado André Janones encerra ligação com Igreja Batista da Lagoinha em meio a investigações sobre escândalo financeiro envolvendo o Banco Master e vínculos suspeitos.",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Repórter Maceió",
-      "url": "https://reportermaceio.com.br/deputado-andre-janones-encerra-ligacao-com-igreja-batista-da-lagoinha-em-meio-a-investigacoes-sobre-escandalo-financeiro-envolvendo-o-banco-master-e-vinculos-suspeitos/",
-      "link_kind": "article",
-      "published_at": "2026-12-22T16:22:59+00:00",
-      "collected_at": "2026-12-22T17:46:07.188012+00:00",
-      "regions": [
-        "Global"
-      ],
-      "category": "Mercado Financeiro Global",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
-      "id": "554e0e280001943762",
-      "title_original": "De drones barulhentos a clones humanos: seis inovações que decepcionaram em 2026",
-      "title_pt": "De drones barulhentos a clones humanos: seis inovações que decepcionaram em 2026",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Valor Econômico",
-      "url": "https://valor.globo.com/inovacao/noticia/2026/12/22/de-drones-barulhentos-a-clones-humanos-seis-inovacoes-que-decepcionaram-em-2026.ghtml",
-      "link_kind": "article",
-      "published_at": "2026-12-22T15:30:31+00:00",
-      "collected_at": "2026-12-22T17:46:07.188012+00:00",
-      "regions": [
-        "Global"
-      ],
-      "category": "Mercado Financeiro Global",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
-      "id": "eae68cb7fdc7f62671",
-      "title_original": "Após revogação de vistos, China alerta EUA para não interferirem mais em suas relações na América Latina",
-      "title_pt": "Após revogação de vistos, China alerta EUA para não interferirem mais em suas relações na América Latina",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/internacional/apos-revogacao-de-vistos-china-alerta-eua-para-nao-interferirem-mais-em-suas-relacoes-na-america-latina/",
-      "link_kind": "article",
-      "published_at": "2026-12-22T15:21:04+00:00",
-      "collected_at": "2026-12-22T17:46:07.188012+00:00",
-      "regions": [
-        "Global"
-      ],
-      "category": "Mercado Financeiro Global",
       "commodities": [],
       "impact": "Baixo",
       "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",

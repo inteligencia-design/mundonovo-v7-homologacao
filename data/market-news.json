@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-25T21:43:54.700673+00:00",
+  "updated_at_utc": "2026-12-26T01:54:01.011074+00:00",
   "feed": "Editores e fontes oficiais com links diretos; descoberta via Google News RSS",
   "collection_metrics": {
-    "fetch_wall_seconds": 2.41,
-    "request_seconds_total": 12.21,
+    "fetch_wall_seconds": 3.47,
+    "request_seconds_total": 13.87,
     "official_items": {
       "Banco Central do Brasil": 0,
       "Federal Reserve": 0,
@@ -13,6 +13,78 @@
   "limitations": "Manchetes traduzidas automaticamente quando disponível; original preservado; resumo e análise não gerados sem acesso ao texto. Classificação heurística, não avaliação factual do impacto.",
   "errors": [],
   "news": [
+    {
+      "id": "566e57b76b68fd8e72",
+      "title_original": "Incêndio em casa de repouso deixa 13 mortos em Porto Belo, Santa Catarina",
+      "title_pt": "Incêndio em casa de repouso deixa 13 mortos em Porto Belo, Santa Catarina",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/nacional/sul/sc/incendio-em-casa-de-repouso-deixa-13-mortos-em-porto-belo-santa-catarina/",
+      "link_kind": "article",
+      "published_at": "2026-12-26T00:43:09+00:00",
+      "collected_at": "2026-12-26T01:54:01.011074+00:00",
+      "regions": [
+        "Global"
+      ],
+      "category": "Logística",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
+    {
+      "id": "8c7630cc47c31b1cef",
+      "title_original": "Brasil enviará ao Paraguai ajuda humanitária especializada em resposta a inundações",
+      "title_pt": "Brasil enviará ao Paraguai ajuda humanitária especializada em resposta a inundações",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/internacional/brasil-enviara-ao-paraguai-ajuda-humanitaria-especializada-em-resposta-a-inundacoes/",
+      "link_kind": "article",
+      "published_at": "2026-12-25T23:46:21+00:00",
+      "collected_at": "2026-12-26T01:54:01.011074+00:00",
+      "regions": [
+        "Global"
+      ],
+      "category": "Mercado Financeiro Global",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
+    {
+      "id": "2fa622fcc443ecc0c0",
+      "title_original": "Governo brasileiro fecha compra de armas de Israel após Netanyahu deixar o cargo de premiê",
+      "title_pt": "Governo brasileiro fecha compra de armas de Israel após Netanyahu deixar o cargo de premiê",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "Valor Econômico",
+      "url": "https://valor.globo.com/brasil/noticia/2026/12/25/governo-brasileiro-fecha-compra-de-armas-de-israel-aps-netanyahu-deixar-o-cargo-de-premi.ghtml",
+      "link_kind": "article",
+      "published_at": "2026-12-25T22:32:23+00:00",
+      "collected_at": "2026-12-26T01:54:01.011074+00:00",
+      "regions": [
+        "Global"
+      ],
+      "category": "Logística",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
     {
       "id": "f4af53dcd01104d108",
       "title_original": "Mato Grosso do Sul registra inundações em pelo menos 63 de seus 79 municípios",
@@ -2800,7 +2872,7 @@
       "source": "IBGE",
       "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49166-o-ipca-15-e-de-0-67-em-dezembro.html",
       "published_at": "2026-12-23T12:00:00+00:00",
-      "collected_at": "2026-12-25T21:43:54.700673+00:00",
+      "collected_at": "2026-12-26T01:54:01.011074+00:00",
       "regions": [
         "Brasil"
       ],
@@ -4725,78 +4797,6 @@
         "Global"
       ],
       "category": "Mercado Financeiro Global",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
-      "id": "e575c434fc1b920c0e",
-      "title_original": "Dólar sobe frente ao real em dia de alta nas economias emergentes e reações à reforma tributária no Brasil.",
-      "title_pt": "Dólar sobe frente ao real em dia de alta nas economias emergentes e reações à reforma tributária no Brasil.",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Repórter Maceió",
-      "url": "https://reportermaceio.com.br/dolar-sobe-frente-ao-real-em-dia-de-alta-nas-economias-emergentes-e-reacoes-a-reforma-tributaria-no-brasil/",
-      "link_kind": "article",
-      "published_at": "2026-12-22T14:03:51+00:00",
-      "collected_at": "2026-12-22T17:46:07.188012+00:00",
-      "regions": [
-        "Global"
-      ],
-      "category": "Câmbio",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
-      "id": "8cacf0bdf2f09b8c03",
-      "title_original": "Reforma tributária e infraestrutura: a falta de planejamento pode comprometer a competitividade das empresas",
-      "title_pt": "Reforma tributária e infraestrutura: a falta de planejamento pode comprometer a competitividade das empresas",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/infra/reforma-tributaria-e-infraestrutura-a-falta-de-planejamento-pode-comprometer-a-competitividade-das-empresas/",
-      "link_kind": "article",
-      "published_at": "2026-12-22T14:01:11+00:00",
-      "collected_at": "2026-12-22T17:46:07.188012+00:00",
-      "regions": [
-        "Brasil"
-      ],
-      "category": "Economia Brasileira",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
-      "id": "eb559858a84f745ab3",
-      "title_original": "Governador de São Paulo, Tarcísio de Freitas, se afasta por férias nos EUA; vice Felício Ramuth assume o cargo até 3 de janeiro de 2027.",
-      "title_pt": "Governador de São Paulo, Tarcísio de Freitas, se afasta por férias nos EUA; vice Felício Ramuth assume o cargo até 3 de janeiro de 2027.",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Repórter Maceió",
-      "url": "https://reportermaceio.com.br/governador-de-sao-paulo-tarcisio-de-freitas-se-afasta-por-ferias-nos-eua-vice-felicio-ramuth-assume-o-cargo-ate-3-de-janeiro-de-2027/",
-      "link_kind": "article",
-      "published_at": "2026-12-22T13:52:27+00:00",
-      "collected_at": "2026-12-22T17:46:07.188012+00:00",
-      "regions": [
-        "Global"
-      ],
-      "category": "Logística",
       "commodities": [],
       "impact": "Baixo",
       "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",

@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-26T01:54:01.011074+00:00",
+  "updated_at_utc": "2026-12-26T08:11:41.629792+00:00",
   "feed": "Editores e fontes oficiais com links diretos; descoberta via Google News RSS",
   "collection_metrics": {
-    "fetch_wall_seconds": 3.47,
-    "request_seconds_total": 13.87,
+    "fetch_wall_seconds": 2.84,
+    "request_seconds_total": 12.26,
     "official_items": {
       "Banco Central do Brasil": 0,
       "Federal Reserve": 0,
@@ -13,6 +13,30 @@
   "limitations": "Manchetes traduzidas automaticamente quando disponível; original preservado; resumo e análise não gerados sem acesso ao texto. Classificação heurística, não avaliação factual do impacto.",
   "errors": [],
   "news": [
+    {
+      "id": "59a5a80d4e396d83f6",
+      "title_original": "Promessa de Lula, tarifa zero está travada no Congresso há cinco anos",
+      "title_pt": "Promessa de Lula, tarifa zero está travada no Congresso há cinco anos",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/politica/promessa-de-lula-tarifa-zero-esta-travada-no-congresso-ha-cinco-anos/",
+      "link_kind": "article",
+      "published_at": "2026-12-26T06:00:00+00:00",
+      "collected_at": "2026-12-26T08:11:41.629792+00:00",
+      "regions": [
+        "Global"
+      ],
+      "category": "Comércio exterior",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
     {
       "id": "566e57b76b68fd8e72",
       "title_original": "Incêndio em casa de repouso deixa 13 mortos em Porto Belo, Santa Catarina",
@@ -2872,7 +2896,7 @@
       "source": "IBGE",
       "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49166-o-ipca-15-e-de-0-67-em-dezembro.html",
       "published_at": "2026-12-23T12:00:00+00:00",
-      "collected_at": "2026-12-26T01:54:01.011074+00:00",
+      "collected_at": "2026-12-26T08:11:41.629792+00:00",
       "regions": [
         "Brasil"
       ],
@@ -4768,30 +4792,6 @@
       "url": "https://valor.globo.com/mundo/noticia/2026/12/22/analise-minerais-criticos-ainda-sao-principal-trunfo-da-china-nas-negociacoes-com-trump.ghtml",
       "link_kind": "article",
       "published_at": "2026-12-22T14:45:01+00:00",
-      "collected_at": "2026-12-22T17:46:07.188012+00:00",
-      "regions": [
-        "Global"
-      ],
-      "category": "Mercado Financeiro Global",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
-      "id": "cbf38fe068978115d8",
-      "title_original": "Estrangeiros aportam R$ 2,5 bilhões em ações na B3 na primeira entrada de recursos de dezembro",
-      "title_pt": "Estrangeiros aportam R$ 2,5 bilhões em ações na B3 na primeira entrada de recursos de dezembro",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Valor Econômico",
-      "url": "https://valor.globo.com/financas/noticia/2026/12/22/estrangeiros-aportam-r-25-bilhes-em-aes-na-b3-na-primeira-entrada-de-recursos-de-dezembro.ghtml",
-      "link_kind": "article",
-      "published_at": "2026-12-22T14:43:17+00:00",
       "collected_at": "2026-12-22T17:46:07.188012+00:00",
       "regions": [
         "Global"

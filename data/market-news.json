@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-26T08:11:41.629792+00:00",
+  "updated_at_utc": "2026-12-26T14:57:36.775698+00:00",
   "feed": "Editores e fontes oficiais com links diretos; descoberta via Google News RSS",
   "collection_metrics": {
-    "fetch_wall_seconds": 2.84,
-    "request_seconds_total": 12.26,
+    "fetch_wall_seconds": 3.35,
+    "request_seconds_total": 12.88,
     "official_items": {
       "Banco Central do Brasil": 0,
       "Federal Reserve": 0,
@@ -13,6 +13,130 @@
   "limitations": "Manchetes traduzidas automaticamente quando disponível; original preservado; resumo e análise não gerados sem acesso ao texto. Classificação heurística, não avaliação factual do impacto.",
   "errors": [],
   "news": [
+    {
+      "id": "0c14fd09110f3c812e",
+      "title_original": "Marcas antecipam planejamento para o carnaval 2027, com a novidade de ações regionalizadas",
+      "title_pt": "Marcas antecipam planejamento para o carnaval 2027, com a novidade de ações regionalizadas",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "Valor Econômico",
+      "url": "https://valor.globo.com/empresas/marketing/noticia/2026/12/26/carnaval-2027-exige-planejamento-antecipado-e-acoes-regionais-das-marcas.ghtml",
+      "link_kind": "article",
+      "published_at": "2026-12-26T14:17:59+00:00",
+      "collected_at": "2026-12-26T14:57:36.775698+00:00",
+      "regions": [
+        "Global"
+      ],
+      "category": "Mercado Financeiro Global",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
+    {
+      "id": "182a5b55c3c0aef0fb",
+      "title_original": "Incêndio em lar de idosos deixa 14 mortos em Porto Belo (SC)",
+      "title_pt": "Incêndio em lar de idosos deixa 14 mortos em Porto Belo (SC)",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-lar-de-idosos-deixa-14-mortos-em-porto-belo-sc",
+      "link_kind": "article",
+      "published_at": "2026-12-26T13:25:00+00:00",
+      "collected_at": "2026-12-26T14:57:36.775698+00:00",
+      "regions": [
+        "Global"
+      ],
+      "category": "Logística",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
+    {
+      "id": "be3852cee88c4756a8",
+      "title_original": "Morgan Stanley aposta no real em 2027, mas alerta para fragilidade fiscal - Valor Econômico",
+      "title_pt": "Morgan Stanley aposta no real em 2027, mas alerta para fragilidade fiscal - Valor Econômico",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "Valor Econômico",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/26/morgan-stanley-aposta-no-real-em-2027-mas-alerta-para-fragilidade-fiscal.ghtml",
+      "published_at": "2026-12-26T13:03:01+00:00",
+      "collected_at": "2026-12-26T14:57:36.775698+00:00",
+      "regions": [
+        "Brasil"
+      ],
+      "category": "Economia Brasileira",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link direto conferido na fonte. Texto integral não verificado pelo portal.",
+      "language": "pt",
+      "source_type": "Google News RSS (agregador)",
+      "discovery_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVE1JYjJUX3JhckNqbXlPQ0M4ZHViUXNER1RkY2k5aXY4VEhvczVMYUJCT19LeFVwOWR4V3dKUl9fZzdSV2ZxdW53T3RSMzQtbnJXZlRMZDJ5ZlpOV1Q0WGYyZVpEM0hZc3lXc0NPbTRmZnhRNEJCY0JpelVmemNqY0k0TFJHMU1OQTZyVk4yVmJhbnZvc01sVU9GQTM1bXZVZkdnRXFzZDcyTzFxZGE4VTJocXNqWUFNM1RSS1oxZXJ1NHpMeVl4amp30gHYAUFVX3lxTE41VXA2bUlxV2l0Sk9nN01BMTJzdkxzM2lqX2p1RC1fQVNRWXJGUnlPODh1VUtmOTM3dS02T1dNSFhIYlBScUFOaXdJUExNRkFzb0ZuSXpGeDljSG1pd1E2cHV3VDRKX2FIb0hjeU5rTWZ4UExwTDNkWkh3Q2RkMTZnUmliSlNuSERPSnBDMFBhWkFGblZ3VWRudXBlTFpwbzNIQko4LUZNWFZzbHNaaHd5dFlaMWNjdWVaRnZZeUZYUkwxLTFXMHJxaVpabk5iSWRMN0twRnpvaw?oc=5",
+      "publisher_url": "https://valor.globo.com",
+      "link_kind": "article"
+    },
+    {
+      "id": "41ad742626bffb61c3",
+      "title_original": "FT: Preços do petróleo devem cair em 2027 com retomada de exportações do Oriente Médio",
+      "title_pt": "FT: Preços do petróleo devem cair em 2027 com retomada de exportações do Oriente Médio",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "Valor Econômico",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/26/ft-preos-do-petrleo-devem-cair-em-2027-com-retomada-de-exportaes-do-oriente-mdio.ghtml",
+      "link_kind": "article",
+      "published_at": "2026-12-26T11:59:49+00:00",
+      "collected_at": "2026-12-26T14:57:36.775698+00:00",
+      "regions": [
+        "Global"
+      ],
+      "category": "Petróleo",
+      "commodities": [
+        "Petróleo"
+      ],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
+    {
+      "id": "d96a9bd8ef09002212",
+      "title_original": "Preocupação com inflação sobe 8 pontos em um ano e chega a 32% dos brasileiros, diz pesquisa",
+      "title_pt": "Preocupação com inflação sobe 8 pontos em um ano e chega a 32% dos brasileiros, diz pesquisa",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/preocupacao-com-inflacao-sobe-8-pontos-em-um-ano-e-chega-a-32-dos-brasileiros-diz-pesquisa/",
+      "link_kind": "article",
+      "published_at": "2026-12-26T11:55:26+00:00",
+      "collected_at": "2026-12-26T14:57:36.775698+00:00",
+      "regions": [
+        "Brasil"
+      ],
+      "category": "Economia Brasileira",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
     {
       "id": "59a5a80d4e396d83f6",
       "title_original": "Promessa de Lula, tarifa zero está travada no Congresso há cinco anos",
@@ -2896,7 +3020,7 @@
       "source": "IBGE",
       "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49166-o-ipca-15-e-de-0-67-em-dezembro.html",
       "published_at": "2026-12-23T12:00:00+00:00",
-      "collected_at": "2026-12-26T08:11:41.629792+00:00",
+      "collected_at": "2026-12-26T14:57:36.775698+00:00",
       "regions": [
         "Brasil"
       ],
@@ -4670,128 +4794,6 @@
       "url": "https://www.cnnbrasil.com.br/internacional/apos-revogacao-de-vistos-china-alerta-eua-para-nao-interferirem-mais-em-suas-relacoes-na-america-latina/",
       "link_kind": "article",
       "published_at": "2026-12-22T15:21:04+00:00",
-      "collected_at": "2026-12-22T17:46:07.188012+00:00",
-      "regions": [
-        "Global"
-      ],
-      "category": "Mercado Financeiro Global",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
-      "id": "847d1e23c986a3da7f",
-      "title_original": "MP de Alagoas Denuncia 18 Suspeitos por Fraudes de Mais de R$ 1,5 Milhão em Operações com Cartões de Crédito",
-      "title_pt": "MP de Alagoas Denuncia 18 Suspeitos por Fraudes de Mais de R$ 1,5 Milhão em Operações com Cartões de Crédito",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Repórter Maceió",
-      "url": "https://reportermaceio.com.br/mp-de-alagoas-denuncia-18-suspeitos-por-fraudes-de-mais-de-r-15-milhao-em-operacoes-com-cartoes-de-credito/",
-      "link_kind": "article",
-      "published_at": "2026-12-22T15:01:39+00:00",
-      "collected_at": "2026-12-22T17:46:07.188012+00:00",
-      "regions": [
-        "Global"
-      ],
-      "category": "Mercado Financeiro Global",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
-      "id": "12e98f9fa9460a70d5",
-      "title_original": "Digitalização financeira avança no Brasil: 83% das transações bancárias já ocorrem online e 78% são realizadas pelo celular, revela pesquisa da Febraban.",
-      "title_pt": "Digitalização financeira avança no Brasil: 83% das transações bancárias já ocorrem online e 78% são realizadas pelo celular, revela pesquisa da Febraban.",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Repórter Maceió",
-      "url": "https://reportermaceio.com.br/digitalizacao-financeira-avanca-no-brasil-83-das-transacoes-bancarias-ja-ocorrem-online-e-78-sao-realizadas-pelo-celular-revela-pesquisa-da-febraban/",
-      "link_kind": "article",
-      "published_at": "2026-12-22T14:55:20+00:00",
-      "collected_at": "2026-12-22T17:46:07.188012+00:00",
-      "regions": [
-        "Global"
-      ],
-      "category": "Mercado Financeiro Global",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
-      "id": "a624488c3165ff8cd4",
-      "title_original": "Wall Street segue pressionada por tech e petróleo avança com escalada de tensão no Golfo",
-      "title_pt": "Wall Street segue pressionada por tech e petróleo avança com escalada de tensão no Golfo",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Valor Econômico",
-      "url": "https://valor.globo.com/financas/noticia/2026/12/22/bolsas-em-ny-caem-com-peso-de-correcao-em-tecnologia-apos-novas-restricoes-a-exportacoes-de-chips.ghtml",
-      "link_kind": "article",
-      "published_at": "2026-12-22T14:51:36+00:00",
-      "collected_at": "2026-12-22T17:46:07.188012+00:00",
-      "regions": [
-        "Global"
-      ],
-      "category": "Petróleo",
-      "commodities": [
-        "Petróleo"
-      ],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
-      "id": "1f8b0f4d98419e5ae6",
-      "title_original": "Britney Spears defende Justin Timberlake após revelações sobre aborto e critica imprensa por tentar criar rivalidade entre eles",
-      "title_pt": "Britney Spears defende Justin Timberlake após revelações sobre aborto e critica imprensa por tentar criar rivalidade entre eles",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Repórter Maceió",
-      "url": "https://reportermaceio.com.br/britney-spears-defende-justin-timberlake-apos-revelacoes-sobre-aborto-e-critica-imprensa-por-tentar-criar-rivalidade-entre-eles/",
-      "link_kind": "article",
-      "published_at": "2026-12-22T14:50:17+00:00",
-      "collected_at": "2026-12-22T17:46:07.188012+00:00",
-      "regions": [
-        "Global"
-      ],
-      "category": "Mercado Financeiro Global",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
-      "id": "d7c719b56af3259f56",
-      "title_original": "Análise: Minerais críticos ainda são principal trunfo da China nas negociações com Trump",
-      "title_pt": "Análise: Minerais críticos ainda são principal trunfo da China nas negociações com Trump",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Valor Econômico",
-      "url": "https://valor.globo.com/mundo/noticia/2026/12/22/analise-minerais-criticos-ainda-sao-principal-trunfo-da-china-nas-negociacoes-com-trump.ghtml",
-      "link_kind": "article",
-      "published_at": "2026-12-22T14:45:01+00:00",
       "collected_at": "2026-12-22T17:46:07.188012+00:00",
       "regions": [
         "Global"

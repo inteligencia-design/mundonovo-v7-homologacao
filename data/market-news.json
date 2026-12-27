@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-26T23:00:37.861145+00:00",
+  "updated_at_utc": "2026-12-27T02:36:13.249248+00:00",
   "feed": "Editores e fontes oficiais com links diretos; descoberta via Google News RSS",
   "collection_metrics": {
-    "fetch_wall_seconds": 3.62,
-    "request_seconds_total": 13.07,
+    "fetch_wall_seconds": 3.14,
+    "request_seconds_total": 13.44,
     "official_items": {
       "Banco Central do Brasil": 0,
       "Federal Reserve": 0,
@@ -3120,7 +3120,7 @@
       "source": "IBGE",
       "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49166-o-ipca-15-e-de-0-67-em-dezembro.html",
       "published_at": "2026-12-23T12:00:00+00:00",
-      "collected_at": "2026-12-26T23:00:37.861145+00:00",
+      "collected_at": "2026-12-27T02:36:13.249248+00:00",
       "regions": [
         "Brasil"
       ],

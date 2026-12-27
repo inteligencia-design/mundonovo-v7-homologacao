@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-27T02:36:13.249248+00:00",
+  "updated_at_utc": "2026-12-27T09:34:12.760455+00:00",
   "feed": "Editores e fontes oficiais com links diretos; descoberta via Google News RSS",
   "collection_metrics": {
-    "fetch_wall_seconds": 3.14,
-    "request_seconds_total": 13.44,
+    "fetch_wall_seconds": 2.41,
+    "request_seconds_total": 11.41,
     "official_items": {
       "Banco Central do Brasil": 0,
       "Federal Reserve": 0,
@@ -13,6 +13,30 @@
   "limitations": "Manchetes traduzidas automaticamente quando disponível; original preservado; resumo e análise não gerados sem acesso ao texto. Classificação heurística, não avaliação factual do impacto.",
   "errors": [],
   "news": [
+    {
+      "id": "8889cda77ac52dada1",
+      "title_original": "Tarifa zero, marco da IA e supersalários: as prioridades do governo no Congresso em 2027",
+      "title_pt": "Tarifa zero, marco da IA e supersalários: as prioridades do governo no Congresso em 2027",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/politica/tarifa-zero-marco-da-ia-e-supersalarios-as-prioridades-do-governo-no-congresso-em-2027/",
+      "link_kind": "article",
+      "published_at": "2026-12-27T06:25:30+00:00",
+      "collected_at": "2026-12-27T09:34:12.760455+00:00",
+      "regions": [
+        "Global"
+      ],
+      "category": "Comércio exterior",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
     {
       "id": "afdc79aab01d974711",
       "title_original": "Alckmin diz que não há decisão sobre transferir Coaf e que órgão costuma ficar na Fazenda ou no BC - Valor Econômico",
@@ -3120,7 +3144,7 @@
       "source": "IBGE",
       "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49166-o-ipca-15-e-de-0-67-em-dezembro.html",
       "published_at": "2026-12-23T12:00:00+00:00",
-      "collected_at": "2026-12-27T02:36:13.249248+00:00",
+      "collected_at": "2026-12-27T09:34:12.760455+00:00",
       "regions": [
         "Brasil"
       ],
@@ -4779,30 +4803,6 @@
         "Global"
       ],
       "category": "Câmbio",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
-      "id": "3bf9185ed99f788bcd",
-      "title_original": "Associação de semicondutores da China pede medidas de retaliação contra ações dos EUA",
-      "title_pt": "Associação de semicondutores da China pede medidas de retaliação contra ações dos EUA",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Valor Econômico",
-      "url": "https://valor.globo.com/empresas/noticia/2026/12/22/associacao-de-semicondutores-da-china-pede-medidas-de-retaliacao-contra-acoes-dos-eua.ghtml",
-      "link_kind": "article",
-      "published_at": "2026-12-22T16:36:49+00:00",
-      "collected_at": "2026-12-22T17:46:07.188012+00:00",
-      "regions": [
-        "Global"
-      ],
-      "category": "Mercado Financeiro Global",
       "commodities": [],
       "impact": "Baixo",
       "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",

@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-27T16:38:15.733033+00:00",
+  "updated_at_utc": "2026-12-27T21:10:36.726926+00:00",
   "feed": "Editores e fontes oficiais com links diretos; descoberta via Google News RSS",
   "collection_metrics": {
-    "fetch_wall_seconds": 3.55,
-    "request_seconds_total": 14.55,
+    "fetch_wall_seconds": 3.59,
+    "request_seconds_total": 14.04,
     "official_items": {
       "Banco Central do Brasil": 0,
       "Federal Reserve": 0,
@@ -13,6 +13,32 @@
   "limitations": "Manchetes traduzidas automaticamente quando disponível; original preservado; resumo e análise não gerados sem acesso ao texto. Classificação heurística, não avaliação factual do impacto.",
   "errors": [],
   "news": [
+    {
+      "id": "bd9681df5c2c91ed48",
+      "title_original": "Adiar início da reforma tributária é gesto de boa-fé, afirma Ceron - Valor Econômico",
+      "title_pt": "Adiar início da reforma tributária é gesto de boa-fé, afirma Ceron - Valor Econômico",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "Valor Econômico",
+      "url": "https://valor.globo.com/brasil/noticia/2026/12/27/adiar-inicio-da-reforma-tributaria-e-gesto-de-boa-fe-afirma-ceron.ghtml",
+      "published_at": "2026-12-27T18:37:03+00:00",
+      "collected_at": "2026-12-27T21:10:36.726926+00:00",
+      "regions": [
+        "Brasil"
+      ],
+      "category": "Economia Brasileira",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link direto conferido na fonte. Texto integral não verificado pelo portal.",
+      "language": "pt",
+      "source_type": "Google News RSS (agregador)",
+      "discovery_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQzRVRXU2TUJXT0lwQzhzVWJjWDV4OUd0a19TN1h1SzBzNnMwZjBOMzBrMTZjYS16MHk2QTlsQURYaGlGUE9RTHk5OW9OSTQxUzBCT3U0VzQtRWE4dWVtUHBSX1VONFpleTY4dlE1OFY5QTh3MkxPRUNmNWJXMTFpaDNscHBrWDlZTTZydzRlV05VZENkaTNack0tQnB5clJleGlSLVRfZjY5ajYwN1VGNnRJMDZGSU5xTnlMaFJ30gHMAUFVX3lxTFB2VGZCNHhHSVIwbzFwckhvbFRCSGw4c1B3bDEwZExUc0lOOVhKeGhkSE9TU1E3RlJ2b0ZSSWZIUWUwTlpxb1Fmc0lVSGVycWdzNlZyLUhVel96MnBnaVVGRElfdk9pbDFZbnRsSlNvdEQwT3FVOFpWaVcwaGUwc04tMVQzRURZQVo1RE0xT3dJSlVGMFVBVDByX1NpbXRSSF9JNFFndk9mWlNpT1htU1Vjb0VPajlHR3lPcm9wS0dsMjFiZS1ZMXVZMUZJSQ?oc=5",
+      "publisher_url": "https://valor.globo.com",
+      "link_kind": "article"
+    },
     {
       "id": "7565ab697462c14811",
       "title_original": "China conclui investigações sobre barreiras comerciais dos EUA, mas não divulga resultados",
@@ -134,30 +160,6 @@
       "discovery_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaGQxaFk1aFk4d283YlB5RlhpTXJrNkcxaU1lZlA3eVVIM3B4N1hUNi1lbjVfZ2E2MVFWSWliQjZlRlU3TTVFSGNWVHE5MDkxWHRuWWxDRmNtMTAtUTIxdXZuLWpaa2hWR2JQTURKSkFOWG45MUNwdl90cGRrblVtLUpTNkhFT2RCQTJkRlJheHNWNHZoREh5TEFFeG9HekFkOE9QOWhqVXU5ZWljdjhRRkJtYnJBdXc2TnZXcnAtMHlhTjlZcC0wTDNRUjfSAdsBQVVfeXFMTWJsWHdUNHk5dF91Mm5GRHE1by04eDZ4bmhqZVgtdlQ3Q0lvLU9VejNmNldNdlZaMjZiWTZhdmhOLVFmOFVGTXAxSHUxeFZ4bjJRY1pYZ0tMaWlkRzVfbS1vYmlhLUNKLTlBeXVyVVh2VktaYmo4X2VQLUl0S3oxN1NQZkFobnNPck5mdGN1NGhiU3R4YmxYT1hnQ3dfcU04UE1Pc21lbTZveW1vQU95cHozMVFFSW9KLTJJLTlRNTNBd2tEb3N1MzRLYmt5SldZZ3c1SnA2VlBYQzdV?oc=5",
       "publisher_url": "https://valor.globo.com",
       "link_kind": "article"
-    },
-    {
-      "id": "337df7d06796283e85",
-      "title_original": "Adiar início da reforma tributária é gesto de boa-fé, afirma Ceron",
-      "title_pt": "Adiar início da reforma tributária é gesto de boa-fé, afirma Ceron",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Valor Econômico",
-      "url": "https://valor.globo.com/brasil/noticia/2026/12/27/adiar-inicio-da-reforma-tributaria-e-gesto-de-boa-fe-afirma-ceron.ghtml",
-      "link_kind": "article",
-      "published_at": "2026-12-27T12:56:37+00:00",
-      "collected_at": "2026-12-27T16:38:15.733033+00:00",
-      "regions": [
-        "Brasil"
-      ],
-      "category": "Economia Brasileira",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
     },
     {
       "id": "936024680cc1c15881",
@@ -3364,7 +3366,7 @@
       "source": "IBGE",
       "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49166-o-ipca-15-e-de-0-67-em-dezembro.html",
       "published_at": "2026-12-23T12:00:00+00:00",
-      "collected_at": "2026-12-27T16:38:15.733033+00:00",
+      "collected_at": "2026-12-27T21:10:36.726926+00:00",
       "regions": [
         "Brasil"
       ],

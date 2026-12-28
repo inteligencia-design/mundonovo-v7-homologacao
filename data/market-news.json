@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-27T21:10:36.726926+00:00",
+  "updated_at_utc": "2026-12-28T01:08:47.877568+00:00",
   "feed": "Editores e fontes oficiais com links diretos; descoberta via Google News RSS",
   "collection_metrics": {
-    "fetch_wall_seconds": 3.59,
-    "request_seconds_total": 14.04,
+    "fetch_wall_seconds": 2.64,
+    "request_seconds_total": 12.53,
     "official_items": {
       "Banco Central do Brasil": 0,
       "Federal Reserve": 0,
@@ -13,6 +13,126 @@
   "limitations": "Manchetes traduzidas automaticamente quando disponível; original preservado; resumo e análise não gerados sem acesso ao texto. Classificação heurística, não avaliação factual do impacto.",
   "errors": [],
   "news": [
+    {
+      "id": "bc9b6c680f6d4ec334",
+      "title_original": "Guto Ferreira detalha planejamento do Vila para Série A com espinha dorsal do acesso e contratações pontuais",
+      "title_pt": "Guto Ferreira detalha planejamento do Vila para Série A com espinha dorsal do acesso e contratações pontuais",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/esportes/futebol/guto-ferreira-detalha-planejamento-do-vila-para-serie-a-com-espinha-dorsal-do-acesso-e-contratacoes-pontuais/",
+      "link_kind": "article",
+      "published_at": "2026-12-28T00:45:42+00:00",
+      "collected_at": "2026-12-28T01:08:47.877568+00:00",
+      "regions": [
+        "Global"
+      ],
+      "category": "Mercado Financeiro Global",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
+    {
+      "id": "f1281efe589b463aa7",
+      "title_original": "Houthis e forças do governo iemenita trocam acusações sobre ataque no mercado de Taiz",
+      "title_pt": "Houthis e forças do governo iemenita trocam acusações sobre ataque no mercado de Taiz",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "Valor Econômico",
+      "url": "https://valor.globo.com/mundo/noticia/2026/12/27/houthis-e-foras-do-governo-iemenita-trocam-acusaes-sobre-ataque-no-mercado-de-taiz.ghtml",
+      "link_kind": "article",
+      "published_at": "2026-12-28T00:11:20+00:00",
+      "collected_at": "2026-12-28T01:08:47.877568+00:00",
+      "regions": [
+        "Global"
+      ],
+      "category": "Mercado Financeiro Global",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
+    {
+      "id": "ff2cc4bcd4472d2f97",
+      "title_original": "Trump sinaliza que permitirá reforço de controle de exportações de chips de IA, mas afirma que não assinará lei",
+      "title_pt": "Trump sinaliza que permitirá reforço de controle de exportações de chips de IA, mas afirma que não assinará lei",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "Valor Econômico",
+      "url": "https://valor.globo.com/mundo/noticia/2026/12/27/nao-vou-assinar-diz-trump-sobre-projeto-de-lei-que-reforca-controle-de-exportacao-de-chips-de-ia.ghtml",
+      "link_kind": "article",
+      "published_at": "2026-12-27T22:13:41+00:00",
+      "collected_at": "2026-12-28T01:08:47.877568+00:00",
+      "regions": [
+        "Global"
+      ],
+      "category": "Comércio exterior",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
+    {
+      "id": "959f84a76fab193853",
+      "title_original": "EUA pediram ao Irã negociações diretas, afirma alto funcionário iraniano",
+      "title_pt": "EUA pediram ao Irã negociações diretas, afirma alto funcionário iraniano",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "Valor Econômico",
+      "url": "https://valor.globo.com/mundo/noticia/2026/12/27/eua-pediram-ao-ir-negociaes-diretas-afirma-alto-funcionrio-iraniano.ghtml",
+      "link_kind": "article",
+      "published_at": "2026-12-27T21:26:39+00:00",
+      "collected_at": "2026-12-28T01:08:47.877568+00:00",
+      "regions": [
+        "Global"
+      ],
+      "category": "Mercado Financeiro Global",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
+    {
+      "id": "32918ea6c4d9c0cfaf",
+      "title_original": "EUA x Cuba: Países do Caribe se oferecem para mediar negociações em meio a tensões",
+      "title_pt": "EUA x Cuba: Países do Caribe se oferecem para mediar negociações em meio a tensões",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/internacional/eua-x-cuba-paises-do-caribe-se-oferecem-para-mediar-negociacoes-em-meio-a-tensoes/",
+      "link_kind": "article",
+      "published_at": "2026-12-27T20:03:26+00:00",
+      "collected_at": "2026-12-28T01:08:47.877568+00:00",
+      "regions": [
+        "Global"
+      ],
+      "category": "Mercado Financeiro Global",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
     {
       "id": "bd9681df5c2c91ed48",
       "title_original": "Adiar início da reforma tributária é gesto de boa-fé, afirma Ceron - Valor Econômico",
@@ -50,6 +170,30 @@
       "link_kind": "article",
       "published_at": "2026-12-27T15:31:10+00:00",
       "collected_at": "2026-12-27T16:38:15.733033+00:00",
+      "regions": [
+        "Global"
+      ],
+      "category": "Mercado Financeiro Global",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
+    {
+      "id": "a07cb49d2dc863ad0b",
+      "title_original": "China conclui investigações sobre barreiras comerciais dos EUA, mas não divulga conclusões",
+      "title_pt": "China conclui investigações sobre barreiras comerciais dos EUA, mas não divulga conclusões",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/china-conclui-investigacoes-sobre/",
+      "link_kind": "article",
+      "published_at": "2026-12-27T15:10:27+00:00",
+      "collected_at": "2026-12-28T01:08:47.877568+00:00",
       "regions": [
         "Global"
       ],
@@ -162,16 +306,15 @@
       "link_kind": "article"
     },
     {
-      "id": "936024680cc1c15881",
-      "title_original": "PEC do ajuste fiscal é maior avanço no marco das PPPs nos últimos 20 anos, afirma Rogério Ceron",
-      "title_pt": "PEC do ajuste fiscal é maior avanço no marco das PPPs nos últimos 20 anos, afirma Rogério Ceron",
+      "id": "bbe5866e52d7c8733a",
+      "title_original": "PEC do ajuste fiscal é maior avanço no marco das PPPs nos últimos 20 anos, afirma Rogério Ceron - Valor Econômico",
+      "title_pt": "PEC do ajuste fiscal é maior avanço no marco das PPPs nos últimos 20 anos, afirma Rogério Ceron - Valor Econômico",
       "summary_pt": null,
       "summary_original": null,
       "source": "Valor Econômico",
       "url": "https://valor.globo.com/brasil/noticia/2026/12/27/pec-do-ajuste-fiscal-maior-avano-no-marco-das-ppps-nos-ltimos-20-anos-afirma-rogrio-ceron.ghtml",
-      "link_kind": "article",
       "published_at": "2026-12-27T11:53:50+00:00",
-      "collected_at": "2026-12-27T16:38:15.733033+00:00",
+      "collected_at": "2026-12-28T01:08:47.877568+00:00",
       "regions": [
         "Brasil"
       ],
@@ -181,9 +324,12 @@
       "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
       "context_confirmed": null,
       "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
+      "verification": "Link direto conferido na fonte. Texto integral não verificado pelo portal.",
       "language": "pt",
-      "source_type": "RSS do veículo"
+      "source_type": "Google News RSS (agregador)",
+      "discovery_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMmJId3FlVGhnazlRZGhobzl3T3ZpeDk3VGdtQmZGQVZWZUR0ZjBHdk51Nk50M3k1MS10eUVsU3FXTmM1VlhlMkZjRmhhNmNEN24yM3Q2VmJIT0lKcWs4RGdUdEh6b3MyTWZ4bjN2R0pkSTJ3MjVSd29CX0xrd1BRQXF4eE1CcGFuelRESjV5MzhlWkxDcHE5VUZhS0wxZVEyZTBKZ281aW9KTG5kVDNFM3BzRUZUNzk1V3dhSUc3azdOMGRMdnh4OFVJSnJXTDdadVFRQXNDNHlMMVdad0HSAewBQVVfeXFMT3ptSzVobnNzQmd5ZTcwV2I2OUw2Q1JpcjdNV3JSbmNhSWZ0X0hNWjFXb0QweW0xb3RBZHY4OVRFajFhY0ltQml3d3hBck9TS3ZYeUstWnpKckFSTlJNN1FZbnVjcjNpZEU2R2hRZ0J0dDIwOWEyS0FaM0puR2VubkF2WEV1VnlMbV9VUU1WeTdILTBsN3JfVkw4TG44N2FKQ3pGYmN0cUVoaDVRU2I4LXEyNk42WjE4a0o5WWJuOFhKUElqbE42NWJaaFJvRnVXd1F4MTNmSkFxRnc3WUpfd01KRXNUbE1aVkhSOGU?oc=5",
+      "publisher_url": "https://valor.globo.com",
+      "link_kind": "article"
     },
     {
       "id": "502c0c5a57e3fe6314",
@@ -3366,7 +3512,7 @@
       "source": "IBGE",
       "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49166-o-ipca-15-e-de-0-67-em-dezembro.html",
       "published_at": "2026-12-23T12:00:00+00:00",
-      "collected_at": "2026-12-27T21:10:36.726926+00:00",
+      "collected_at": "2026-12-28T01:08:47.877568+00:00",
       "regions": [
         "Brasil"
       ],
@@ -4663,152 +4809,6 @@
         "Global"
       ],
       "category": "Mercado Financeiro Global",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
-      "id": "bdf83c6362f4963191",
-      "title_original": "Ministério da Saúde Cria Painel Nacional para Monitorar Internações por Mpox e Reforça Recomendações Durante Festas de Fim de Ano e Carnaval",
-      "title_pt": "Ministério da Saúde Cria Painel Nacional para Monitorar Internações por Mpox e Reforça Recomendações Durante Festas de Fim de Ano e Carnaval",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Repórter Maceió",
-      "url": "https://reportermaceio.com.br/ministerio-da-saude-cria-painel-nacional-para-monitorar-internacoes-por-mpox-e-reforca-recomendacoes-durante-festas-de-fim-de-ano-e-carnaval/",
-      "link_kind": "article",
-      "published_at": "2026-12-22T19:25:06+00:00",
-      "collected_at": "2026-12-23T02:54:55.256507+00:00",
-      "regions": [
-        "Global"
-      ],
-      "category": "Mercado Financeiro Global",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
-      "id": "db5cf3251e2ff309d9",
-      "title_original": "Ouro recua em meio ao avanço do petróleo e dos receios com a inflação",
-      "title_pt": "Ouro recua em meio ao avanço do petróleo e dos receios com a inflação",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Valor Econômico",
-      "url": "https://valor.globo.com/financas/noticia/2026/12/22/ouro-recua-em-meio-ao-avanco-do-petroleo-e-dos-receios-com-a-inflacao.ghtml",
-      "link_kind": "article",
-      "published_at": "2026-12-22T19:16:04+00:00",
-      "collected_at": "2026-12-22T22:34:10.872170+00:00",
-      "regions": [
-        "Global"
-      ],
-      "category": "Petróleo",
-      "commodities": [
-        "Petróleo"
-      ],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
-      "id": "e62689fdf19fdf27a3",
-      "title_original": "Escândalo em Cidade do Cabo: Famílias recebem urnas com cimento em vez de cinzas de entes queridos em esquema de falsas cremações.",
-      "title_pt": "Escândalo em Cidade do Cabo: Famílias recebem urnas com cimento em vez de cinzas de entes queridos em esquema de falsas cremações.",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Repórter Maceió",
-      "url": "https://reportermaceio.com.br/escandalo-em-cidade-do-cabo-familias-recebem-urnas-com-cimento-em-vez-de-cinzas-de-entes-queridos-em-esquema-de-falsas-cremacoes/",
-      "link_kind": "article",
-      "published_at": "2026-12-22T19:13:51+00:00",
-      "collected_at": "2026-12-23T02:54:55.256507+00:00",
-      "regions": [
-        "Global"
-      ],
-      "category": "Mercado Financeiro Global",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
-      "id": "a6fde912fc8bf06e54",
-      "title_original": "MME abre consulta pública sobre exportação de energia eólica e solar para reduzir cortes de geração",
-      "title_pt": "MME abre consulta pública sobre exportação de energia eólica e solar para reduzir cortes de geração",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Valor Econômico",
-      "url": "https://valor.globo.com/brasil/noticia/2026/12/22/mme-abre-consulta-pblica-sobre-exportao-de-energia-elica-e-solar-para-reduzir-cortes-de-gerao.ghtml",
-      "link_kind": "article",
-      "published_at": "2026-12-22T19:03:57+00:00",
-      "collected_at": "2026-12-22T22:34:10.872170+00:00",
-      "regions": [
-        "Global"
-      ],
-      "category": "Comércio exterior",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
-      "id": "a23e5f7d97ca31b0a9",
-      "title_original": "Festas de final de ano: cuidados essenciais com empréstimos e antecipações financeiras para evitar dívidas em janeiro e garantir um 2024 equilibrado.",
-      "title_pt": "Festas de final de ano: cuidados essenciais com empréstimos e antecipações financeiras para evitar dívidas em janeiro e garantir um 2024 equilibrado.",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Repórter Maceió",
-      "url": "https://reportermaceio.com.br/festas-de-final-de-ano-cuidados-essenciais-com-emprestimos-e-antecipacoes-financeiras-para-evitar-dividas-em-janeiro-e-garantir-um-2024-equilibrado/",
-      "link_kind": "article",
-      "published_at": "2026-12-22T19:02:38+00:00",
-      "collected_at": "2026-12-23T02:54:55.256507+00:00",
-      "regions": [
-        "Global"
-      ],
-      "category": "Mercado Financeiro Global",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
-      "id": "92c6aa991133adba56",
-      "title_original": "Décimo terceiro salário em dólar: como parte do bônus pode virar reserva internacional",
-      "title_pt": "Décimo terceiro salário em dólar: como parte do bônus pode virar reserva internacional",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/economia/money/negocios/decimo-terceiro-salario-em-dolar-como-parte-do-bonus-pode-virar-reserva-internacional/",
-      "link_kind": "article",
-      "published_at": "2026-12-22T19:00:53+00:00",
-      "collected_at": "2026-12-22T22:34:10.872170+00:00",
-      "regions": [
-        "Global"
-      ],
-      "category": "Câmbio",
       "commodities": [],
       "impact": "Baixo",
       "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",

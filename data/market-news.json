@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-29T23:38:51.581383+00:00",
+  "updated_at_utc": "2026-12-30T03:50:37.187779+00:00",
   "feed": "Editores e fontes oficiais com links diretos; descoberta via Google News RSS",
   "collection_metrics": {
-    "fetch_wall_seconds": 2.5,
-    "request_seconds_total": 12.02,
+    "fetch_wall_seconds": 3.05,
+    "request_seconds_total": 14.76,
     "official_items": {
       "Banco Central do Brasil": 0,
       "Federal Reserve": 0,
@@ -13,6 +13,54 @@
   "limitations": "Manchetes traduzidas automaticamente quando disponível; original preservado; resumo e análise não gerados sem acesso ao texto. Classificação heurística, não avaliação factual do impacto.",
   "errors": [],
   "news": [
+    {
+      "id": "2a34cc0a1d3ac61b3e",
+      "title_original": "Polícia investiga se partes de corpos achadas em SP são descarte irregular de amputações; IML analisa material",
+      "title_pt": "Polícia investiga se partes de corpos achadas em SP são descarte irregular de amputações; IML analisa material",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/policia-investiga-se-partes-de-corpos-achadas-em-sp-sao-descarte-irregular-de-amputacoes-iml-analisa-material/",
+      "link_kind": "article",
+      "published_at": "2026-12-30T02:19:14+00:00",
+      "collected_at": "2026-12-30T03:50:37.187779+00:00",
+      "regions": [
+        "Global"
+      ],
+      "category": "Mercado Financeiro Global",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
+    {
+      "id": "7dc88777bf0de49390",
+      "title_original": "Notificações de multas de trânsito passam a ser eletrônicas a partir de janeiro de 2027",
+      "title_pt": "Notificações de multas de trânsito passam a ser eletrônicas a partir de janeiro de 2027",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/nacional/brasil/notificacoes-de-multas-de-transito-passam-a-ser-eletronicas-a-partir-de-janeiro-de-2027/",
+      "link_kind": "article",
+      "published_at": "2026-12-30T00:40:35+00:00",
+      "collected_at": "2026-12-30T03:50:37.187779+00:00",
+      "regions": [
+        "Global"
+      ],
+      "category": "Mercado Financeiro Global",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
     {
       "id": "8f6a99e7cd76dc98b2",
       "title_original": "Ações nos EUA fecham em baixa, com preocupações com IA e alta dos rendimentos gerando cautela",
@@ -810,7 +858,7 @@
       "source": "IBGE",
       "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49191-taxa-de-desocupacao-e-de-5-0-e-taxa-de-subutilizacao-e-de-12-7-no-trimestre-encerrado-em-novembro.html",
       "published_at": "2026-12-29T12:00:00+00:00",
-      "collected_at": "2026-12-29T23:38:51.581383+00:00",
+      "collected_at": "2026-12-30T03:50:37.187779+00:00",
       "regions": [
         "Brasil"
       ],
@@ -4785,56 +4833,6 @@
       "source_type": "RSS do veículo"
     },
     {
-      "id": "b5ae412ed1fdf07abd",
-      "title_original": "Jack Rocha agradece “convocação” de Lula para assumir Ministério da Igualdade Racial e promete fortalecer ações afirmativas",
-      "title_pt": "Jack Rocha agradece “convocação” de Lula para assumir Ministério da Igualdade Racial e promete fortalecer ações afirmativas",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/politica/jack-rocha-agradece-convocacao-de-lula-para-assumir-ministerio-da-igualdade-racial-e-promete-fortalecer-acoes-afirmativas/",
-      "link_kind": "article",
-      "published_at": "2026-12-24T01:19:48+00:00",
-      "collected_at": "2026-12-24T02:40:18.007065+00:00",
-      "regions": [
-        "Global"
-      ],
-      "category": "Mercado Financeiro Global",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
-      "id": "ab244011db11ea5502",
-      "title_original": "Dólar cai para R$ 5,64 após confirmação de equipe econômica - Agência Brasil",
-      "title_pt": "Dólar cai para R$ 5,64 após confirmação de equipe econômica - Agência Brasil",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-564-apos-confirmacao-de-equipe-economica",
-      "published_at": "2026-12-23T23:13:00+00:00",
-      "collected_at": "2026-12-24T02:40:18.007065+00:00",
-      "regions": [
-        "Brasil"
-      ],
-      "category": "Economia Brasileira",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link direto conferido na fonte. Texto integral não verificado pelo portal.",
-      "language": "pt",
-      "source_type": "Google News RSS (agregador)",
-      "discovery_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcU1yTTNVSmtUR0JMMnlybEN6OEZDNFZ0V3hoLXUwSE1UV2VZbUtZeU05cTFjVU5ycV8zU0hPQmZUd1BYMjRrcVRjTW5hLTFBZkFNVExmWVVDV3hOc0VqOGZzbWM3MjhQTHhkNDRqMU5RSWd3cVZxd1hBd1U2LXllRVE0cmx5RWdrZTJ3ZVg5QTIxdXZuWVpNdjRGRlhfRVN3ZmJReWhiV0Q4UUY3dWxaOFRSd3NSZw?oc=5",
-      "publisher_url": "https://agenciabrasil.ebc.com.br",
-      "link_kind": "article"
-    },
-    {
       "id": "acc175cf6fc724c05f",
       "title_original": "Soja sobe com demanda por exportação e preocupações com clima no Brasil",
       "title_pt": "Soja sobe com demanda por exportação e preocupações com clima no Brasil",
@@ -4869,7 +4867,7 @@
       "source": "IBGE",
       "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49166-o-ipca-15-e-de-0-67-em-dezembro.html",
       "published_at": "2026-12-23T12:00:00+00:00",
-      "collected_at": "2026-12-29T23:38:51.581383+00:00",
+      "collected_at": "2026-12-30T03:50:37.187779+00:00",
       "regions": [
         "Brasil"
       ],

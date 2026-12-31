@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T18:40:00.010543-03:00",
+  "updated_at": "2026-12-31T15:20:08.081465-03:00",
   "rows": [
     {
       "ship": "HOEGH GIANT",
@@ -34,40 +34,6 @@
       "quantity": 1.0,
       "unit": "t",
       "bulk_liquid": false
-    },
-    {
-      "ship": "CLARITY",
-      "product": "OLEO DIESEL",
-      "category": "Outros granéis líquidos",
-      "terminal": "ALAMOA",
-      "operator": "",
-      "status": "Fundeado",
-      "sources": [
-        {
-          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
-          "status": "Esperado",
-          "terminal": "ALAMOA",
-          "product": "OLEO DIESEL",
-          "eta": "2026-11-04T00:24"
-        },
-        {
-          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-fundeados/",
-          "status": "Fundeado",
-          "terminal": "ALAMOA",
-          "product": "OLEO DIESEL",
-          "arrival": "2026-11-04T00:24"
-        }
-      ],
-      "imo": "9416381",
-      "duv": "509562026",
-      "voyage": "5011-4 2026",
-      "agency": "CONE SUL AGENCIA DE NAVEGAÇÃO S/C LTDA.",
-      "eta": "2026-11-04T00:24",
-      "arrival": "2026-11-04T00:24",
-      "operation": "Embarque",
-      "quantity": 25000.0,
-      "unit": "t",
-      "bulk_liquid": true
     },
     {
       "ship": "BOW FORTUNE",
@@ -138,50 +104,6 @@
       "bulk_liquid": false
     },
     {
-      "ship": "STI JARDINS",
-      "product": "GASOLINA COMUM",
-      "category": "Outros granéis líquidos",
-      "terminal": "ALAMOA",
-      "operator": "",
-      "status": "Fundeado",
-      "sources": [
-        {
-          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
-          "status": "Esperado",
-          "terminal": "ALAMOA",
-          "product": "GASOLINA COMUM",
-          "eta": "2026-12-18T09:06"
-        },
-        {
-          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/atracacoes-programadas/",
-          "status": "Atracação programada",
-          "terminal": "ALAMOA 1/2",
-          "product": "GASOLINA COMUM",
-          "eta": "2026-12-18",
-          "etb": "2026-12-30 19:00/01:00",
-          "event": "ATRACACAO"
-        },
-        {
-          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-fundeados/",
-          "status": "Fundeado",
-          "terminal": "ALAMOA",
-          "product": "GASOLINA COMUM",
-          "arrival": "2026-12-18T09:06"
-        }
-      ],
-      "imo": "9794446",
-      "duv": "602472026",
-      "voyage": "5869-9 2026",
-      "agency": "CONE SUL AGENCIA DE NAVEGAÇÃO S/C LTDA.",
-      "eta": "2026-12-18T09:06",
-      "arrival": "2026-12-18T09:06",
-      "operation": "Embarque",
-      "quantity": 45000.0,
-      "unit": "t",
-      "bulk_liquid": true,
-      "etb": "2026-12-30 19:00/01:00"
-    },
-    {
       "ship": "BOW EXPLORER",
       "product": "GRAN.LIQUIDO NAO ESPECIF",
       "category": "Produto a confirmar",
@@ -189,13 +111,6 @@
       "operator": "",
       "status": "Fundeado",
       "sources": [
-        {
-          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
-          "status": "Esperado",
-          "terminal": "ALA.-I.B.-DOW",
-          "product": "GRAN.LIQUIDO NAO ESPECIF",
-          "eta": "2026-12-22T02:00"
-        },
         {
           "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/atracacoes-programadas/",
           "status": "Atracação programada",
@@ -215,15 +130,12 @@
       ],
       "imo": "9828211",
       "duv": "597232026",
-      "voyage": "5812-7 2026",
-      "agency": "AGENCIA MARITIMA GRANEL LTDA.",
-      "eta": "2026-12-22T02:00",
-      "arrival": "2026-12-22T02:00",
-      "operation": "Descarga",
-      "quantity": 15573.0,
-      "unit": "t",
-      "bulk_liquid": true,
-      "etb": "2026-12-31 19:00/01:00"
+      "voyage": "5812/2026",
+      "eta": "2026-12-24T06:00",
+      "etb": "2026-12-31 19:00/01:00",
+      "ets": "",
+      "event": "REATRACACAO",
+      "arrival": "2026-12-22T02:00"
     },
     {
       "ship": "MANTA BEYOGLU",
@@ -358,50 +270,6 @@
       "etb": "2027-01-03 19:00/01:00"
     },
     {
-      "ship": "MAERSK KAYA",
-      "product": "OLEO DIESEL",
-      "category": "Outros granéis líquidos",
-      "terminal": "ALAMOA",
-      "operator": "",
-      "status": "Fundeado",
-      "sources": [
-        {
-          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
-          "status": "Esperado",
-          "terminal": "ALAMOA",
-          "product": "OLEO DIESEL",
-          "eta": "2026-12-26T15:00"
-        },
-        {
-          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/atracacoes-programadas/",
-          "status": "Atracação programada",
-          "terminal": "ALAMOA 1/2",
-          "product": "OLEO DIESEL",
-          "eta": "2026-12-25",
-          "etb": "2026-12-30 19:00/01:00",
-          "event": "ATRACACAO"
-        },
-        {
-          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-fundeados/",
-          "status": "Fundeado",
-          "terminal": "ALAMOA",
-          "product": "OLEO DIESEL",
-          "arrival": "2026-12-26T15:00"
-        }
-      ],
-      "imo": "9431288",
-      "duv": "612792026",
-      "voyage": "5978-2 2026",
-      "agency": "CONE SUL AGENCIA DE NAVEGAÇÃO S/C LTDA.",
-      "eta": "2026-12-26T15:00",
-      "arrival": "2026-12-26T15:00",
-      "operation": "Embarque",
-      "quantity": 35000.0,
-      "unit": "t",
-      "bulk_liquid": true,
-      "etb": "2026-12-30 19:00/01:00"
-    },
-    {
       "ship": "CONDOR",
       "product": "GRAN.LIQUIDO NAO ESPECIF",
       "category": "Produto a confirmar",
@@ -449,9 +317,9 @@
       "ship": "MTM KEY WEST",
       "product": "ETHANOL",
       "category": "Outros granéis líquidos",
-      "terminal": "ALAMOA III",
+      "terminal": "ALA.-I.B.",
       "operator": "",
-      "status": "Atracado",
+      "status": "Fundeado",
       "sources": [
         {
           "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
@@ -461,10 +329,11 @@
           "eta": "2026-12-28T13:00"
         },
         {
-          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/atracados-porto-terminais/",
-          "status": "Atracado",
-          "terminal": "ALAMOA III",
-          "product": "ETHANOL"
+          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-fundeados/",
+          "status": "Fundeado",
+          "terminal": "ALA.-I.B.",
+          "product": "ETHANOL",
+          "arrival": "2026-12-28T13:00"
         }
       ],
       "imo": "9790672",
@@ -472,12 +341,11 @@
       "voyage": "5922-7 2026",
       "agency": "WILLIAMS SERVICOS MARITIMOS LTDA.",
       "eta": "2026-12-28T13:00",
-      "arrival": "",
+      "arrival": "2026-12-28T13:00",
       "operation": "Embarque",
       "quantity": 30680.0,
       "unit": "t",
-      "bulk_liquid": true,
-      "handled_quantity": 30680.0
+      "bulk_liquid": true
     },
     {
       "ship": "TOMRIS",
@@ -612,6 +480,40 @@
       "etb": "2027-01-03 07:00/13:00"
     },
     {
+      "ship": "BOW CHEETAH",
+      "product": "GRAN.LIQUIDO NAO ESPECIF",
+      "category": "Produto a confirmar",
+      "terminal": "ALAMOA IV",
+      "operator": "",
+      "status": "Atracado",
+      "sources": [
+        {
+          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
+          "status": "Esperado",
+          "terminal": "ALA.-I.B.",
+          "product": "GRAN.LIQUIDO NAO ESPECIF",
+          "eta": "2026-12-28T23:30"
+        },
+        {
+          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/atracados-porto-terminais/",
+          "status": "Atracado",
+          "terminal": "ALAMOA IV",
+          "product": "GRAN.LIQUIDO NAO ESPECIF"
+        }
+      ],
+      "imo": "9952141",
+      "duv": "600522026",
+      "voyage": "5907-8 2026",
+      "agency": "AGENCIA MARITIMA GRANEL LTDA.",
+      "eta": "2026-12-28T23:30",
+      "arrival": "",
+      "operation": "Embarque",
+      "quantity": 10246.0,
+      "unit": "t",
+      "bulk_liquid": false,
+      "handled_quantity": 10246.0
+    },
+    {
       "ship": "AKTEA",
       "product": "OLEO DIESEL",
       "category": "Outros granéis líquidos",
@@ -654,511 +556,6 @@
       "unit": "t",
       "bulk_liquid": true,
       "etb": "2027-01-03 07:00/13:00"
-    },
-    {
-      "ship": "ALESSANDRO VOLTA",
-      "product": "GAS LIQUEFEITO",
-      "category": "Outros granéis líquidos",
-      "terminal": "ALAMOA",
-      "operator": "",
-      "status": "Esperado",
-      "sources": [
-        {
-          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
-          "status": "Esperado",
-          "terminal": "ALAMOA",
-          "product": "GAS LIQUEFEITO",
-          "eta": "2026-12-30"
-        }
-      ],
-      "imo": "9292773",
-      "duv": "580062026",
-      "voyage": "5562-- 2026",
-      "agency": "CONE SUL AGENCIA DE NAVEGAÇÃO S/C LTDA.",
-      "eta": "2026-12-30",
-      "arrival": "",
-      "operation": "Descarga",
-      "quantity": 15001.0,
-      "unit": "t",
-      "bulk_liquid": true,
-      "needs_review": false
-    },
-    {
-      "ship": "ANITA GARIBALDI",
-      "product": "OLEO COMBUSTIVEL",
-      "category": "Outros granéis líquidos",
-      "terminal": "ALAMOA 1/2",
-      "operator": "",
-      "status": "Atracação programada",
-      "sources": [
-        {
-          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
-          "status": "Esperado",
-          "terminal": "ALAMOA",
-          "product": "OLEO COMBUSTIVEL",
-          "eta": "2026-12-30"
-        },
-        {
-          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/atracacoes-programadas/",
-          "status": "Atracação programada",
-          "terminal": "ALAMOA 1/2",
-          "product": "OLEO COMBUSTIVEL",
-          "eta": "2026-12-30",
-          "etb": "2027-01-01 07:00/13:00",
-          "event": "ATRACACAO"
-        }
-      ],
-      "imo": "9492270",
-      "duv": "616202026",
-      "voyage": "6012-4 2026",
-      "agency": "CONE SUL AGENCIA DE NAVEGAÇÃO S/C LTDA.",
-      "eta": "2026-12-30",
-      "arrival": "",
-      "operation": "Embarque",
-      "quantity": 62000.0,
-      "unit": "t",
-      "bulk_liquid": true,
-      "etb": "2027-01-01 07:00/13:00",
-      "needs_review": false
-    },
-    {
-      "ship": "BANIYAS",
-      "product": "OLEO COMBUSTIVEL",
-      "category": "Outros granéis líquidos",
-      "terminal": "ALAMOA",
-      "operator": "",
-      "status": "Esperado",
-      "sources": [
-        {
-          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
-          "status": "Esperado",
-          "terminal": "ALAMOA",
-          "product": "OLEO COMBUSTIVEL",
-          "eta": "2026-12-30"
-        }
-      ],
-      "imo": "9838228",
-      "duv": "426132026",
-      "voyage": "4206-6 2026",
-      "agency": "CONE SUL AGENCIA DE NAVEGAÇÃO S/C LTDA.",
-      "eta": "2026-12-30",
-      "arrival": "",
-      "operation": "Embarque",
-      "quantity": 65000.0,
-      "unit": "t",
-      "bulk_liquid": true,
-      "needs_review": false
-    },
-    {
-      "ship": "BOW CECIL",
-      "product": "GRAN.LIQUIDO NAO ESPECIF",
-      "category": "Produto a confirmar",
-      "terminal": "ALA.-I.B.-DOW",
-      "operator": "",
-      "status": "Esperado",
-      "sources": [
-        {
-          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
-          "status": "Esperado",
-          "terminal": "ALA.-I.B.-DOW",
-          "product": "GRAN.LIQUIDO NAO ESPECIF",
-          "eta": "2026-12-30"
-        }
-      ],
-      "imo": "9143219",
-      "duv": "611532026",
-      "voyage": "5982-0 2026",
-      "agency": "AGENCIA MARITIMA GRANEL LTDA.",
-      "eta": "2026-12-30",
-      "arrival": "",
-      "operation": "Embarque",
-      "quantity": 1000.0,
-      "unit": "t",
-      "bulk_liquid": true,
-      "needs_review": false
-    },
-    {
-      "ship": "BOW CECIL",
-      "product": "GRAN.LIQUIDO NAO ESPECIF",
-      "category": "Produto a confirmar",
-      "terminal": "ALA.-I.B.-DOW",
-      "operator": "",
-      "status": "Esperado",
-      "sources": [
-        {
-          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
-          "status": "Esperado",
-          "terminal": "ALA.-I.B.-DOW",
-          "product": "GRAN.LIQUIDO NAO ESPECIF",
-          "eta": "2026-12-30"
-        }
-      ],
-      "imo": "9143219",
-      "duv": "611532026",
-      "voyage": "5982-0 2026",
-      "agency": "AGENCIA MARITIMA GRANEL LTDA.",
-      "eta": "2026-12-30",
-      "arrival": "",
-      "operation": "Descarga",
-      "quantity": 20090.0,
-      "unit": "t",
-      "bulk_liquid": true,
-      "needs_review": false
-    },
-    {
-      "ship": "BOW CECIL",
-      "product": "GRAN.LIQUIDO NAO ESPECIF",
-      "category": "Produto a confirmar",
-      "terminal": "ALAMOA 3/4",
-      "operator": "",
-      "status": "Atracação programada",
-      "sources": [
-        {
-          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/atracacoes-programadas/",
-          "status": "Atracação programada",
-          "terminal": "ALAMOA 3/4",
-          "product": "GRAN.LIQUIDO NAO ESPECIF",
-          "eta": "2026-12-30",
-          "etb": "2026-12-30 19:00/01:00",
-          "event": "ATRACACAO"
-        }
-      ],
-      "imo": "9143219",
-      "duv": "611532026",
-      "voyage": "5982/2026",
-      "eta": "2026-12-30",
-      "etb": "2026-12-30 19:00/01:00",
-      "ets": "",
-      "event": "ATRACACAO",
-      "needs_review": false
-    },
-    {
-      "ship": "BOW TIGER",
-      "product": "GRAN.LIQUIDO NAO ESPECIF",
-      "category": "Produto a confirmar",
-      "terminal": "ILHA",
-      "operator": "",
-      "status": "Esperado",
-      "sources": [
-        {
-          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
-          "status": "Esperado",
-          "terminal": "ILHA",
-          "product": "GRAN.LIQUIDO NAO ESPECIF",
-          "eta": "2026-12-30"
-        }
-      ],
-      "imo": "9989223",
-      "duv": "543212026",
-      "voyage": "5713-9 2026",
-      "agency": "AGENCIA MARITIMA GRANEL LTDA.",
-      "eta": "2026-12-30",
-      "arrival": "",
-      "operation": "Descarga",
-      "quantity": 9000.0,
-      "unit": "t",
-      "bulk_liquid": false,
-      "needs_review": false
-    },
-    {
-      "ship": "CASTILLO DE MACEDA (REB)",
-      "product": "PRODUTOS QUIMICOS",
-      "category": "Outros granéis líquidos",
-      "terminal": "IBSP/AGEO/IBOE",
-      "operator": "",
-      "status": "Atracação programada",
-      "sources": [
-        {
-          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
-          "status": "Esperado",
-          "terminal": "AGEO(ILHA)",
-          "product": "PRODUTOS QUIMICOS",
-          "eta": "2026-12-30"
-        },
-        {
-          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/atracacoes-programadas/",
-          "status": "Atracação programada",
-          "terminal": "IBSP/AGEO/IBOE",
-          "product": "PRODUTOS QUIMICOS",
-          "eta": "2026-12-30",
-          "etb": "2026-12-31 19:00/01:00",
-          "event": "ATRACACAO"
-        }
-      ],
-      "imo": "9403968",
-      "duv": "597932026",
-      "voyage": "5967-- 2026",
-      "agency": "ORION OPERACOES PORTUARIAS LTDA",
-      "eta": "2026-12-30",
-      "arrival": "",
-      "operation": "Descarga",
-      "quantity": 6480.0,
-      "unit": "t",
-      "bulk_liquid": true,
-      "etb": "2026-12-31 19:00/01:00",
-      "needs_review": false
-    },
-    {
-      "ship": "CHARLINE",
-      "product": "OLEO COMBUSTIVEL",
-      "category": "Outros granéis líquidos",
-      "terminal": "ALAMOA",
-      "operator": "",
-      "status": "Esperado",
-      "sources": [
-        {
-          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
-          "status": "Esperado",
-          "terminal": "ALAMOA",
-          "product": "OLEO COMBUSTIVEL",
-          "eta": "2026-12-30"
-        }
-      ],
-      "imo": "9476812",
-      "duv": "575942026",
-      "voyage": "5517-5 2026",
-      "agency": "CONE SUL AGENCIA DE NAVEGAÇÃO S/C LTDA.",
-      "eta": "2026-12-30",
-      "arrival": "",
-      "operation": "Embarque",
-      "quantity": 50000.0,
-      "unit": "t",
-      "bulk_liquid": true,
-      "needs_review": false
-    },
-    {
-      "ship": "CLEAN JUSTICE",
-      "product": "OLEO COMBUSTIVEL",
-      "category": "Outros granéis líquidos",
-      "terminal": "ALAMOA",
-      "operator": "",
-      "status": "Esperado",
-      "sources": [
-        {
-          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
-          "status": "Esperado",
-          "terminal": "ALAMOA",
-          "product": "OLEO COMBUSTIVEL",
-          "eta": "2026-12-30"
-        }
-      ],
-      "imo": "9473717",
-      "duv": "616222026",
-      "voyage": "6011-8 2026",
-      "agency": "CONE SUL AGENCIA DE NAVEGAÇÃO S/C LTDA.",
-      "eta": "2026-12-30",
-      "arrival": "",
-      "operation": "Embarque",
-      "quantity": 26000.0,
-      "unit": "t",
-      "bulk_liquid": true,
-      "needs_review": false
-    },
-    {
-      "ship": "DART",
-      "product": "OLEO COMBUSTIVEL",
-      "category": "Outros granéis líquidos",
-      "terminal": "ALAMOA",
-      "operator": "",
-      "status": "Esperado",
-      "sources": [
-        {
-          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
-          "status": "Esperado",
-          "terminal": "ALAMOA",
-          "product": "OLEO COMBUSTIVEL",
-          "eta": "2026-12-30"
-        }
-      ],
-      "imo": "9697222",
-      "duv": "459792026",
-      "voyage": "4518-8 2026",
-      "agency": "CONE SUL AGENCIA DE NAVEGAÇÃO S/C LTDA.",
-      "eta": "2026-12-30",
-      "arrival": "",
-      "operation": "Embarque",
-      "quantity": 30000.0,
-      "unit": "t",
-      "bulk_liquid": true,
-      "needs_review": false
-    },
-    {
-      "ship": "DART",
-      "product": "OLEO COMBUSTIVEL",
-      "category": "Outros granéis líquidos",
-      "terminal": "ALAMOA",
-      "operator": "",
-      "status": "Esperado",
-      "sources": [
-        {
-          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
-          "status": "Esperado",
-          "terminal": "ALAMOA",
-          "product": "OLEO COMBUSTIVEL",
-          "eta": "2026-12-30"
-        }
-      ],
-      "imo": "9697222",
-      "duv": "561132026",
-      "voyage": "5670-8 2026",
-      "agency": "CONE SUL AGENCIA DE NAVEGAÇÃO S/C LTDA.",
-      "eta": "2026-12-30",
-      "arrival": "",
-      "operation": "Embarque",
-      "quantity": 30000.0,
-      "unit": "t",
-      "bulk_liquid": true,
-      "needs_review": false
-    },
-    {
-      "ship": "HOEGH GIANT",
-      "product": "GRAN.LIQUIDO NAO ESPECIF",
-      "category": "Produto a confirmar",
-      "terminal": "TRSP",
-      "operator": "",
-      "status": "Esperado",
-      "sources": [
-        {
-          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
-          "status": "Esperado",
-          "terminal": "TRSP",
-          "product": "GRAN.LIQUIDO NAO ESPECIF",
-          "eta": "2026-12-30"
-        }
-      ],
-      "imo": "9762962",
-      "duv": "529182025",
-      "voyage": "5383-- 2025",
-      "agency": "UNIMAR AGENCIAMENTOS MARITIMOS LTDA",
-      "eta": "2026-12-30",
-      "arrival": "",
-      "operation": "Embarque",
-      "quantity": 1.0,
-      "unit": "t",
-      "bulk_liquid": false,
-      "needs_review": false
-    },
-    {
-      "ship": "ISABELLA M II",
-      "product": "OLEO DIESEL",
-      "category": "Outros granéis líquidos",
-      "terminal": "ALAMOA",
-      "operator": "",
-      "status": "Esperado",
-      "sources": [
-        {
-          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
-          "status": "Esperado",
-          "terminal": "ALAMOA",
-          "product": "OLEO DIESEL",
-          "eta": "2026-12-30"
-        }
-      ],
-      "imo": "9836440",
-      "duv": "568692026",
-      "voyage": "5452-- 2026",
-      "agency": "CONE SUL AGENCIA DE NAVEGAÇÃO S/C LTDA.",
-      "eta": "2026-12-30",
-      "arrival": "",
-      "operation": "Embarque",
-      "quantity": 49000.0,
-      "unit": "t",
-      "bulk_liquid": true,
-      "needs_review": false
-    },
-    {
-      "ship": "JOSÉ ALENCAR",
-      "product": "OLEO DIESEL",
-      "category": "Outros granéis líquidos",
-      "terminal": "ALAMOA",
-      "operator": "",
-      "status": "Esperado",
-      "sources": [
-        {
-          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
-          "status": "Esperado",
-          "terminal": "ALAMOA",
-          "product": "OLEO DIESEL",
-          "eta": "2026-12-30"
-        }
-      ],
-      "imo": "9489924",
-      "duv": "588102026",
-      "voyage": "5691-5 2026",
-      "agency": "CONE SUL AGENCIA DE NAVEGAÇÃO S/C LTDA.",
-      "eta": "2026-12-30",
-      "arrival": "",
-      "operation": "Embarque",
-      "quantity": 40000.0,
-      "unit": "t",
-      "bulk_liquid": true,
-      "needs_review": false
-    },
-    {
-      "ship": "PACIFIC JASPER",
-      "product": "OLEO DIESEL",
-      "category": "Outros granéis líquidos",
-      "terminal": "ALAMOA",
-      "operator": "",
-      "status": "Esperado",
-      "sources": [
-        {
-          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
-          "status": "Esperado",
-          "terminal": "ALAMOA",
-          "product": "OLEO DIESEL",
-          "eta": "2026-12-30"
-        }
-      ],
-      "imo": "9788552",
-      "duv": "593912026",
-      "voyage": "5787-2 2026",
-      "agency": "CONE SUL AGENCIA DE NAVEGAÇÃO S/C LTDA.",
-      "eta": "2026-12-30",
-      "arrival": "",
-      "operation": "Embarque",
-      "quantity": 30000.0,
-      "unit": "t",
-      "bulk_liquid": true,
-      "needs_review": false
-    },
-    {
-      "ship": "STOLT OCELOT",
-      "product": "GRAN.LIQUIDO NAO ESPECIF",
-      "category": "Produto a confirmar",
-      "terminal": "ALAMOA 3/4",
-      "operator": "",
-      "status": "Atracação programada",
-      "sources": [
-        {
-          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
-          "status": "Esperado",
-          "terminal": "ALA.-I.B.",
-          "product": "GRAN.LIQUIDO NAO ESPECIF",
-          "eta": "2026-12-30"
-        },
-        {
-          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/atracacoes-programadas/",
-          "status": "Atracação programada",
-          "terminal": "ALAMOA 3/4",
-          "product": "GRAN.LIQUIDO NAO ESPECIF",
-          "eta": "2026-12-30",
-          "etb": "2026-12-31 01:00/07:00",
-          "event": "ATRACACAO"
-        }
-      ],
-      "imo": "9459539",
-      "duv": "601602026",
-      "voyage": "5917-3 2026",
-      "agency": "TRANSATLANTICA AFRETAMENTOS E SERVICOS MARITIMOS LTDA",
-      "eta": "2026-12-30",
-      "arrival": "",
-      "operation": "Descarga",
-      "quantity": 5276.0,
-      "unit": "t",
-      "bulk_liquid": true,
-      "etb": "2026-12-31 01:00/07:00",
-      "needs_review": false
     },
     {
       "ship": "ELANDRA STAR",
@@ -1205,6 +602,392 @@
       "etb": "2027-01-02 07:00/13:00"
     },
     {
+      "ship": "BOW CECIL",
+      "product": "GRAN.LIQUIDO NAO ESPECIF",
+      "category": "Produto a confirmar",
+      "terminal": "ALA.-I.B.-DOW",
+      "operator": "",
+      "status": "Fundeado",
+      "sources": [
+        {
+          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
+          "status": "Esperado",
+          "terminal": "ALA.-I.B.-DOW",
+          "product": "GRAN.LIQUIDO NAO ESPECIF",
+          "eta": "2026-12-30T23:20"
+        },
+        {
+          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-fundeados/",
+          "status": "Fundeado",
+          "terminal": "ALA.-I.B.-DOW",
+          "product": "GRAN.LIQUIDO NAO ESPECIF",
+          "arrival": "2026-12-30T23:20"
+        }
+      ],
+      "imo": "9143219",
+      "duv": "611532026",
+      "voyage": "5982-0 2026",
+      "agency": "AGENCIA MARITIMA GRANEL LTDA.",
+      "eta": "2026-12-30T23:20",
+      "arrival": "2026-12-30T23:20",
+      "operation": "Embarque",
+      "quantity": 1000.0,
+      "unit": "t",
+      "bulk_liquid": true
+    },
+    {
+      "ship": "BOW CECIL",
+      "product": "GRAN.LIQUIDO NAO ESPECIF",
+      "category": "Produto a confirmar",
+      "terminal": "ALA.-I.B.-DOW",
+      "operator": "",
+      "status": "Fundeado",
+      "sources": [
+        {
+          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
+          "status": "Esperado",
+          "terminal": "ALA.-I.B.-DOW",
+          "product": "GRAN.LIQUIDO NAO ESPECIF",
+          "eta": "2026-12-30T23:20"
+        },
+        {
+          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-fundeados/",
+          "status": "Fundeado",
+          "terminal": "ALA.-I.B.-DOW",
+          "product": "GRAN.LIQUIDO NAO ESPECIF",
+          "arrival": "2026-12-30T23:20"
+        }
+      ],
+      "imo": "9143219",
+      "duv": "611532026",
+      "voyage": "5982-0 2026",
+      "agency": "AGENCIA MARITIMA GRANEL LTDA.",
+      "eta": "2026-12-30T23:20",
+      "arrival": "2026-12-30T23:20",
+      "operation": "Descarga",
+      "quantity": 20090.0,
+      "unit": "t",
+      "bulk_liquid": true
+    },
+    {
+      "ship": "ALESSANDRO VOLTA",
+      "product": "GAS LIQUEFEITO",
+      "category": "Outros granéis líquidos",
+      "terminal": "ALAMOA",
+      "operator": "",
+      "status": "Esperado",
+      "sources": [
+        {
+          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
+          "status": "Esperado",
+          "terminal": "ALAMOA",
+          "product": "GAS LIQUEFEITO",
+          "eta": "2026-12-31"
+        }
+      ],
+      "imo": "9292773",
+      "duv": "580062026",
+      "voyage": "5562-- 2026",
+      "agency": "CONE SUL AGENCIA DE NAVEGAÇÃO S/C LTDA.",
+      "eta": "2026-12-31",
+      "arrival": "",
+      "operation": "Descarga",
+      "quantity": 15001.0,
+      "unit": "t",
+      "bulk_liquid": true,
+      "needs_review": false
+    },
+    {
+      "ship": "BANIYAS",
+      "product": "OLEO COMBUSTIVEL",
+      "category": "Outros granéis líquidos",
+      "terminal": "ALAMOA",
+      "operator": "",
+      "status": "Esperado",
+      "sources": [
+        {
+          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
+          "status": "Esperado",
+          "terminal": "ALAMOA",
+          "product": "OLEO COMBUSTIVEL",
+          "eta": "2026-12-31"
+        }
+      ],
+      "imo": "9838228",
+      "duv": "426132026",
+      "voyage": "4206-6 2026",
+      "agency": "CONE SUL AGENCIA DE NAVEGAÇÃO S/C LTDA.",
+      "eta": "2026-12-31",
+      "arrival": "",
+      "operation": "Embarque",
+      "quantity": 65000.0,
+      "unit": "t",
+      "bulk_liquid": true,
+      "needs_review": false
+    },
+    {
+      "ship": "BOW TIGER",
+      "product": "GRAN.LIQUIDO NAO ESPECIF",
+      "category": "Produto a confirmar",
+      "terminal": "ILHA",
+      "operator": "",
+      "status": "Esperado",
+      "sources": [
+        {
+          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
+          "status": "Esperado",
+          "terminal": "ILHA",
+          "product": "GRAN.LIQUIDO NAO ESPECIF",
+          "eta": "2026-12-31"
+        }
+      ],
+      "imo": "9989223",
+      "duv": "543212026",
+      "voyage": "5713-9 2026",
+      "agency": "AGENCIA MARITIMA GRANEL LTDA.",
+      "eta": "2026-12-31",
+      "arrival": "",
+      "operation": "Descarga",
+      "quantity": 9000.0,
+      "unit": "t",
+      "bulk_liquid": false,
+      "needs_review": false
+    },
+    {
+      "ship": "CASTILLO DE MACEDA (REB)",
+      "product": "PRODUTOS QUIMICOS",
+      "category": "Outros granéis líquidos",
+      "terminal": "IBSP/AGEO/IBOE",
+      "operator": "",
+      "status": "Atracação programada",
+      "sources": [
+        {
+          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
+          "status": "Esperado",
+          "terminal": "AGEO(ILHA)",
+          "product": "PRODUTOS QUIMICOS",
+          "eta": "2026-12-31"
+        },
+        {
+          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/atracacoes-programadas/",
+          "status": "Atracação programada",
+          "terminal": "IBSP/AGEO/IBOE",
+          "product": "PRODUTOS QUIMICOS",
+          "eta": "2026-12-31",
+          "etb": "2026-12-31 19:00/01:00",
+          "event": "ATRACACAO"
+        }
+      ],
+      "imo": "9403968",
+      "duv": "597932026",
+      "voyage": "5967-- 2026",
+      "agency": "ORION OPERACOES PORTUARIAS LTDA",
+      "eta": "2026-12-31",
+      "arrival": "",
+      "operation": "Descarga",
+      "quantity": 6480.0,
+      "unit": "t",
+      "bulk_liquid": true,
+      "etb": "2026-12-31 19:00/01:00",
+      "needs_review": false
+    },
+    {
+      "ship": "CHARLINE",
+      "product": "OLEO COMBUSTIVEL",
+      "category": "Outros granéis líquidos",
+      "terminal": "ALAMOA",
+      "operator": "",
+      "status": "Esperado",
+      "sources": [
+        {
+          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
+          "status": "Esperado",
+          "terminal": "ALAMOA",
+          "product": "OLEO COMBUSTIVEL",
+          "eta": "2026-12-31"
+        }
+      ],
+      "imo": "9476812",
+      "duv": "575942026",
+      "voyage": "5517-5 2026",
+      "agency": "CONE SUL AGENCIA DE NAVEGAÇÃO S/C LTDA.",
+      "eta": "2026-12-31",
+      "arrival": "",
+      "operation": "Embarque",
+      "quantity": 50000.0,
+      "unit": "t",
+      "bulk_liquid": true,
+      "needs_review": false
+    },
+    {
+      "ship": "CLEAN JUSTICE",
+      "product": "OLEO COMBUSTIVEL",
+      "category": "Outros granéis líquidos",
+      "terminal": "ALAMOA",
+      "operator": "",
+      "status": "Esperado",
+      "sources": [
+        {
+          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
+          "status": "Esperado",
+          "terminal": "ALAMOA",
+          "product": "OLEO COMBUSTIVEL",
+          "eta": "2026-12-31"
+        }
+      ],
+      "imo": "9473717",
+      "duv": "616222026",
+      "voyage": "6011-8 2026",
+      "agency": "CONE SUL AGENCIA DE NAVEGAÇÃO S/C LTDA.",
+      "eta": "2026-12-31",
+      "arrival": "",
+      "operation": "Embarque",
+      "quantity": 26000.0,
+      "unit": "t",
+      "bulk_liquid": true,
+      "needs_review": false
+    },
+    {
+      "ship": "DART",
+      "product": "OLEO COMBUSTIVEL",
+      "category": "Outros granéis líquidos",
+      "terminal": "ALAMOA",
+      "operator": "",
+      "status": "Esperado",
+      "sources": [
+        {
+          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
+          "status": "Esperado",
+          "terminal": "ALAMOA",
+          "product": "OLEO COMBUSTIVEL",
+          "eta": "2026-12-31"
+        }
+      ],
+      "imo": "9697222",
+      "duv": "561132026",
+      "voyage": "5670-8 2026",
+      "agency": "CONE SUL AGENCIA DE NAVEGAÇÃO S/C LTDA.",
+      "eta": "2026-12-31",
+      "arrival": "",
+      "operation": "Embarque",
+      "quantity": 30000.0,
+      "unit": "t",
+      "bulk_liquid": true,
+      "needs_review": false
+    },
+    {
+      "ship": "DART",
+      "product": "OLEO COMBUSTIVEL",
+      "category": "Outros granéis líquidos",
+      "terminal": "ALAMOA",
+      "operator": "",
+      "status": "Esperado",
+      "sources": [
+        {
+          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
+          "status": "Esperado",
+          "terminal": "ALAMOA",
+          "product": "OLEO COMBUSTIVEL",
+          "eta": "2026-12-31"
+        }
+      ],
+      "imo": "9697222",
+      "duv": "459792026",
+      "voyage": "4518-8 2026",
+      "agency": "CONE SUL AGENCIA DE NAVEGAÇÃO S/C LTDA.",
+      "eta": "2026-12-31",
+      "arrival": "",
+      "operation": "Embarque",
+      "quantity": 30000.0,
+      "unit": "t",
+      "bulk_liquid": true,
+      "needs_review": false
+    },
+    {
+      "ship": "HOEGH GIANT",
+      "product": "GRAN.LIQUIDO NAO ESPECIF",
+      "category": "Produto a confirmar",
+      "terminal": "TRSP",
+      "operator": "",
+      "status": "Esperado",
+      "sources": [
+        {
+          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
+          "status": "Esperado",
+          "terminal": "TRSP",
+          "product": "GRAN.LIQUIDO NAO ESPECIF",
+          "eta": "2026-12-31"
+        }
+      ],
+      "imo": "9762962",
+      "duv": "529182025",
+      "voyage": "5383-- 2025",
+      "agency": "UNIMAR AGENCIAMENTOS MARITIMOS LTDA",
+      "eta": "2026-12-31",
+      "arrival": "",
+      "operation": "Embarque",
+      "quantity": 1.0,
+      "unit": "t",
+      "bulk_liquid": false,
+      "needs_review": false
+    },
+    {
+      "ship": "ISABELLA M II",
+      "product": "OLEO DIESEL",
+      "category": "Outros granéis líquidos",
+      "terminal": "ALAMOA",
+      "operator": "",
+      "status": "Esperado",
+      "sources": [
+        {
+          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
+          "status": "Esperado",
+          "terminal": "ALAMOA",
+          "product": "OLEO DIESEL",
+          "eta": "2026-12-31"
+        }
+      ],
+      "imo": "9836440",
+      "duv": "568692026",
+      "voyage": "5452-- 2026",
+      "agency": "CONE SUL AGENCIA DE NAVEGAÇÃO S/C LTDA.",
+      "eta": "2026-12-31",
+      "arrival": "",
+      "operation": "Embarque",
+      "quantity": 49000.0,
+      "unit": "t",
+      "bulk_liquid": true,
+      "needs_review": false
+    },
+    {
+      "ship": "JOSÉ ALENCAR",
+      "product": "OLEO DIESEL",
+      "category": "Outros granéis líquidos",
+      "terminal": "ALAMOA",
+      "operator": "",
+      "status": "Esperado",
+      "sources": [
+        {
+          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
+          "status": "Esperado",
+          "terminal": "ALAMOA",
+          "product": "OLEO DIESEL",
+          "eta": "2026-12-31"
+        }
+      ],
+      "imo": "9489924",
+      "duv": "588102026",
+      "voyage": "5691-5 2026",
+      "agency": "CONE SUL AGENCIA DE NAVEGAÇÃO S/C LTDA.",
+      "eta": "2026-12-31",
+      "arrival": "",
+      "operation": "Embarque",
+      "quantity": 40000.0,
+      "unit": "t",
+      "bulk_liquid": true,
+      "needs_review": false
+    },
+    {
       "ship": "MTM TORTOLA",
       "product": "SODA CAUSTICA",
       "category": "Outros granéis líquidos",
@@ -1217,14 +1000,14 @@
           "status": "Esperado",
           "terminal": "ILHA",
           "product": "SODA CAUSTICA",
-          "eta": "2026-12-30T13:00"
+          "eta": "2026-12-31"
         },
         {
           "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/atracacoes-programadas/",
           "status": "Atracação programada",
           "terminal": "IBSP/IBOE/AGEO",
           "product": "SODA CAUSTICA",
-          "eta": "2026-12-30T13:00",
+          "eta": "2026-12-31",
           "etb": "2027-01-02 07:00/13:00",
           "event": "ATRACACAO"
         }
@@ -1233,13 +1016,41 @@
       "duv": "594182026",
       "voyage": "5947-0 2026",
       "agency": "NORTH STAR SUDESTE SERVICOS MARITIMOS LTDA-EPP",
-      "eta": "2026-12-30T13:00",
+      "eta": "2026-12-31",
       "arrival": "",
       "operation": "Descarga",
       "quantity": 12028.0,
       "unit": "t",
       "bulk_liquid": true,
       "etb": "2027-01-02 07:00/13:00",
+      "needs_review": false
+    },
+    {
+      "ship": "PACIFIC JASPER",
+      "product": "OLEO DIESEL",
+      "category": "Outros granéis líquidos",
+      "terminal": "ALAMOA",
+      "operator": "",
+      "status": "Esperado",
+      "sources": [
+        {
+          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
+          "status": "Esperado",
+          "terminal": "ALAMOA",
+          "product": "OLEO DIESEL",
+          "eta": "2026-12-31"
+        }
+      ],
+      "imo": "9788552",
+      "duv": "593912026",
+      "voyage": "5787-2 2026",
+      "agency": "CONE SUL AGENCIA DE NAVEGAÇÃO S/C LTDA.",
+      "eta": "2026-12-31",
+      "arrival": "",
+      "operation": "Embarque",
+      "quantity": 30000.0,
+      "unit": "t",
+      "bulk_liquid": true,
       "needs_review": false
     },
     {
@@ -1271,19 +1082,63 @@
       "needs_review": false
     },
     {
+      "ship": "STOLT OCELOT",
+      "product": "GRAN.LIQUIDO NAO ESPECIF",
+      "category": "Produto a confirmar",
+      "terminal": "ALA.-I.B.",
+      "operator": "",
+      "status": "Fundeado",
+      "sources": [
+        {
+          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
+          "status": "Esperado",
+          "terminal": "ALA.-I.B.",
+          "product": "GRAN.LIQUIDO NAO ESPECIF",
+          "eta": "2026-12-31T02:50"
+        },
+        {
+          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/atracacoes-programadas/",
+          "status": "Atracação programada",
+          "terminal": "ALAMOA 3/4",
+          "product": "GRAN.LIQUIDO NAO ESPECIF",
+          "eta": "2026-12-31",
+          "etb": "2026-12-31 01:00/07:00",
+          "event": "ATRACACAO"
+        },
+        {
+          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-fundeados/",
+          "status": "Fundeado",
+          "terminal": "ALA.-I.B.",
+          "product": "GRAN.LIQUIDO NAO ESPECIF",
+          "arrival": "2026-12-31T02:50"
+        }
+      ],
+      "imo": "9459539",
+      "duv": "601602026",
+      "voyage": "5917-3 2026",
+      "agency": "TRANSATLANTICA AFRETAMENTOS E SERVICOS MARITIMOS LTDA",
+      "eta": "2026-12-31T02:50",
+      "arrival": "2026-12-31T02:50",
+      "operation": "Descarga",
+      "quantity": 5276.0,
+      "unit": "t",
+      "bulk_liquid": true,
+      "etb": "2026-12-31 01:00/07:00"
+    },
+    {
       "ship": "GAVI C",
       "product": "OLEO DIESEL",
       "category": "Outros granéis líquidos",
-      "terminal": "ALAMOA 1/2",
+      "terminal": "ALAMOA",
       "operator": "",
-      "status": "Atracação programada",
+      "status": "Fundeado",
       "sources": [
         {
           "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
           "status": "Esperado",
           "terminal": "ALAMOA",
           "product": "OLEO DIESEL",
-          "eta": "2026-12-31T08:00"
+          "eta": "2026-12-31T05:00"
         },
         {
           "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/atracacoes-programadas/",
@@ -1293,20 +1148,70 @@
           "eta": "2026-12-31T08:00",
           "etb": "2027-01-01 07:00/13:00",
           "event": "ATRACACAO"
+        },
+        {
+          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-fundeados/",
+          "status": "Fundeado",
+          "terminal": "ALAMOA",
+          "product": "OLEO DIESEL",
+          "arrival": "2026-12-31T05:00"
         }
       ],
       "imo": "9391361",
       "duv": "622802026",
       "voyage": "6080-0 2026",
       "agency": "CONE SUL AGENCIA DE NAVEGAÇÃO S/C LTDA.",
-      "eta": "2026-12-31T08:00",
-      "arrival": "",
+      "eta": "2026-12-31T05:00",
+      "arrival": "2026-12-31T05:00",
       "operation": "Embarque",
       "quantity": 31700.0,
       "unit": "t",
       "bulk_liquid": true,
-      "etb": "2027-01-01 07:00/13:00",
-      "needs_review": false
+      "etb": "2027-01-01 07:00/13:00"
+    },
+    {
+      "ship": "ANITA GARIBALDI",
+      "product": "OLEO COMBUSTIVEL",
+      "category": "Outros granéis líquidos",
+      "terminal": "ALAMOA",
+      "operator": "",
+      "status": "Fundeado",
+      "sources": [
+        {
+          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
+          "status": "Esperado",
+          "terminal": "ALAMOA",
+          "product": "OLEO COMBUSTIVEL",
+          "eta": "2026-12-31T05:30"
+        },
+        {
+          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/atracacoes-programadas/",
+          "status": "Atracação programada",
+          "terminal": "ALAMOA 1/2",
+          "product": "OLEO COMBUSTIVEL",
+          "eta": "2026-12-31",
+          "etb": "2027-01-01 07:00/13:00",
+          "event": "ATRACACAO"
+        },
+        {
+          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-fundeados/",
+          "status": "Fundeado",
+          "terminal": "ALAMOA",
+          "product": "OLEO COMBUSTIVEL",
+          "arrival": "2026-12-31T05:30"
+        }
+      ],
+      "imo": "9492270",
+      "duv": "616202026",
+      "voyage": "6012-4 2026",
+      "agency": "CONE SUL AGENCIA DE NAVEGAÇÃO S/C LTDA.",
+      "eta": "2026-12-31T05:30",
+      "arrival": "2026-12-31T05:30",
+      "operation": "Embarque",
+      "quantity": 62000.0,
+      "unit": "t",
+      "bulk_liquid": true,
+      "etb": "2027-01-01 07:00/13:00"
     },
     {
       "ship": "GUNMETAL JAG",
@@ -1487,44 +1392,6 @@
       "needs_review": false
     },
     {
-      "ship": "FLUMAR MACEIO (REB)",
-      "product": "GRAN.LIQUIDO NAO ESPECIF",
-      "category": "Produto a confirmar",
-      "terminal": "DOW",
-      "operator": "",
-      "status": "Atracação programada",
-      "sources": [
-        {
-          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/navios-esperados-carga/",
-          "status": "Esperado",
-          "terminal": "DOW",
-          "product": "GRAN.LIQUIDO NAO ESPECIF",
-          "eta": "2027-01-06T07:00"
-        },
-        {
-          "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/atracacoes-programadas/",
-          "status": "Atracação programada",
-          "terminal": "DOW",
-          "product": "GRAN.LIQUIDO NAO ESPECIF",
-          "eta": "2027-01-06T07:00",
-          "etb": "2026-12-30 19:00/01:00",
-          "event": "ATRACACAO"
-        }
-      ],
-      "imo": "9345893",
-      "duv": "614242026",
-      "voyage": "5985-9 2026",
-      "agency": "AGENCIA MARITIMA GRANEL LTDA.",
-      "eta": "2027-01-06T07:00",
-      "arrival": "",
-      "operation": "Descarga",
-      "quantity": 8920.0,
-      "unit": "t",
-      "bulk_liquid": true,
-      "etb": "2026-12-30 19:00/01:00",
-      "needs_review": false
-    },
-    {
       "ship": "ERRIA SWAN",
       "product": "ETHANOL",
       "category": "Outros granéis líquidos",
@@ -1693,31 +1560,31 @@
       "needs_review": false
     },
     {
-      "ship": "BOW CHEETAH",
+      "ship": "FLUMAR MACEIO (REB)",
       "product": "GRAN.LIQUIDO NAO ESPECIF",
       "category": "Produto a confirmar",
-      "terminal": "ALAMOA IV",
+      "terminal": "TERM. DOW",
       "operator": "",
       "status": "Atracado",
       "sources": [
         {
           "url": "https://www.portodesantos.com.br/informacoes-operacionais/operacoes-portuarias/navegacao-e-movimento-de-navios/atracados-porto-terminais/",
           "status": "Atracado",
-          "terminal": "ALAMOA IV",
+          "terminal": "TERM. DOW",
           "product": "GRAN.LIQUIDO NAO ESPECIF"
         }
       ],
       "imo": "",
-      "operation": "Embarque",
-      "handled_quantity": 10246.0
+      "operation": "Descarga",
+      "handled_quantity": 8920.0
     }
   ],
   "minimum_methanol_tonnes": null,
   "last_schedule_date": "2027-01-04",
   "source_counts": {
-    "esperados": 428,
-    "fundeados": 92,
-    "programados": 126,
-    "atracados": 56
+    "esperados": 402,
+    "fundeados": 103,
+    "programados": 129,
+    "atracados": 43
   }
 }

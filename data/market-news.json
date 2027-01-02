@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2027-01-02T03:31:30.282921+00:00",
+  "updated_at_utc": "2027-01-02T10:47:37.457065+00:00",
   "feed": "Editores e fontes oficiais com links diretos; descoberta via Google News RSS",
   "collection_metrics": {
-    "fetch_wall_seconds": 3.8,
-    "request_seconds_total": 13.62,
+    "fetch_wall_seconds": 3.04,
+    "request_seconds_total": 15.22,
     "official_items": {
       "Banco Central do Brasil": 0,
       "Federal Reserve": 1,
@@ -11,10 +11,32 @@
     }
   },
   "limitations": "Manchetes traduzidas automaticamente quando disponível; original preservado; resumo e análise não gerados sem acesso ao texto. Classificação heurística, não avaliação factual do impacto.",
-  "errors": [
-    "Câmbio: HTTPError"
-  ],
+  "errors": [],
   "news": [
+    {
+      "id": "85fcea7e19c21d94cc",
+      "title_original": "Países do Golfo relatam interceptações enquanto Irã afirma ter atacado instalações militares dos EUA",
+      "title_pt": "Países do Golfo relatam interceptações enquanto Irã afirma ter atacado instalações militares dos EUA",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/internacional/paises-do-golfo-relatam-interceptacoes-enquanto-ira-afirma-ter-atacado-instalacoes-militares-dos-eua/",
+      "link_kind": "article",
+      "published_at": "2027-01-02T05:25:11+00:00",
+      "collected_at": "2027-01-02T10:47:37.457065+00:00",
+      "regions": [
+        "Global"
+      ],
+      "category": "Mercado Financeiro Global",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
     {
       "id": "a118a64515ecc1c2be",
       "title_original": "Ministério das Relações Exteriores do Irã diz que ataque dos EUA é “violação flagrante” da Carta da ONU",
@@ -2084,7 +2106,7 @@
       "source": "Federal Reserve",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
       "published_at": "2026-12-30T19:00:00+00:00",
-      "collected_at": "2027-01-02T03:31:30.282921+00:00",
+      "collected_at": "2027-01-02T10:47:37.457065+00:00",
       "regions": [
         "Estados Unidos"
       ],
@@ -3777,7 +3799,7 @@
       "source": "IBGE",
       "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49191-taxa-de-desocupacao-e-de-5-0-e-taxa-de-subutilizacao-e-de-12-7-no-trimestre-encerrado-em-novembro.html",
       "published_at": "2026-12-29T12:00:00+00:00",
-      "collected_at": "2027-01-02T03:31:30.282921+00:00",
+      "collected_at": "2027-01-02T10:47:37.457065+00:00",
       "regions": [
         "Brasil"
       ],
@@ -4895,30 +4917,6 @@
       "commodities": [
         "Petróleo"
       ],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
-      "id": "ce9d24428a7c17d49c",
-      "title_original": "Ações da Nvidia enfrentam tempestade de notícias negativas e caminham para 1ª queda anual desde 2022",
-      "title_pt": "Ações da Nvidia enfrentam tempestade de notícias negativas e caminham para 1ª queda anual desde 2022",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Valor Econômico",
-      "url": "https://valor.globo.com/empresas/noticia/2026/12/28/acoes-da-nvidia-enfrentam-tempestade-de-noticias-negativas-e-caminham-para-1a-queda-anual-desde-2022.ghtml",
-      "link_kind": "article",
-      "published_at": "2026-12-28T16:03:42+00:00",
-      "collected_at": "2026-12-28T19:01:53.232636+00:00",
-      "regions": [
-        "Global"
-      ],
-      "category": "Mercado Financeiro Global",
-      "commodities": [],
       "impact": "Baixo",
       "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
       "context_confirmed": null,

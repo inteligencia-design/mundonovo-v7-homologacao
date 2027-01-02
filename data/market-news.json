@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2027-01-01T22:58:31.314873+00:00",
+  "updated_at_utc": "2027-01-02T03:31:30.282921+00:00",
   "feed": "Editores e fontes oficiais com links diretos; descoberta via Google News RSS",
   "collection_metrics": {
-    "fetch_wall_seconds": 2.9,
-    "request_seconds_total": 13.24,
+    "fetch_wall_seconds": 3.8,
+    "request_seconds_total": 13.62,
     "official_items": {
       "Banco Central do Brasil": 0,
       "Federal Reserve": 1,
@@ -11,8 +11,108 @@
     }
   },
   "limitations": "Manchetes traduzidas automaticamente quando disponível; original preservado; resumo e análise não gerados sem acesso ao texto. Classificação heurística, não avaliação factual do impacto.",
-  "errors": [],
+  "errors": [
+    "Câmbio: HTTPError"
+  ],
   "news": [
+    {
+      "id": "a118a64515ecc1c2be",
+      "title_original": "Ministério das Relações Exteriores do Irã diz que ataque dos EUA é “violação flagrante” da Carta da ONU",
+      "title_pt": "Ministério das Relações Exteriores do Irã diz que ataque dos EUA é “violação flagrante” da Carta da ONU",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/internacional/ministerio-das-relacoes-exteriores-do-ira-diz-que-ataque-dos-eua-e-violacao-flagrante-da-carta-da-onu/",
+      "link_kind": "article",
+      "published_at": "2027-01-02T02:40:22+00:00",
+      "collected_at": "2027-01-02T03:31:30.282921+00:00",
+      "regions": [
+        "Global"
+      ],
+      "category": "Mercado Financeiro Global",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
+    {
+      "id": "f09e17d5830f977bf1",
+      "title_original": "Ataques ao Irã ameaçam provocar novo salto do petróleo, além de “ciclo de hostilidades crescentes em toda região”, dizem analistas",
+      "title_pt": "Ataques ao Irã ameaçam provocar novo salto do petróleo, além de “ciclo de hostilidades crescentes em toda região”, dizem analistas",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/economia/money/mercado/ataques-ao-ira-ameacam-provocar-novo-salto-do-petroleo-alem-de-ciclo-de-hostilidades-crescentes-em-toda-regiao-dizem-analistas/",
+      "link_kind": "article",
+      "published_at": "2027-01-02T02:26:38+00:00",
+      "collected_at": "2027-01-02T03:31:30.282921+00:00",
+      "regions": [
+        "Global"
+      ],
+      "category": "Petróleo",
+      "commodities": [
+        "Petróleo"
+      ],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
+    {
+      "id": "c2f5dde1a5a64c473a",
+      "title_original": "Secretário de Defesa anuncia ataque dos EUA e reitera alegações de Trump sobre planos terroristas iranianos",
+      "title_pt": "Secretário de Defesa anuncia ataque dos EUA e reitera alegações de Trump sobre planos terroristas iranianos",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/internacional/secretario-de-defesa-anuncia-ataque-dos-eua-e-reitera-alegacoes-de-trump-sobre-planos-terroristas-iranianos/",
+      "link_kind": "article",
+      "published_at": "2027-01-02T01:28:52+00:00",
+      "collected_at": "2027-01-02T03:31:30.282921+00:00",
+      "regions": [
+        "Global"
+      ],
+      "category": "Mercado Financeiro Global",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
+    {
+      "id": "7a325c7e20c79c1996",
+      "title_original": "EUA têm como alvo instalações químicas e nucleares no Irã; drones e mísseis também são destruídos",
+      "title_pt": "EUA têm como alvo instalações químicas e nucleares no Irã; drones e mísseis também são destruídos",
+      "summary_pt": null,
+      "summary_original": null,
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/internacional/eua-tem-como-alvo-instalacoes-quimicas-e-nucleares-alem-de-instalacoes-relacionadas-a-drones-e-misseis-no-ira/",
+      "link_kind": "article",
+      "published_at": "2027-01-02T00:33:13+00:00",
+      "collected_at": "2027-01-02T03:31:30.282921+00:00",
+      "regions": [
+        "Global"
+      ],
+      "category": "Mercado Financeiro Global",
+      "commodities": [],
+      "impact": "Baixo",
+      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
+      "context_confirmed": null,
+      "commercial_analysis": null,
+      "verification": "Link publicado diretamente no RSS do veículo.",
+      "language": "pt",
+      "source_type": "RSS do veículo"
+    },
     {
       "id": "b5d15085de68b2e754",
       "title_original": "Reino Unido retira funcionários do Irã por preocupações com segurança",
@@ -1984,7 +2084,7 @@
       "source": "Federal Reserve",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
       "published_at": "2026-12-30T19:00:00+00:00",
-      "collected_at": "2027-01-01T22:58:31.314873+00:00",
+      "collected_at": "2027-01-02T03:31:30.282921+00:00",
       "regions": [
         "Estados Unidos"
       ],
@@ -3677,7 +3777,7 @@
       "source": "IBGE",
       "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49191-taxa-de-desocupacao-e-de-5-0-e-taxa-de-subutilizacao-e-de-12-7-no-trimestre-encerrado-em-novembro.html",
       "published_at": "2026-12-29T12:00:00+00:00",
-      "collected_at": "2027-01-01T22:58:31.314873+00:00",
+      "collected_at": "2027-01-02T03:31:30.282921+00:00",
       "regions": [
         "Brasil"
       ],
@@ -4813,102 +4913,6 @@
       "url": "https://valor.globo.com/empresas/noticia/2026/12/28/acoes-da-nvidia-enfrentam-tempestade-de-noticias-negativas-e-caminham-para-1a-queda-anual-desde-2022.ghtml",
       "link_kind": "article",
       "published_at": "2026-12-28T16:03:42+00:00",
-      "collected_at": "2026-12-28T19:01:53.232636+00:00",
-      "regions": [
-        "Global"
-      ],
-      "category": "Mercado Financeiro Global",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
-      "id": "0fa4d57a27551c599c",
-      "title_original": "Programa de drones e alusão ao Irã: quais são as alegações de Trump para os bombardeios em Cuba",
-      "title_pt": "Programa de drones e alusão ao Irã: quais são as alegações de Trump para os bombardeios em Cuba",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/internacional/programa-de-drones-e-alusao-ao-ira-quais-sao-as-alegacoes-de-trump-para-os-bombardeios-em-cuba/",
-      "link_kind": "article",
-      "published_at": "2026-12-28T15:44:07+00:00",
-      "collected_at": "2026-12-28T19:01:53.232636+00:00",
-      "regions": [
-        "Global"
-      ],
-      "category": "Mercado Financeiro Global",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
-      "id": "cb274e08ead9b89c32",
-      "title_original": "B3 dá prazo até junho de 2027 para CVC regularizar cotação das ações",
-      "title_pt": "B3 dá prazo até junho de 2027 para CVC regularizar cotação das ações",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/economia/money/mercado/b3-da-prazo-ate-junho-de-2027-para-cvc-regularizar-cotacao-das-acoes/",
-      "link_kind": "article",
-      "published_at": "2026-12-28T15:33:40+00:00",
-      "collected_at": "2026-12-28T19:01:53.232636+00:00",
-      "regions": [
-        "Global"
-      ],
-      "category": "Mercado Financeiro Global",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
-      "id": "c07dd0ed6d3d1d5625",
-      "title_original": "Destaque de CBS aumenta mesmo com adiamento de reforma tributária",
-      "title_pt": "Destaque de CBS aumenta mesmo com adiamento de reforma tributária",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/destaque-de-cbs-aumenta-mesmo-com-adiamento-de-reforma-tributaria",
-      "link_kind": "article",
-      "published_at": "2026-12-28T15:27:00+00:00",
-      "collected_at": "2026-12-28T19:01:53.232636+00:00",
-      "regions": [
-        "Brasil"
-      ],
-      "category": "Economia Brasileira",
-      "commodities": [],
-      "impact": "Baixo",
-      "impact_reason": "Monitoramento informativo; impacto econômico não confirmado",
-      "context_confirmed": null,
-      "commercial_analysis": null,
-      "verification": "Link publicado diretamente no RSS do veículo.",
-      "language": "pt",
-      "source_type": "RSS do veículo"
-    },
-    {
-      "id": "a2d59a2a35bb649ad5",
-      "title_original": "Líderes cubanos “lutarão e morrerão em Cuba se necessário”, diz ministro das Relações Exteriores",
-      "title_pt": "Líderes cubanos “lutarão e morrerão em Cuba se necessário”, diz ministro das Relações Exteriores",
-      "summary_pt": null,
-      "summary_original": null,
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/internacional/lideres-cubanos-lutarao-e-morrerao-em-cuba-se-necessario-diz-ministro-das-relacoes-exteriores/",
-      "link_kind": "article",
-      "published_at": "2026-12-28T15:10:07+00:00",
       "collected_at": "2026-12-28T19:01:53.232636+00:00",
       "regions": [
         "Global"
